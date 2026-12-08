@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem (privately)
+    url: https://github.com/haivevistal/boholwebcms/security/advisories/new
+    about: Never report security problems in a public issue.
+  - name: Questions and help
+    url: https://forum.boholwebcms.com
+    about: Ask the community on the BoholwebCMS forum.

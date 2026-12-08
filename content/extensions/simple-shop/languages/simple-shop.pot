@@ -1,0 +1,172 @@
+# Translation of simple-shop.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: simple-shop\n"
+
+#: src/Frontend.php:194
+msgid "A link to the cart with the number of items."
+msgstr ""
+
+#: src/Frontend.php:165
+msgid "A list of products from your shop."
+msgstr ""
+
+#: src/Shop.php:33
+msgid "Add Product"
+msgstr ""
+
+#: src/Admin.php:182
+msgid "Added to Configuration → General by the Simple Shop extension."
+msgstr ""
+
+#: src/Shop.php:33
+msgid "All Products"
+msgstr ""
+
+#: src/Admin.php:171
+msgid "Allow customers to place orders without an account"
+msgstr ""
+
+#: src/Frontend.php:170
+msgid "By name"
+msgstr ""
+
+#: src/Frontend.php:45
+msgid "Cart (%d)"
+msgstr ""
+
+#: src/Admin.php:165
+msgid "Cart page"
+msgstr ""
+
+#: src/Shop.php:46
+msgid "Categories"
+msgstr ""
+
+#: src/Frontend.php:171
+msgid "Category slug (optional)"
+msgstr ""
+
+#: src/Admin.php:170
+msgid "Checkout"
+msgstr ""
+
+#: src/Admin.php:167
+msgid "Checkout page"
+msgstr ""
+
+#: src/Admin.php:158
+#: src/Admin.php:159
+msgid "Currency"
+msgstr ""
+
+#: src/Admin.php:162
+msgid "Currency position"
+msgstr ""
+
+#: src/Admin.php:190
+msgid "Export orders to CSV and audit low-stock products."
+msgstr ""
+
+#: src/Admin.php:171
+msgid "Guest checkout"
+msgstr ""
+
+#: src/Shop.php:60
+msgid "Leave empty when the product is not on sale."
+msgstr ""
+
+#: src/Admin.php:174
+msgid "Low stock threshold"
+msgstr ""
+
+#: src/Admin.php:165
+msgid "Must contain the [cart] shortcode."
+msgstr ""
+
+#: src/Admin.php:167
+msgid "Must contain the [checkout] shortcode."
+msgstr ""
+
+#: src/Admin.php:173
+msgid "New order email"
+msgstr ""
+
+#: src/Frontend.php:169
+msgid "Number of products"
+msgstr ""
+
+#: src/Admin.php:164
+msgid "Pages"
+msgstr ""
+
+#: src/Admin.php:172
+msgid "Payment instructions"
+msgstr ""
+
+#: src/Shop.php:33
+msgid "Product"
+msgstr ""
+
+#: src/Shop.php:45
+msgid "Product Categories"
+msgstr ""
+
+#: src/Shop.php:46
+msgid "Product Category"
+msgstr ""
+
+#: src/Shop.php:32
+msgid "Products"
+msgstr ""
+
+#: src/Shop.php:59
+msgid "Regular price"
+msgstr ""
+
+#: src/Shop.php:61
+msgid "SKU"
+msgstr ""
+
+#: src/Shop.php:60
+msgid "Sale price"
+msgstr ""
+
+#: src/Admin.php:154
+msgid "Shop"
+msgstr ""
+
+#: src/Admin.php:153
+msgid "Shop Settings"
+msgstr ""
+
+#: src/Admin.php:189
+msgid "Shop Tools"
+msgstr ""
+
+#: src/Frontend.php:170
+msgid "Show"
+msgstr ""
+
+#: src/Shop.php:63
+msgid "Stock quantity"
+msgstr ""
+
+#: src/Shop.php:224
+msgid "Store"
+msgstr ""
+
+#: src/Admin.php:181
+msgid "Store address"
+msgstr ""
+
+#: src/Frontend.php:168
+#: src/Frontend.php:196
+msgid "Title"
+msgstr ""
+
+#: src/Shop.php:62
+msgid "Track stock quantity for this product"
+msgstr ""

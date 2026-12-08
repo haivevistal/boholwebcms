@@ -1,0 +1,167 @@
+/*!
+ * BoholwebCMS — Copyright (c) 2026 BoholwebWP
+ * Licensed under the MIT License. https://boholwebcms.com
+ */
+
+@import 'tailwindcss';
+
+@source '../js/admin';
+@source '../js/shared';
+@source '../views';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+    --color-brand-50: #eef2ff;
+    --color-brand-100: #e0e7ff;
+    --color-brand-200: #c7d2fe;
+    --color-brand-300: #a5b4fc;
+    --color-brand-400: #818cf8;
+    --color-brand-500: #6366f1;
+    --color-brand-600: #4f46e5;
+    --color-brand-700: #4338ca;
+}
+
+/* ------------------------------------------------------------------
+ | Rich text editor
+ * ---------------------------------------------------------------- */
+.pm-editor .ProseMirror {
+    min-height: 420px;
+    outline: none;
+    padding: 1.25rem 1.5rem;
+    line-height: 1.7;
+}
+.pm-editor .ProseMirror > * + * { margin-top: 0.85em; }
+.pm-editor .ProseMirror h1 { font-size: 2rem; font-weight: 700; line-height: 1.2; }
+.pm-editor .ProseMirror h2 { font-size: 1.5rem; font-weight: 700; line-height: 1.3; }
+.pm-editor .ProseMirror h3 { font-size: 1.25rem; font-weight: 600; }
+.pm-editor .ProseMirror h4 { font-size: 1.1rem; font-weight: 600; }
+.pm-editor .ProseMirror ul { list-style: disc; padding-left: 1.5rem; }
+.pm-editor .ProseMirror ol { list-style: decimal; padding-left: 1.5rem; }
+.pm-editor .ProseMirror blockquote { border-left: 4px solid #cbd5e1; padding-left: 1rem; color: #475569; font-style: italic; }
+.pm-editor .ProseMirror pre { background: #0f172a; color: #e2e8f0; padding: 0.75rem 1rem; border-radius: 0.5rem; font-size: 0.85rem; overflow-x: auto; }
+.pm-editor .ProseMirror code { background: #f1f5f9; padding: 0.1rem 0.3rem; border-radius: 0.25rem; font-size: 0.9em; }
+.pm-editor .ProseMirror pre code { background: transparent; padding: 0; }
+.pm-editor .ProseMirror a { color: var(--color-brand-600); text-decoration: underline; }
+.pm-editor .ProseMirror img { max-width: 100%; height: auto; border-radius: 0.375rem; }
+.pm-editor .ProseMirror img.ProseMirror-selectednode { outline: 3px solid var(--color-brand-500); }
+.pm-editor .ProseMirror hr { border-color: #e2e8f0; }
+.pm-editor .ProseMirror p.is-editor-empty:first-child::before {
+    content: attr(data-placeholder);
+    float: left;
+    color: #94a3b8;
+    pointer-events: none;
+    height: 0;
+}
+
+/* ------------------------------------------------------------------
+ | HTML returned by extension admin pages & widgets.
+ | Extension authors can use these classes (WordPress-compatible names too).
+ * ---------------------------------------------------------------- */
+.pm-html { line-height: 1.6; }
+.pm-html > * + * { margin-top: 0.85rem; }
+.pm-html h1:not(:where(.cms-rich-textarea *)) { font-size: 1.5rem; font-weight: 700; }
+.pm-html h2:not(:where(.cms-rich-textarea *)) { font-size: 1.25rem; font-weight: 600; }
+.pm-html h3:not(:where(.cms-rich-textarea *)) { font-size: 1.05rem; font-weight: 600; }
+.pm-html a:not(.pm-btn):not(:where(.cms-rich-textarea *)) { color: var(--color-brand-600); }
+.pm-html a:not(.pm-btn):hover:not(:where(.cms-rich-textarea *)) { text-decoration: underline; }
+.pm-html ul:not(:where(.cms-rich-textarea *)) { list-style: disc; padding-left: 1.25rem; }
+.pm-html ol:not(:where(.cms-rich-textarea *)) { list-style: decimal; padding-left: 1.25rem; }
+.pm-html code:not(:where(.cms-rich-textarea *)) { background: #f1f5f9; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.85em; }
+.pm-html pre:not(:where(.cms-rich-textarea *)) { background: #0f172a; color: #e2e8f0; padding: 0.75rem 1rem; border-radius: 0.5rem; overflow-x: auto; font-size: 0.85rem; }
+.pm-html input[type='text']:not(:where(.cms-rich-textarea *)), .pm-html input[type='email']:not(:where(.cms-rich-textarea *)), .pm-html input[type='url']:not(:where(.cms-rich-textarea *)), .pm-html input[type='number']:not(:where(.cms-rich-textarea *)),
+.pm-html input[type='password']:not(:where(.cms-rich-textarea *)), .pm-html input[type='search']:not(:where(.cms-rich-textarea *)), .pm-html input[type='date']:not(:where(.cms-rich-textarea *)), .pm-html select:not(:where(.cms-rich-textarea *)), .pm-html textarea:not(:where(.cms-rich-textarea *)), .pm-input {
+    border: 1px solid #cbd5e1; border-radius: 0.375rem; padding: 0.45rem 0.65rem; font-size: 0.875rem; background: #fff; min-width: 14rem;
+}
+.pm-html textarea:not(:where(.cms-rich-textarea *)) { width: 100%; min-height: 6rem; }
+.pm-html input:focus:not(:where(.cms-rich-textarea *)), .pm-html select:focus:not(:where(.cms-rich-textarea *)), .pm-html textarea:focus:not(:where(.cms-rich-textarea *)), .pm-input:focus {
+    outline: 2px solid var(--color-brand-500); outline-offset: -1px; border-color: transparent;
+}
+.pm-html button:not(:where(.cms-rich-textarea *)), .pm-btn {
+    display: inline-flex; align-items: center; gap: 0.375rem; border: 1px solid #cbd5e1; background: #fff; color: #0f172a;
+    padding: 0.45rem 0.9rem; border-radius: 0.375rem; font-size: 0.875rem; font-weight: 500; cursor: pointer; text-decoration: none;
+}
+.pm-html button:hover:not(:where(.cms-rich-textarea *)), .pm-btn:hover { background: #f1f5f9; border-color: #94a3b8; color: #0f172a; }
+.pm-html button[type='submit']:not(:where(.cms-rich-textarea *)), .pm-btn-primary { background: var(--color-brand-600); border-color: var(--color-brand-600); color: #fff; }
+.pm-html button[type='submit']:hover:not(:where(.cms-rich-textarea *)), .pm-btn-primary:hover { background: var(--color-brand-700); }
+.pm-btn-danger { color: #dc2626; }
+/* The visual editor that replaces <textarea data-cms-editor="rich"> keeps its own look (2.16). */
+.pm-html .cms-rich-textarea { max-width: 60rem; }
+.pm-html table.pm-table, .pm-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.875rem; }
+.pm-html .pm-table th, .pm-html .pm-table td, .pm-table th, .pm-table td {
+    border-bottom: 1px solid #e2e8f0; padding: 0.6rem 0.75rem; text-align: left; vertical-align: top;
+}
+.pm-html .pm-table thead th, .pm-table thead th { background: #f8fafc; font-weight: 600; color: #334155; }
+.pm-form-table { width: 100%; }
+.pm-striped tbody tr:nth-child(odd) td { background: #f8fafc; }
+.pm-form-table th { width: 220px; padding: 0.9rem 1rem 0.9rem 0; text-align: left; font-weight: 600; vertical-align: top; font-size: 0.875rem; }
+.pm-form-table td { padding: 0.75rem 0; }
+.pm-help { color: #64748b; font-size: 0.8rem; margin-top: 0.25rem; }
+.pm-notice { border-left: 4px solid #6366f1; background: #fff; padding: 0.75rem 1rem; border-radius: 0.25rem; box-shadow: 0 1px 2px rgb(0 0 0 / 0.05); }
+.pm-notice-success { border-left-color: #16a34a; }
+.pm-notice-error { border-left-color: #dc2626; }
+.pm-notice-info { border-left-color: #2563eb; }
+.pm-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.pm-notice-warning { border-left-color: #d97706; }
+.pm-html .pm-card, .pm-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 0.5rem; padding: 1rem 1.25rem; }
+.pm-html .pm-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.pm-html .pm-stat { font-size: 1.75rem; font-weight: 700; }
+.pm-html .pm-muted { color: #64748b; }
+.pm-html .pm-badge { display: inline-block; padding: 0.1rem 0.5rem; border-radius: 9999px; background: #eef2ff; color: #4338ca; font-size: 0.75rem; font-weight: 600; }
+
+/* Release notes (About screen) */
+.cms-notes code { font-size: 0.85em; background: var(--color-slate-100); border-radius: 0.25rem; padding: 0.05rem 0.3rem; color: var(--color-slate-800); overflow-wrap: anywhere; }
+.cms-notes a { color: var(--color-brand-700); text-decoration: underline; }
+.cms-notes strong { color: var(--color-slate-900); }
+
+/* Full-width page headers (About, System Status) pull up into the page padding; when notices are shown above
+   them, they start below the notices instead of covering them. */
+.cms-notices:not(:empty) + .cms-bleed-top { margin-top: 0 !important; margin-left: 0 !important; margin-right: 0 !important; }
+.cms-notices:not(:empty) + .cms-bleed-top > :first-child, .cms-notices:not(:empty) + .cms-bleed-top.border-b { border-radius: 0.75rem; }
+.cms-notices:not(:empty) + .cms-bleed-top.border-b { border-width: 1px; }
+
+/* Boxes people can drag into their own order (SortableBoxes, 2.19.0). */
+[data-sort-column] > * > [data-sort-handle], [data-sort-column] > * > [data-sort-handle] > button,
+[data-sort-column] > * > * > [data-sort-handle] { cursor: move; }
+[data-sort-dragging] { opacity: .75; box-shadow: 0 10px 30px -8px rgb(15 23 42 / .35), 0 0 0 2px var(--color-brand-500); border-radius: .5rem; position: relative; z-index: 5; }
+body[data-sort-busy], body[data-sort-busy] * { cursor: move !important; user-select: none !important; }
+
+/* Phones and small tablets (2.20.6) ------------------------------------------------------------------------------ */
+@layer base {
+    /* A grid column grows to fit a wide table unless its items may shrink; utilities like min-w-* still win. */
+    .grid > * { min-width: 0; }
+    /* Long words, paths and URLs wrap instead of widening the page. */
+    main { overflow-wrap: break-word; }
+    main :where(input, select, textarea) { max-width: 100%; }
+}
+@media (max-width: 767px) {
+    /* Extension tables scroll sideways inside the page instead of widening it. */
+    .pm-html table.pm-table, .pm-table { display: block; position: relative; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .pm-html .pm-table th, .pm-html .pm-table td, .pm-table th, .pm-table td { overflow-wrap: normal; min-width: 6rem; }
+    .pm-html .pm-table th:has(> input[type='checkbox']), .pm-html .pm-table td:has(> input[type='checkbox']),
+    .pm-table th:has(> input[type='checkbox']), .pm-table td:has(> input[type='checkbox']) { min-width: 0; }
+    /* Settings forms: the label goes above its field. */
+    .pm-form-table, .pm-form-table tbody, .pm-form-table tr, .pm-form-table th, .pm-form-table td { display: block; width: 100%; }
+    .pm-form-table th { padding: 0.75rem 0 0.25rem; }
+    .pm-form-table td { padding: 0 0 0.75rem; }
+    .pm-html :where(input:not([type='checkbox'], [type='radio']), select, textarea) { max-width: 100%; }
+    .pm-html .pm-grid { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); }
+}
+
+/* List tables as stacked cards on phones (2.20.6): checkbox on the left, the main column first, then each other
+   column with its heading. Columns hidden in View Options stay hidden. */
+@media (max-width: 639px) {
+    table.cms-list { display: block; }
+    table.cms-list thead { display: none; }
+    table.cms-list tbody { display: block; }
+    table.cms-list tbody tr { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); column-gap: 0.25rem; padding: 0.5rem 0.75rem; }
+    table.cms-list tbody td { display: block; grid-column: 2; padding: 0.2rem 0 !important; text-align: left !important; min-width: 0; border: 0; }
+    table.cms-list tbody td:first-child:has(> input[type='checkbox']), table.cms-list tbody td:first-child:empty { grid-column: 1; grid-row: 1 / span 20; padding-top: 0.35rem !important; }
+    table.cms-list tbody td[colspan] { grid-column: 1 / -1; }
+    table.cms-list tbody td[data-label]:not([data-label=''])::before {
+        content: attr(data-label); display: block; font-family: var(--font-sans); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: #64748b;
+    }
+    table.cms-list tbody td:nth-child(2)::before { display: none !important; }
+    table.cms-list tbody td:empty:not(:first-child) { display: none; }
+    table.cms-list tbody td[hidden], table.cms-list tbody td[style*='display: none'] { display: none !important; }
+    table.cms-list .md\:opacity-0 { opacity: 1; }
+}

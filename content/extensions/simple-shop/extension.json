@@ -1,0 +1,14 @@
+{
+    "name": "Simple Shop",
+    "slug": "simple-shop",
+    "version": "2.1.0",
+    "description": "Turns the site into a store — products (custom entry type), categories, cart & checkout shortcodes, orders, a Shop admin menu, a settings page under Configuration, a tool under Tools, a dashboard card and a React reports screen. A reference implementation of the BoholwebCMS extension API.",
+    "author": "BoholwebWP",
+    "homepage": "https://boholwebcms.com",
+    "main": "simple-shop.php",
+    "cms": {
+        "min": "2.10",
+        "max": "2.x"
+    },
+    "php": ">=8.2"
+}

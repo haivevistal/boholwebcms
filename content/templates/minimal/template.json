@@ -1,0 +1,62 @@
+{
+    "name": "Minimal Journal",
+    "version": "2.1.0",
+    "author": "BoholwebWP",
+    "author_website": "https://boholwebwp.com",
+    "update_feed": "https://boholwebcms.com/versions/packages.json",
+    "description": "A quiet, typography-first journal template: one column, generous whitespace, a dark mode switch and nothing that distracts from your writing.",
+    "tags": [
+        "blog",
+        "one-column",
+        "minimal",
+        "dark-mode",
+        "accessibility-ready"
+    ],
+    "screenshot": "screenshot.png",
+    "regions": {
+        "footer": "Footer"
+    },
+    "menus": {
+        "primary": "Primary Menu"
+    },
+    "layout": {
+        "width": 760
+    },
+    "customizer": [
+        {
+            "id": "minimal_style",
+            "title": "Style",
+            "controls": [
+                {
+                    "id": "accent_color",
+                    "label": "Link color",
+                    "type": "color",
+                    "default": "#b45309"
+                },
+                {
+                    "id": "color_scheme",
+                    "label": "Color scheme",
+                    "type": "radio",
+                    "default": "light",
+                    "choices": {
+                        "light": "Light",
+                        "dark": "Dark",
+                        "auto": "Follow the visitor's system"
+                    }
+                },
+                {
+                    "id": "show_excerpts",
+                    "label": "Show excerpts on the homepage",
+                    "type": "checkbox",
+                    "default": true
+                }
+            ]
+        }
+    ],
+    "license": "MIT",
+    "copyright": "© 2026 BoholwebWP",
+    "page_layouts": {},
+    "translation_domain": "minimal",
+    "translations_folder": "/languages",
+    "requires": "2.11"
+}

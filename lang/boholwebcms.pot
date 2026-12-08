@@ -1,0 +1,6040 @@
+# Translation of default.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: default\n"
+
+#: app/Cms/Admin/AboutPage.php:292
+#: app/Cms/Admin/AboutPage.php:295
+msgid " and "
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:146
+msgid "%1$s was updated to version %2$s."
+msgstr ""
+
+#: resources/js/front/template-api.jsx:220
+msgid "%d Comment"
+msgid_plural "%d Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/Cms/Admin/AboutPage.php:288
+msgid "%d bug"
+msgid_plural "%d bugs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/Cms/Admin/AboutPage.php:298
+msgid "%d change"
+msgid_plural "%d changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/Cms/Admin/AboutPage.php:292
+msgid "%d other change"
+msgid_plural "%d other changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/Cms/Admin/AboutPage.php:285
+msgid "%d security issue"
+msgid_plural "%d security issues"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:286
+msgid "(no parent)"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:57
+msgid "(no title)"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:196
+msgid ") failed:"
+msgstr ""
+
+#: resources/js/front/Template.jsx:136
+msgid "). Run"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:51
+msgid ", choose"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:303
+msgid ", which has no API key, so the chat can't start."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:196
+msgid ". The previous version was kept."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:258
+msgid "1 result"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:380
+#: resources/js/admin/Pages/Entries/Revisions.jsx:58
+#: resources/js/admin/Pages/Extensions/History.jsx:95
+msgid "1 revision"
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:29
+msgid "1 unchanged line"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:48
+msgid "1. Upload your WordPress export file"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:159
+msgid "2. Content types"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:197
+msgid "3. Assign authors"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:218
+msgid "4. Options"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:380
+#: resources/js/admin/Pages/Entries/Revisions.jsx:58
+msgid ":count revisions"
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:29
+msgid ":count unchanged lines"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:258
+msgid ":n results"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:95
+msgid ":n revisions"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:545
+msgid "A build is waiting for approval"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:534
+msgid "A clean site for a dive shop in Bohol, like https://example.com"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:46
+msgid "A copy of every file is saved before the :kind is updated, replaced by an upload, or restored. The newest :n are kept."
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:70
+msgid "A copy of the current files was saved."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:307
+msgid "A different package with the folder name"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:223
+msgid "A few places to start building your site."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:115
+msgid "A list of entry categories."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:144
+msgid "A list of your published pages."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:206
+msgid "A menu you built in Design and Branding → Navigation."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:68
+msgid "A revision is kept every time you save a change."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:532
+msgid "A robots.txt file in the public folder is used instead of these rules."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:76
+msgid "A search box for your site."
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:90
+msgid "A short bio. Templates may show it next to your entries."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:306
+msgid "A short phrase that describes your site, shown by most templates under the title."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:176
+msgid "A short summary shown on blog listings and in search results. Leave empty to generate one from the content."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:511
+msgid "A term with this slug already exists."
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:491
+msgid "A welcome entry, an About page, a comment and a draft privacy policy to show how things work."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:312
+msgid "AI provider"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:500
+msgid "API"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:171
+#: resources/js/admin/Pages/Users/Edit.jsx:199
+msgid "API Keys"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:500
+msgid "API Settings"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:109
+msgid "API key"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:109
+msgid "API key (optional — only if your server needs one)"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:109
+msgid "API key (type a new one to replace it)"
+msgstr ""
+
+#: app/Http/Controllers/Admin/UserController.php:289
+msgid "API key revoked."
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:173
+msgid "API keys let apps, scripts and other sites use the REST API (/api/v1) as you, without your real password. Each one can be revoked at any time."
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:95
+#: resources/js/admin/Pages/About/Index.jsx:469
+msgid "About"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:386
+msgid "About every"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:79
+msgid "About sections"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:89
+msgid "About the user"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:200
+msgid "About this site"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:189
+#: resources/js/admin/Pages/Users/Edit.jsx:203
+msgid "Access"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:207
+msgid "Actions"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:124
+#: resources/js/admin/Pages/Appearance/Templates.jsx:112
+#: resources/js/admin/Pages/Appearance/Templates.jsx:158
+#: resources/js/admin/Pages/Extensions/Index.jsx:75
+#: resources/js/admin/Pages/Extensions/Index.jsx:115
+msgid "Activate"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:63
+msgid "Activate after installing"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:342
+msgid "Activate key & Install"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:259
+msgid "Activate with"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:493
+msgid "Activates the example e-commerce extension with products, cart and checkout pages."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:52
+msgid "Activating…"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:57
+msgid "Activation failed"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:290
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:56
+#: resources/js/admin/Pages/Extensions/Index.jsx:25
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:223
+#: resources/js/admin/Pages/Updates/Index.jsx:327
+msgid "Active"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:513
+msgid "Active extensions"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:498
+msgid "Active template"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:226
+msgid "Active template:"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:93
+msgid "Active:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:619
+msgid "Activity"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:280
+#: resources/js/admin/Pages/Entries/Edit.jsx:465
+#: resources/js/admin/Pages/Entries/Edit.jsx:514
+msgid "Add"
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:82
+msgid "Add "
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:193
+msgid "Add API Key"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:557
+msgid "Add Custom Field"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:34
+msgid "Add Entry"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:130
+#: resources/js/admin/Pages/Extensions/Add.jsx:21
+msgid "Add Extension"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:22
+msgid "Add Extensions"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:48
+msgid "Add Media File"
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:83
+#: app/Cms/Content/TaxonomyRegistry.php:61
+msgid "Add New "
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:48
+#: resources/js/admin/Pages/Extensions/Index.jsx:209
+msgid "Add New Extension"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:42
+msgid "Add New Template"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:47
+msgid "Add Page"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:25
+#: resources/js/admin/Pages/Users/Roles.jsx:127
+msgid "Add Role"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:139
+#: resources/js/admin/Pages/Users/Edit.jsx:131
+#: resources/js/admin/Pages/Users/Index.jsx:32
+msgid "Add User"
+msgstr ""
+
+#: app/Cms/Ai/Http/AdminAjax.php:133
+msgid "Add an API key in Configuration → BoholwebAI first."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:210
+msgid "Add extensions"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:421
+msgid "Add features with events and modifiers: Hook::on(), Hook::modify(), Panel::menu() and more."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:472
+msgid "Add items from the column on the left."
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:113
+#: resources/js/admin/Components/RichEditor.jsx:121
+#: resources/js/admin/Components/RichEditor.jsx:169
+msgid "Add media"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:417
+msgid "Add menu items"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:491
+msgid "Add sample content"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:120
+msgid "Add title"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:251
+msgid "Add to"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:98
+#: resources/js/admin/Pages/Appearance/Menus.jsx:138
+msgid "Add to menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:510
+msgid "Add, separate with commas"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:374
+msgid "Added to the generated robots.txt, which already keeps search engines out of /admin/."
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:15
+msgid "Added:"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:97
+msgid "Additional Information"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:308
+msgid "Administration Email Address"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:435
+msgid "Administrator account"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:89
+msgid "Administrators always have every permission (including ones added by extensions), so nobody can lock themselves out."
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:97
+msgid "Align center"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:96
+msgid "Align left"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:98
+msgid "Align right"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:225
+#: resources/js/admin/Pages/Comments/Index.jsx:21
+#: resources/js/admin/Pages/Extensions/Index.jsx:24
+#: resources/js/admin/Pages/Users/Index.jsx:19
+msgid "All"
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:89
+msgid "All "
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:34
+msgid "All Entries"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:47
+msgid "All Pages"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:138
+msgid "All Users"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:51
+msgid "All content"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:98
+#: resources/js/admin/Pages/Media/Index.jsx:93
+msgid "All dates"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:114
+msgid "All files of :name go back to how they were on :date."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:79
+msgid "All groups"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:402
+msgid "All releases"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:184
+msgid "Allow comments"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/Register.jsx:19
+msgid "Already registered? Log in"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:59
+msgid "Also import settings (overwrites current options)"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:166
+msgid "Also in this release"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:234
+msgid "Alt text"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:205
+msgid "Alternative Text"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:56
+msgid "Alternative text"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:296
+msgid "An AI assistant in the admin that builds a new template for this site — with its pages, menus, header, footer, sidebar and widgets — from a description or a site you want it to resemble. Nothing goes live until you click Activate."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:51
+msgid "An image from the media library, optionally linked."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:43
+msgid "Any HTML code — embeds, badges, forms."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:69
+msgid "Application key"
+msgstr ""
+
+#: resources/js/admin/Components/ViewOptions.jsx:86
+#: resources/js/admin/Pages/Comments/Index.jsx:48
+#: resources/js/admin/Pages/Entries/Index.jsx:94
+#: resources/js/admin/Pages/Extensions/Index.jsx:81
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:76
+msgid "Apply"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:90
+msgid "Approve"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:23
+msgid "Approved"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:399
+msgid "Approving comments"
+msgstr ""
+
+#: resources/js/admin/Components/ui.jsx:261
+msgid "Are you sure?"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:252
+msgid "Area to add blocks to"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:93
+msgid "Arguments"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:124
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:178
+msgid "Ask BoholwebAI"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:526
+msgid "Ask an administrator to add an API key."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:369
+#: resources/js/admin/Pages/Install/Wizard.jsx:495
+msgid "Ask search engines not to index this site"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:352
+msgid "Assigned menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:167
+msgid "Attachment details"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:112
+msgid "Audit my site and write a report: what to fix first, why it matters, and exactly how to fix each issue. Save the report to Tools → Site Audit."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:270
+msgid "Auditing the site"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:268
+msgid "Auditing the site…"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:366
+msgid "Authenticate with a full-access API key from"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:64
+#: resources/js/admin/Pages/Entries/Edit.jsx:242
+#: resources/js/admin/Pages/Extensions/Add.jsx:93
+msgid "Author"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:400
+msgid "Auto-approve visitors who already have an approved comment; hold first-time commenters"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:76
+msgid "Automatic update is unavailable for this extension."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:76
+msgid "Automatic update is unavailable for this template."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:85
+msgid "Automatic update is unavailable:"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:114
+msgid "Automatic updates are turned off for this site. Update by uploading a new version manually."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:145
+#: resources/js/admin/Pages/Tools/Index.jsx:14
+#: resources/js/admin/Pages/Tools/Index.jsx:15
+msgid "Available Tools"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:249
+msgid "Available blocks"
+msgstr ""
+
+#: resources/js/admin/Components/FieldRenderer.jsx:244
+msgid "Available tags:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:408
+msgid "Avatar Display"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:407
+#: resources/js/admin/Pages/About/Index.jsx:395
+msgid "Avatars"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:399
+msgid "Avatars are off, so no profile pictures are loaded from other servers."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:398
+msgid "Avatars are on: the browsers of people viewing comments and user lists load profile pictures from Gravatar, using a hash of the email address."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Customize.jsx:112
+#: resources/js/admin/Pages/Install/Wizard.jsx:286
+#: resources/js/admin/Pages/Install/Wizard.jsx:410
+#: resources/js/admin/Pages/Install/Wizard.jsx:550
+msgid "Back"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:61
+msgid "Back to the editor"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:245
+msgid "Back up your database first."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:59
+msgid "Background tasks that BoholwebCMS and your extensions schedule — sending emails later, syncing stock, daily reports. They run every minute from the server cron job."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:37
+msgid "Basic HTML (links, bold, lists) and shortcodes are allowed."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:344
+msgid "Before a template or extension is updated, replaced by an upload or restored, a copy of its files is saved in storage/app/package-history so you can go back (Extensions / Templates → History). 0 turns this off."
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:58
+msgid "Before it was replaced"
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:160
+msgid "Before the first edit"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:223
+msgid "Before we begin, here’s a quick check of your server. Items marked as required must pass; the others are recommended."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:333
+msgid "Behaviour"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:233
+msgid "Best match"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:90
+msgid "Biographical Info"
+msgstr ""
+
+#: app/Cms/Ai/Ai.php:61
+msgid "BoholwebAI"
+msgstr ""
+
+#: app/Cms/Ai/Ai.php:162
+msgid "BoholwebAI can build templates"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:177
+msgid "BoholwebAI can turn this into a plan: what to fix first and how."
+msgstr ""
+
+#: app/Cms/Ai/Ai.php:162
+msgid "BoholwebAI is not ready to build templates"
+msgstr ""
+
+#: app/Cms/Ai/Http/AdminAjax.php:57
+msgid "BoholwebAI is turned off."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:498
+msgid "BoholwebAI settings"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:170
+msgid "BoholwebAI’s report"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:463
+msgid "BoholwebCMS"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:48
+msgid "BoholwebCMS export (JSON)"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:62
+msgid "BoholwebCMS version"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:86
+msgid "Bold"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:16
+msgid "Bring content in from another site. Pick the system you are moving from."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:63
+#: resources/js/admin/Pages/Extensions/Add.jsx:25
+msgid "Browse the directory"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:422
+msgid "Build a site design with React and the template kit."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:324
+msgid "Build navigation menus from your pages, entries, categories and custom links, then choose where your template shows them."
+msgstr ""
+
+#: app/Cms/Ai/Build/Activator.php:66
+#: app/Cms/Ai/Build/Activator.php:159
+#: app/Cms/Ai/Build/Activator.php:187
+#: app/Cms/Ai/Build/Activator.php:225
+#: app/Cms/Ai/Http/AdminAjax.php:186
+msgid "Build not found."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:334
+msgid "Build on it"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:444
+msgid "Build with us"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:277
+msgid "Building the template in your browser"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:276
+msgid "Building the template in your browser…"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:345
+msgid "Builds the JavaScript and CSS"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:424
+msgid "Built with BoholwebCMS"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:309
+msgid "Built with open-source software"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:66
+msgid "Built-in"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:42
+#: resources/js/admin/Pages/Entries/Index.jsx:92
+#: resources/js/admin/Pages/Extensions/Index.jsx:75
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:74
+#: resources/js/admin/Pages/Users/Index.jsx:40
+msgid "Bulk actions"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:91
+msgid "Bulleted list"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:99
+msgid "Bundle not built"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:313
+msgid "Buy"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:139
+msgid "Buy a license"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:296
+msgid "By"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:191
+msgid "CSS + JS"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:192
+msgid "CSS classes (optional)"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:111
+msgid "Can't be activated"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:98
+#: resources/js/admin/Pages/Comments/Index.jsx:163
+#: resources/js/admin/Pages/Comments/Index.jsx:192
+#: resources/js/admin/Pages/Entries/Revisions.jsx:134
+#: resources/js/admin/Pages/Extensions/Add.jsx:148
+msgid "Cancel"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:58
+#: resources/js/admin/Pages/Media/Index.jsx:214
+msgid "Caption"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:58
+msgid "Categories"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:177
+msgid "Categories, tags and other taxonomies"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:59
+msgid "Category"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:450
+msgid "Category base"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:65
+#: resources/js/admin/Pages/Users/Index.jsx:51
+msgid "Change"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Index.jsx:49
+msgid "Change role to…"
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:160
+msgid "Changed outside the editor"
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:66
+msgid "Changed. Restored along with everything else."
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:205
+msgid "Changing extension and template files is disabled (CMS_DISALLOW_FILE_MODS)."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:123
+#: resources/js/admin/Pages/Updates/Index.jsx:96
+msgid "Check again"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:49
+#: resources/js/admin/Pages/Extensions/Index.jsx:55
+msgid "Check for updates"
+msgstr ""
+
+#: app/Cms/Ai/Providers/Provider.php:117
+msgid "Check the API key in Configuration → BoholwebAI."
+msgstr ""
+
+#: app/Cms/Ai/Providers/Provider.php:118
+msgid "Check the model name in Configuration → BoholwebAI."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:150
+msgid "Checked"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:389
+msgid "Checking the live site"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:388
+msgid "Checking the live site…"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:101
+msgid "Checking updates, security, SEO, speed, template and extensions…"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:583
+msgid "Checks your site for security and performance problems and lists everything about the server, database, extensions and template."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:197
+msgid "Child template, built on"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:433
+msgid "Choose a custom URL structure for your entries. Pages always use their (hierarchical) slug."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:209
+msgid "Choose a template"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:160
+msgid "Choose what each WordPress post type becomes here. Products need an extension that adds them (such as Simple Shop) to be active."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:609
+#: resources/js/admin/Pages/Tools/ClearCache.jsx:13
+#: resources/js/admin/Pages/Tools/ClearCache.jsx:14
+msgid "Clear Cache"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ClearCache.jsx:17
+msgid "Clear all caches"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:611
+msgid "Clear caches"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:610
+msgid "Clear the application, view, route and config caches."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ClearCache.jsx:16
+msgid "Clears the application cache plus compiled views, routes and configuration. Extensions can hook"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:385
+msgid "Click “Test connection” to check the details before continuing."
+msgstr ""
+
+#: resources/js/admin/Components/ui.jsx:249
+#: resources/js/admin/Pages/Appearance/Customize.jsx:85
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:170
+#: resources/js/admin/Pages/Media/Index.jsx:174
+#: resources/js/admin/ai/BoholwebAiChat.jsx:499
+msgid "Close"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:588
+msgid "Close BoholwebAI"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:391
+msgid "Close comments automatically on older entries"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:391
+msgid "Close old comments"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:148
+msgid "Code"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:94
+msgid "Code block"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:68
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:51
+msgid "Columns"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:65
+msgid "Comment"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:286
+msgid "Comment *"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:402
+msgid "Comment Moderation"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:107
+#: app/Cms/Core/CoreAdmin.php:385
+#: app/Cms/Core/CoreAdmin.php:643
+#: resources/js/admin/Pages/Comments/Index.jsx:35
+#: resources/js/admin/Pages/Comments/Index.jsx:36
+msgid "Comments"
+msgstr ""
+
+#: app/Http/Controllers/Api/CommentsController.php:95
+#: resources/js/front/template-api.jsx:222
+msgid "Comments are closed."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:405
+msgid "Comments containing any of these words or phrases (one per line) go straight to the Trash."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:403
+msgid "Comments containing any of these words or phrases (one per line) wait for approval."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:85
+msgid "Communication with boholwebcms.com"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:174
+#: resources/js/admin/Pages/About/Index.jsx:429
+msgid "Community"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:398
+msgid "Compare & restore"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:179
+#: resources/js/admin/Pages/Entries/Revisions.jsx:111
+msgid "Compare with"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:162
+msgid "Configuration"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:77
+msgid "Configuration cache"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:259
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:207
+msgid "Configuration → API"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:47
+msgid "Configuration → Writing"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:524
+msgid "Connect an AI provider — Claude, ChatGPT, Gemini, DeepSeek, Groq and more — to start building."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:274
+msgid "Connected"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:338
+#: app/Cms/Admin/AboutPage.php:339
+msgid "Connects the server and the admin screens"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:79
+msgid "Contact Info"
+msgstr ""
+
+#: app/Cms/Content/RevisionPresenter.php:75
+msgid "Content"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:120
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:230
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:232
+#: resources/js/admin/ai/BoholwebAiChat.jsx:124
+msgid "Content Blocks"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:341
+msgid "Content editor"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:93
+msgid "Context (tokens)"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:293
+msgid "Continue"
+msgstr ""
+
+#: app/Cms/Ai/Http/AdminAjax.php:100
+msgid "Conversation not found."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:496
+#: resources/js/admin/ai/BoholwebAiChat.jsx:503
+msgid "Conversations"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:338
+msgid "Convert line breaks in Code-mode content to paragraphs automatically"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:492
+msgid "Cookie notice"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:233
+msgid "Copied"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:226
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:233
+msgid "Copy"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:179
+msgid "Copy it now — it won’t be shown again. Send it as “Authorization: Bearer <password>”, or with HTTP Basic auth and your username:"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:150
+msgid "Copy permissions from"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:130
+#: resources/js/admin/Pages/Entries/Revisions.jsx:36
+msgid "Could not load the comparison."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:148
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:149
+msgid "Could not load the schema."
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:245
+msgid "Could not write the file."
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:235
+msgid "Could not write the files."
+msgstr ""
+
+#: resources/js/admin/Pages/Terms/Index.jsx:87
+msgid "Count"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:133
+msgid "Create"
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:231
+msgid "Create API keys from the admin or while logged in."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:516
+msgid "Create API keys on each user's profile (Users → Profile → API keys). Read-only keys can query but not change anything."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:98
+msgid "Create Extension"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:77
+msgid "Create a New Extension"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:60
+msgid "Create a draft (mutation)"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:427
+msgid "Create a menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:141
+msgid "Create a new user"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:199
+msgid "Create a user for each WordPress author (they can set a password with “Lost your password?”), or give their content to an existing user."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:234
+msgid "Create an API key on your profile (Users → Profile → API keys) and send it as a Bearer token. Read-only keys can run queries but not mutations."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:440
+msgid "Create menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:380
+msgid "Create the database “"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:204
+msgid "Created"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:561
+msgid "Creating tables, roles, your account and default content…"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:326
+msgid "Creator and maintainer of %s"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:171
+msgid "Credits"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:16
+msgid "Critical"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:419
+msgid "Crop thumbnails to exactly this size"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:154
+#: resources/js/admin/Pages/Entries/Revisions.jsx:86
+msgid "Current"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:112
+msgid "Current version"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:544
+msgid "Custom Fields"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:114
+msgid "Custom Links"
+msgstr ""
+
+#: resources/js/admin/Components/FieldRenderer.jsx:237
+msgid "Custom Structure"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:70
+msgid "Custom entry type: %s"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:449
+msgid "Custom structures for category and tag URLs. Leave blank for the defaults."
+msgstr ""
+
+#: resources/js/admin/Components/FieldRenderer.jsx:173
+msgid "Custom:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:95
+#: resources/js/admin/Pages/Dashboard.jsx:145
+#: resources/js/admin/Pages/Dashboard.jsx:153
+msgid "Dashboard"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:550
+#: resources/js/admin/Pages/Install/Wizard.jsx:17
+msgid "Database"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:281
+msgid "Database connection"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:330
+msgid "Database file"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:337
+msgid "Database host"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:343
+msgid "Database name"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:300
+msgid "Database type"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:316
+msgid "Date Format"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:392
+msgid "Days before closing"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:75
+#: resources/js/admin/Pages/Extensions/Index.jsx:108
+msgid "Deactivate"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:68
+msgid "Debug mode"
+msgstr ""
+
+#: resources/js/admin/Components/FieldRenderer.jsx:121
+#: resources/js/admin/Pages/Terms/Index.jsx:108
+msgid "Default"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:335
+msgid "Default Editor"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:331
+msgid "Default Entry Category"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:333
+msgid "Default Entry Status"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:384
+msgid "Default entry settings"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:66
+msgid "Default template"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:461
+msgid "Defaults to the site title"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:149
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:214
+#: resources/js/admin/Pages/Extensions/Index.jsx:75
+#: resources/js/admin/Pages/Extensions/Index.jsx:138
+#: resources/js/admin/Pages/Terms/Index.jsx:117
+msgid "Delete"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:104
+#: resources/js/admin/Pages/Entries/Index.jsx:243
+msgid "Delete Permanently"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:511
+msgid "Delete conversation"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:548
+msgid "Delete menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:103
+#: resources/js/admin/Pages/Media/Index.jsx:171
+msgid "Delete permanently"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:103
+#: resources/js/admin/Pages/Entries/Index.jsx:242
+msgid "Delete permanently?"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:533
+msgid "Delete public/robots.txt to use the generated one (it lists your sitemap)."
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:72
+msgid "Delete role"
+msgstr ""
+
+#: resources/js/admin/Pages/Terms/Index.jsx:73
+msgid "Delete selected"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:79
+msgid "Delete the selected extensions and their data?"
+msgstr ""
+
+#: resources/js/admin/Pages/Terms/Index.jsx:71
+msgid "Delete the selected items?"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:75
+msgid "Delete the selected tasks and their logs?"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Index.jsx:44
+msgid "Delete the selected users? Their content will be moved to the trash."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:456
+msgid "Delete this conversation? Its build is kept."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:449
+msgid "Delete this draft template and its draft pages?"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:170
+msgid "Delete this file permanently?"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:67
+msgid "Delete this saved version"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:68
+msgid "Delete this saved version?"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:530
+msgid "Describe the site you want."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:574
+msgid "Describe the site, or paste a URL to mimic…"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:90
+#: resources/js/admin/Pages/Extensions/Index.jsx:93
+#: resources/js/admin/Pages/Media/Index.jsx:218
+#: resources/js/admin/Pages/Terms/Index.jsx:56
+#: resources/js/admin/Pages/Terms/Index.jsx:85
+msgid "Description"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:422
+msgid "Design a template"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:117
+msgid "Design and Branding"
+msgstr ""
+
+#: app/Cms/Content/RevisionPresenter.php:96
+msgid "Design and settings data"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:201
+msgid "Dimensions:"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:484
+msgid "Directories and sizes"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:404
+msgid "Disallowed Comment Keys"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:213
+#: resources/js/admin/ai/BoholwebAiChat.jsx:213
+msgid "Discard this draft"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:56
+msgid "Discarded"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:382
+#: resources/js/admin/Pages/Entries/Edit.jsx:183
+msgid "Discussion"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:382
+msgid "Discussion Settings"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:82
+msgid "Disk space"
+msgstr ""
+
+#: resources/js/admin/Components/ui.jsx:123
+#: resources/js/admin/Pages/Dashboard.jsx:219
+msgid "Dismiss"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:514
+msgid "Display location"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:85
+msgid "Display name"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:348
+msgid "Don’t have one yet? Buy a license"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:406
+msgid "Don’t worry — you can change all of this later in Settings."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:211
+msgid "Down"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:64
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:125
+msgid "Download"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Export.jsx:46
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:51
+msgid "Download Export File"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:76
+msgid "Download Ollama"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:220
+msgid "Download and import file attachments (images, PDFs…) into the media library"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:402
+msgid "Download any version and read its notes."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:26
+msgid "Download size"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:64
+msgid "Download version :v"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Export.jsx:19
+msgid "Download your content as a JSON file. You can restore it here, or move it to another BoholwebCMS site with Tools → Import."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:573
+msgid "Download your entries, pages, custom entry types, terms, comments and settings as a JSON file."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:257
+msgid "Downloading, verifying and installing. Please keep this page open."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:50
+msgid "Draft"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:468
+msgid "Drag items to reorder them. Open an item to rename it, nest it under the item above, or remove it."
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:62
+msgid "Drop files here"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:140
+msgid "Drop files here, or"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:211
+#: resources/js/admin/Pages/Entries/Index.jsx:249
+msgid "Duplicate"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:388
+msgid "Each request identifies the site like this — nothing else about your site, your visitors or your content is sent:"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:146
+msgid "Each time you save this file, the earlier text is kept here."
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:95
+#: resources/js/admin/Pages/Entries/Edit.jsx:147
+#: resources/js/admin/Pages/Entries/Index.jsx:248
+#: resources/js/admin/Pages/Extensions/Index.jsx:122
+#: resources/js/admin/Pages/Terms/Index.jsx:111
+msgid "Edit"
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:84
+#: app/Cms/Content/TaxonomyRegistry.php:62
+msgid "Edit "
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:160
+msgid "Edit Comment"
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:90
+msgid "Edit Profile"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:79
+msgid "Edited files"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:122
+msgid "Editing raw HTML"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:457
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:39
+#: resources/js/admin/Pages/Comments/Index.jsx:173
+#: resources/js/front/template-api.jsx:271
+msgid "Email"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:80
+msgid "Email (required)"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:457
+msgid "Email Settings"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:78
+msgid "Email sending"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:378
+msgid "Email settings"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:108
+msgid "Empty Trash"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:506
+msgid "Enable GraphQL API at /graphql (same accounts, API keys and permissions as the REST API)"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:363
+msgid "Enable the MCP endpoint"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:470
+msgid "Encryption"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:515
+#: resources/js/admin/ai/AiSettingsScreen.jsx:362
+msgid "Endpoint"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:207
+msgid "Endpoint:"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:318
+msgid "Enter"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:138
+msgid "Enter a license key for this package."
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:30
+msgid "Enter a new password below, or use the suggested one."
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:282
+msgid "Enter the database details from your hosting control panel (cPanel, Plesk, DirectAdmin, Forge…). If you’re not sure, ask your host."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:347
+msgid "Enter the license key from your purchase email. It is checked with boholwebcms.com and then the package is downloaded and verified."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:78
+msgid "Enter valid license key for automatic updates."
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ForgotPassword.jsx:26
+msgid "Enter your username or email address. You will receive an email with a link to create a new password."
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:33
+#: app/Cms/Core/CoreContent.php:34
+#: resources/js/admin/Pages/Users/Index.jsx:67
+msgid "Entries"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:189
+msgid "Entries Page"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:358
+msgid "Entries page"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:360
+msgid "Entries per list page"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:34
+#: resources/js/admin/Layouts/AdminLayout.jsx:68
+msgid "Entry"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Hooks.jsx:42
+msgid "Entry types"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:560
+msgid "Environment settings"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Hooks.jsx:18
+msgid "Events and modifiers with callbacks attached during this request (core, active extensions and the active template). Hooks triggered later in the request — e.g. front-end only ones — may not appear."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:456
+msgid "Every hook registered on this site is listed in"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:341
+msgid "Every save that changes an entry, page or custom entry — and every save in the template and extension file editors — keeps a copy you can compare and restore. The oldest are deleted beyond this number (per entry, per file); 0 stops keeping new ones (existing revisions stay)."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:416
+msgid "Every uploaded image is also saved in these sizes (maximum width and height, in pixels)."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:366
+msgid "Everything checks out. No problems found."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:366
+msgid "Example client config:"
+msgstr ""
+
+#: app/Cms/Content/RevisionPresenter.php:76
+#: resources/js/admin/Pages/Entries/Edit.jsx:174
+msgid "Excerpt"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:132
+msgid "Expires"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:147
+#: app/Cms/Core/CoreAdmin.php:572
+#: resources/js/admin/Pages/Tools/Export.jsx:18
+#: resources/js/admin/Pages/Tools/Export.jsx:19
+msgid "Export"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:574
+msgid "Export content"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:92
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:216
+msgid "Extension"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:133
+msgid "Extension File Editor"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:66
+msgid "Extension activated."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:63
+msgid "Extension and template updates"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:67
+msgid "Extension deactivated."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:87
+msgid "Extension name"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:127
+#: resources/js/admin/Pages/Extensions/History.jsx:39
+#: resources/js/admin/Pages/Extensions/Index.jsx:43
+#: resources/js/admin/Pages/Extensions/Index.jsx:45
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:212
+msgid "Extensions"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:22
+msgid "Extensions add features to your site. Install one from the BoholwebCMS directory, upload an extension packaged as a .zip, or generate a starter extension and build your own."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:288
+msgid "Extensions and templates on this site"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:405
+msgid "Extensions you install may collect or send other data — check their descriptions."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:241
+msgid "Feature release"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:337
+msgid "Featured image"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:362
+msgid "Feeds show for each entry"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:242
+#: resources/js/admin/Pages/Media/Index.jsx:222
+msgid "File URL"
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:195
+msgid "File editing is disabled."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:71
+msgid "File editors"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:198
+msgid "File name:"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:200
+msgid "File size:"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:199
+msgid "File type:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:376
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:106
+msgid "Files"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:81
+msgid "Files changed in the :kind file editor. Open one to compare its revisions and restore one (the newest :n of each file are kept)."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:577
+msgid "Filesystem permissions"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:104
+msgid "Filter"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:236
+msgid "Filter by tag"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Hooks.jsx:20
+msgid "Filter…"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:99
+msgid "Find a type or field…"
+msgstr ""
+
+#: app/Http/Middleware/HandleInertiaRequests.php:146
+#: resources/js/admin/Pages/Updates/Index.jsx:109
+msgid "Finish the update"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:66
+msgid "First Name"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:52
+msgid "Fix:"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:350
+msgid "FlexiBuild is active — new pages are created as editable FlexiBuild designs."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:351
+msgid "FlexiBuild is installed but inactive — new pages use the standard editor. Activate FlexiBuild to edit them visually."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:352
+msgid "FlexiBuild is not installed — new pages use the standard editor."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:334
+msgid "Floating chat"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:578
+msgid "Folders the web server must be able to write to."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:337
+msgid "Formatting"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:133
+msgid "Four quick steps. You’ll need your database name, username and password from your hosting provider."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:230
+#: resources/js/admin/Components/PackageDirectory.jsx:292
+#: resources/js/admin/ai/AiSettingsScreen.jsx:47
+msgid "Free"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:230
+msgid "Free & paid"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:329
+msgid "Free and local models are fine for small changes; for building a whole template, larger models give much better results."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:28
+msgid "Free models only"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:128
+msgid "Free tiers"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:281
+msgid "From"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:49
+msgid "From another BoholwebCMS site (Tools → Export). Items whose slug already exists are skipped."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:462
+msgid "From email"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:461
+msgid "From name"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:51
+msgid "From this revision to the current version"
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:128
+msgid "From this revision to the file now"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:233
+msgid "From your app"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:188
+msgid "Front Page"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:128
+msgid "Front page"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:52
+#: app/Cms/Core/CoreAdmin.php:301
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:62
+msgid "General"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:301
+msgid "General Settings"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:408
+msgid "General settings"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:452
+#: resources/js/admin/Pages/Users/Edit.jsx:114
+msgid "Generate"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:52
+msgid "Generate password"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:79
+msgid "Generates"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ForgotPassword.jsx:42
+msgid "Get New Password"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:76
+msgid "Get a key"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:81
+msgid "Get a license"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:333
+msgid "Give copies to others, with or without your changes."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:443
+msgid "Give it a name, then add pages, entries, categories or links from the left."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:362
+msgid "Good"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:504
+msgid "GraphQL"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:67
+#: app/Cms/Core/CoreAdmin.php:505
+msgid "GraphQL API"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:593
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:206
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:207
+msgid "GraphQL Explorer"
+msgstr ""
+
+#: app/Http/Middleware/GraphQLAuthenticate.php:32
+msgid "GraphQL is enabled, but its library is missing: run \"composer install\" in the site folder."
+msgstr ""
+
+#: app/Http/Middleware/GraphQLAuthenticate.php:29
+msgid "GraphQL is not enabled on this site (Configuration → API)."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:103
+msgid "Great job! Everything is running smoothly here."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:191
+msgid "H1"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:45
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:191
+msgid "HTML"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:343
+msgid "HTTP requests from the browser"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:70
+msgid "HTTPS"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:495
+msgid "Handy while you’re still building the site. Most search engines respect this, but it isn’t guaranteed."
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:81
+msgid "Heading 1"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:82
+msgid "Heading 2"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:83
+msgid "Heading 3"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:84
+msgid "Heading 4"
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:79
+#: resources/js/front/template-api.jsx:399
+msgid "Hi,"
+msgstr ""
+
+#: app/Cms/Content/RevisionPresenter.php:112
+msgid "Hidden from search engines"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:197
+msgid "Hide"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:195
+msgid "Hide (View Options brings it back)"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:117
+msgid "Hide empty categories"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:287
+msgid "Hide from search engines (adds “noindex” and leaves it out of the sitemap)"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:496
+msgid "Hides detailed error messages from visitors (recommended on live servers)."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:153
+#: resources/js/admin/Pages/Entries/Revisions.jsx:71
+#: resources/js/admin/Pages/Extensions/History.jsx:29
+#: resources/js/admin/Pages/Extensions/History.jsx:31
+#: resources/js/admin/Pages/Extensions/Index.jsx:130
+msgid "History"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:399
+msgid "Hold every comment for approval"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:401
+msgid "Hold if it contains at least"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:98
+msgid "Home"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:356
+msgid "Homepage"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:599
+#: resources/js/admin/Pages/Tools/Hooks.jsx:17
+#: resources/js/admin/Pages/Tools/Hooks.jsx:18
+msgid "Hooks Inspector"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:114
+msgid "Horizontal line"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:458
+msgid "How the site sends email (password resets, notifications, extension emails). Leave “Mailer” on “Server default” to use the MAIL_* values in .env."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:314
+msgid "I have a license key"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:342
+msgid "Icons"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:143
+msgid "If the live check fails, the site switches back automatically. You can also roll back later."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:55
+msgid "Image"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:416
+msgid "Image sizes"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:191
+msgid "Images without alt"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:146
+#: app/Cms/Core/CoreAdmin.php:577
+#: resources/js/admin/Pages/Tools/Import.jsx:15
+#: resources/js/admin/Pages/Tools/Import.jsx:16
+msgid "Import"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:30
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:32
+msgid "Import WordPress"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:221
+msgid "Import comments"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:579
+msgid "Import content"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:578
+msgid "Import content from a BoholwebCMS JSON export file."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:23
+msgid "Import posts (as entries), pages, products, custom post types, media, comments, custom fields, categories, tags and menus from a WordPress export file (WordPress → Tools → Export → All content)."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:343
+msgid "In plain words, you may:"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:87
+msgid "In reply to"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:66
+msgid "In response to"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:51
+msgid "In your WordPress admin go to"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:26
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:223
+msgid "Inactive"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:51
+msgid "Inactive blocks"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:64
+#: app/Cms/Admin/SystemStatus.php:517
+msgid "Inactive extensions"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:65
+#: app/Cms/Admin/SystemStatus.php:509
+msgid "Inactive templates"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Export.jsx:42
+msgid "Include comments"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Export.jsx:43
+msgid "Include settings (options)"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:405
+msgid "Information needed"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:102
+msgid "Insert link"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:129
+msgid "Insert shortcode"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:601
+msgid "Inspect hooks"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:340
+#: resources/js/admin/Pages/Extensions/Add.jsx:142
+#: resources/js/admin/Pages/Extensions/Index.jsx:265
+#: resources/js/admin/Pages/Install/Wizard.jsx:19
+#: resources/js/admin/Pages/Install/Wizard.jsx:413
+msgid "Install"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:318
+#: resources/js/admin/Components/PackageDirectory.jsx:343
+msgid "Install & Activate"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:317
+#: resources/js/admin/Pages/Appearance/Templates.jsx:246
+#: resources/js/admin/Pages/Extensions/Add.jsx:72
+msgid "Install Now"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:146
+msgid "Install anyway"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:493
+msgid "Install the Simple Shop demo"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:21
+#: resources/js/admin/Components/PackageDirectory.jsx:290
+msgid "Installed"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:128
+msgid "Installed Extensions"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:325
+#: resources/js/admin/Pages/About/Index.jsx:71
+#: resources/js/admin/Pages/Updates/Index.jsx:202
+msgid "Installed version"
+msgstr ""
+
+#: app/Http/Controllers/Api/CommentsController.php:92
+msgid "Invalid entry id."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:366
+msgid "Invalid image id."
+msgstr ""
+
+#: app/Http/Controllers/Api/CommentsController.php:101
+msgid "Invalid parent comment."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:363
+#: app/Http/Controllers/Api/ContentController.php:521
+msgid "Invalid parent."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:339
+msgid "It copies layout and style only — never text, logos or photos."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:138
+msgid "It takes a few seconds: it loads your home page and recent pages, then checks everything else on the server."
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:87
+msgid "Italic"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Hooks.jsx:48
+msgid "JavaScript API"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:130
+msgid "Key"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:71
+msgid "Key in .env"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:72
+#: resources/js/admin/ai/AiSettingsScreen.jsx:146
+msgid "Key saved"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:263
+msgid "Key saved."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:328
+msgid "Keys are encrypted with the site's APP_KEY and never shown again. They can also be set in .env as CMS_AI_<PROVIDER>_KEY — for example CMS_AI_ANTHROPIC_KEY, CMS_AI_OPENAI_KEY, CMS_AI_GEMINI_KEY, CMS_AI_DEEPSEEK_KEY or CMS_AI_GROQ_KEY (Ollama: CMS_AI_OLLAMA_URL)."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:76
+msgid "Language"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:423
+msgid "Large max height"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:422
+msgid "Large max width"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:235
+msgid "Large sites take a while — keep this page open until it says Done."
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:67
+msgid "Largest file you can upload:"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:206
+msgid "Last IP"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:69
+msgid "Last Name"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:205
+msgid "Last Used"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:134
+#: resources/js/admin/Pages/Appearance/Templates.jsx:47
+#: resources/js/admin/Pages/Extensions/Index.jsx:53
+msgid "Last checked"
+msgstr ""
+
+#: app/Http/Controllers/Frontend/SeoController.php:44
+msgid "Last modified"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:215
+msgid "Last update"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:31
+msgid "Latest entries"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:291
+msgid "Layout"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:249
+msgid "Leave a Reply"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:474
+msgid "Leave blank to keep the saved password."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Customize.jsx:85
+msgid "Leave without publishing your changes?"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:508
+msgid "Let anyone read the schema (needed by tools like GraphiQL, Apollo and codegen). Administrators can always read it."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:501
+msgid "Let apps, headless front ends and other tools read and change your content. The REST API is always at /api/v1; GraphQL is optional."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:339
+msgid "Let the AI read public web pages pasted into the chat"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:309
+msgid "Let visitors create their own accounts"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:394
+msgid "Let visitors reply to other comments"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:361
+msgid "Lets Claude Desktop, Claude Code, Codex, Gemini CLI or any MCP client use this site's builder tools. They work on drafts; activation still needs your click in the chat."
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:235
+msgid "Let’s go"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:132
+msgid "Let’s set up your new site"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:395
+msgid "Levels deep"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:120
+#: resources/js/admin/Pages/About/Index.jsx:343
+#: resources/js/admin/Pages/Extensions/Index.jsx:146
+#: resources/js/admin/Pages/Install/Wizard.jsx:166
+msgid "License"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:143
+#: resources/js/admin/Components/PackageDirectory.jsx:350
+msgid "License key"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:101
+msgid "License needed"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:281
+msgid "License."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:99
+msgid "Licensed"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:131
+msgid "Licensed to"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:124
+msgid "Link text"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:57
+msgid "Link to"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:39
+msgid "List"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:54
+msgid "Live"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:53
+msgid "Live — checking"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:191
+msgid "Load"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:32
+msgid "Load models"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:197
+#: resources/js/admin/Components/PackageDirectory.jsx:335
+msgid "Load more"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:99
+msgid "Loading"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:100
+msgid "Loading pages"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:71
+msgid "Loading the directory…"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:89
+msgid "Loading the schema…"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:99
+msgid "Loading your pages as a visitor…"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:32
+msgid "Loading…"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:351
+msgid "Location"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:371
+msgid "Locations without a menu use the template’s default (for the primary menu: your published pages)."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:278
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:97
+msgid "Log"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/Login.jsx:21
+#: resources/js/admin/Pages/Auth/Login.jsx:56
+#: resources/js/admin/Pages/Install/Wizard.jsx:530
+msgid "Log In"
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:100
+#: resources/js/front/template-api.jsx:400
+msgid "Log Out"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:258
+msgid "Log out?"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:258
+msgid "Logged in as"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ForgotPassword.jsx:16
+msgid "Lost Password"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/Login.jsx:25
+msgid "Lost your password?"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:67
+msgid "MB. Allowed:"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:360
+msgid "MCP server"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:267
+msgid "Made by"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:465
+#: app/Cms/Core/CoreAdmin.php:466
+msgid "Mailer"
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:114
+msgid "Main menu"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:241
+msgid "Maintenance"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:123
+msgid "Maintenance and security updates"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:423
+msgid "Make a translation template with php tools/make-pot.php and add lang/{locale}.json."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:334
+msgid "Make and sell extensions, templates and sites built with it."
+msgstr ""
+
+#: app/Http/Middleware/ApiAuthenticate.php:62
+msgid "Malformed Basic authorization header."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:213
+msgid "Manage comments"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:229
+msgid "Manage extensions"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:194
+msgid "Manage license"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:241
+msgid "Manage templates"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:111
+msgid "Managed in .env"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:58
+msgid "Max"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:345
+msgid "Max output per AI turn"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:65
+msgid "Maximum size:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:414
+#: resources/js/admin/Layouts/AdminLayout.jsx:70
+msgid "Media"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:112
+#: resources/js/admin/Pages/Media/Index.jsx:44
+#: resources/js/admin/Pages/Media/Index.jsx:46
+msgid "Media Library"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:414
+msgid "Media Settings"
+msgstr ""
+
+#: app/Http/Controllers/Api/MediaController.php:164
+msgid "Media files can’t be trashed. Add force=true to delete."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:521
+msgid "Media handling"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:295
+msgid "Media library"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:89
+#: resources/js/admin/Pages/Install/Wizard.jsx:658
+msgid "Medium"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:421
+msgid "Medium max height"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:420
+msgid "Medium max width"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:309
+msgid "Membership"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:208
+msgid "Menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:436
+#: resources/js/admin/Pages/Appearance/Menus.jsx:449
+msgid "Menu name"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:446
+#: resources/js/admin/Pages/Appearance/Menus.jsx:467
+msgid "Menu structure"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:572
+msgid "Message BoholwebAI"
+msgstr ""
+
+#: app/Cms/Content/RevisionPresenter.php:111
+#: app/Cms/Core/CoreAdmin.php:283
+msgid "Meta description"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:167
+msgid "Missing"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:24
+msgid "Model"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:398
+msgid "Moderation"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:163
+msgid "Monthly archive links."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:326
+msgid "More details"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:37
+#: resources/js/admin/Pages/Updates/Index.jsx:350
+msgid "More information"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:129
+msgid "More providers"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:233
+msgid "Most installed"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:206
+#: resources/js/admin/Pages/Dashboard.jsx:185
+#: resources/js/admin/Pages/Dashboard.jsx:189
+msgid "Move"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:180
+#: resources/js/admin/Pages/Dashboard.jsx:187
+msgid "Move down"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:256
+msgid "Move to Trash"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:204
+msgid "Move to area"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:207
+msgid "Move to…"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:177
+#: resources/js/admin/Pages/Dashboard.jsx:183
+msgid "Move up"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:33
+msgid "Moves posts (as entries), pages, products, custom post types, media, comments, custom fields, categories, tags and menus from a WordPress site."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:88
+msgid "My Awesome Extension"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:421
+msgid "My Awesome Site"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:233
+#: resources/js/admin/Pages/Comments/Index.jsx:172
+#: resources/js/admin/Pages/Entries/Edit.jsx:548
+#: resources/js/admin/Pages/Terms/Index.jsx:39
+#: resources/js/admin/Pages/Terms/Index.jsx:84
+msgid "Name"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:389
+msgid "Name and email"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:73
+msgid "Name shown on the site"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:172
+msgid "Name your template"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:121
+#: resources/js/admin/Pages/Appearance/Menus.jsx:323
+#: resources/js/admin/Pages/Appearance/Menus.jsx:324
+#: resources/js/admin/ai/BoholwebAiChat.jsx:120
+msgid "Navigation"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:188
+msgid "Navigation label"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:306
+msgid "Needs:"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:132
+msgid "Never"
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:64
+#: resources/js/admin/Pages/Updates/Index.jsx:128
+msgid "New"
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:85
+msgid "New "
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:185
+msgid "New API Key Name"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:497
+msgid "New conversation"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:143
+msgid "New license key"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:44
+msgid "New password"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:177
+msgid "New password for %s:"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:65
+msgid "New revisions are not being kept (Configuration → Writing → Revisions to keep is 0)."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:173
+msgid "New version"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:104
+msgid "Newer"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:104
+msgid "Newer revision"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:233
+msgid "Newest"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:401
+msgid "News, downloads and every release."
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:88
+#: app/Cms/Content/TaxonomyRegistry.php:65
+msgid "No "
+msgstr ""
+
+#: app/Cms/Ai/Ai.php:164
+msgid "No AI provider key is set (Configuration → BoholwebAI). "
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:137
+msgid "No audit yet."
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:134
+msgid "No comments found."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:276
+msgid "No comments yet."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:515
+msgid "No conversations yet."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:64
+msgid "No cron job is running, so tasks only run when someone visits the site. Add this to your server’s cron jobs (CloudPanel: Site → Cron Jobs):"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:208
+msgid "No extensions found."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:230
+msgid "No extensions installed."
+msgstr ""
+
+#: app/Http/Controllers/Api/MediaController.php:85
+msgid "No file was sent."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:84
+msgid "No files have been edited."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:74
+#: resources/js/admin/ai/AiSettingsScreen.jsx:146
+msgid "No key"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:70
+#: resources/js/admin/ai/AiSettingsScreen.jsx:146
+msgid "No key needed"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:193
+msgid "No media found. Upload some files first."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:216
+msgid "No models found."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:260
+msgid "No models found. "
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:76
+msgid "No problems found."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:176
+msgid "No release notes were found for this version."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:33
+#: resources/js/admin/Pages/Updates/Index.jsx:31
+msgid "No release notes were published for this version."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:68
+msgid "No revisions yet"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:50
+msgid "No saved versions yet."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:529
+msgid "No sitemap is published."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:169
+msgid "No tasks found."
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Index.jsx:124
+msgid "No users found."
+msgstr ""
+
+#: app/Cms/Ai/Template/TemplateBuilder.php:102
+msgid "Node.js 20+ was not found. Install it or set CMS_AI_NODE_BINARY to its full path."
+msgstr ""
+
+#: resources/js/admin/Pages/Terms/Index.jsx:19
+msgid "None"
+msgstr ""
+
+#: app/Cms/Api/RestError.php:36
+msgid "Not found."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:113
+msgid "Not saved yet — click Save Changes, or Test connection to check and save it."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:32
+msgid "Not scored"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:494
+msgid "Not set up yet"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:157
+msgid "Not yet"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:18
+msgid "Note"
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:52
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:188
+msgid "Nothing changed in this save."
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:70
+msgid "Nothing changed since the last saved copy."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:74
+msgid "Nothing found."
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:141
+msgid "Nothing in the media library matches."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:265
+msgid "Nothing matches your search."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:493
+msgid "Notice text"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:31
+msgid "Number of items"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:92
+msgid "Numbered list"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:548
+msgid "Off. Tick “GraphQL API” and save to turn it on."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:327
+msgid "Official"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:27
+msgid "Official directory · signed"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:103
+msgid "Older"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:103
+msgid "Older revision"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:139
+msgid "Older →"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:551
+msgid "On"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:130
+msgid "On your own server"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:41
+msgid "One entry by slug"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:588
+msgid "One report on updates, security, SEO, speed, the template and extensions — with the server details. BoholwebAI can explain it and plan the fixes."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:121
+msgid "One report on updates, security, SEO, speed, your template and extensions, with the server details. Your pages are loaded the way visitors see them."
+msgstr ""
+
+#: app/Cms/Ai/Build/Activator.php:189
+msgid "Only an activated build can be rolled back."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:117
+msgid "Only files change: the extension’s data and database tables stay as they are. If the newer version changed them, check that the older one still works with them."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:90
+msgid "Only from category"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:390
+msgid "Only logged-in users can comment"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:144
+msgid "Only users who can switch templates can activate."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:53
+msgid "Open"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:588
+msgid "Open BoholwebAI"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:525
+msgid "Open BoholwebAI settings"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:212
+msgid "Open Configuration"
+msgstr ""
+
+#: app/Http/Middleware/HandleInertiaRequests.php:155
+msgid "Open System Updates"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:386
+msgid "Open comments on new entries by default"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:553
+msgid "Open conversation"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:595
+msgid "Open explorer"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:196
+msgid "Open in a new tab"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:552
+msgid "Open the GraphQL explorer"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:208
+msgid "Open the Site Designer"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:250
+msgid "Open the directory"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:449
+msgid "Optional"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:489
+msgid "Options"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:574
+msgid "Or tell me what to change…"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:574
+msgid "Or type the template name…"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:296
+msgid "Order"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:199
+msgid "Original:"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:109
+msgid "Other"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:50
+msgid "Other (type a model id)…"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:388
+msgid "Other comment settings"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:343
+msgid "Our brand colours are #0e7490 and #f59e0b. Always add a WhatsApp button. Write in English."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:214
+msgid "Out"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:218
+msgid "Output of any shortcode, e.g. [recent_entries count=\"3\"]."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:61
+msgid "PHP extensions"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:337
+msgid "PHP framework"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:60
+#: resources/js/admin/Pages/Updates/Index.jsx:209
+msgid "PHP version"
+msgstr ""
+
+#: app/Cms/Ai/Template/TemplateBuilder.php:101
+msgid "PHP's proc_open() is disabled, so templates can't be built on this server."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:266
+msgid "Packages published to the directory will appear here."
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:47
+#: resources/js/admin/Layouts/AdminLayout.jsx:69
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:191
+msgid "Page"
+msgstr ""
+
+#: resources/js/admin/Components/ui.jsx:293
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:281
+msgid "Page Attributes"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:348
+msgid "Page builder"
+msgstr ""
+
+#: app/Cms/Content/RevisionPresenter.php:113
+msgid "Page design (FlexiBuild)"
+msgstr ""
+
+#: resources/js/front/Template.jsx:141
+msgid "Page not found"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:46
+#: app/Cms/Core/CoreContent.php:47
+msgid "Pages"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:187
+msgid "Pages checked"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:116
+msgid "Pages to publish"
+msgstr ""
+
+#: resources/js/admin/Components/ViewOptions.jsx:72
+#: resources/js/front/template-api.jsx:142
+msgid "Pagination"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:230
+#: resources/js/admin/Components/PackageDirectory.jsx:292
+#: resources/js/admin/ai/AiSettingsScreen.jsx:48
+msgid "Paid"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:80
+msgid "Paragraph"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:285
+#: resources/js/admin/Pages/Terms/Index.jsx:51
+#: resources/js/admin/Pages/Terms/Index.jsx:187
+msgid "Parent"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:19
+msgid "Passed"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:117
+msgid "Passed tests"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/Login.jsx:49
+#: resources/js/admin/Pages/Entries/Edit.jsx:233
+#: resources/js/admin/Pages/Install/Wizard.jsx:349
+#: resources/js/admin/Pages/Install/Wizard.jsx:443
+#: resources/js/admin/Pages/Install/Wizard.jsx:523
+msgid "Password"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:316
+msgid "Password:"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:125
+msgid "Past-due"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:75
+msgid "Past-due scheduled tasks"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:308
+msgid "Paste a key below and click Save Changes."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:531
+msgid "Paste the address of a site whose look you like, and I'll build a template in that style — with pages, menus, header, footer, sidebar and widgets — then ask you before anything goes live."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:111
+msgid "Paste your API key"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:22
+#: resources/js/admin/Pages/Comments/Index.jsx:128
+#: resources/js/admin/Pages/Dashboard.jsx:289
+msgid "Pending"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:51
+msgid "Performance"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:432
+msgid "Permalink Settings"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:435
+msgid "Permalink structure"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:128
+msgid "Permalink:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:432
+msgid "Permalinks"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:107
+msgid "Permanently delete everything in the trash?"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:50
+msgid "Permanently delete the selected items?"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:76
+msgid "Persistent object cache"
+msgstr ""
+
+#: app/Cms/Ai/Http/AdminAjax.php:322
+msgid "Pick a model first."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:78
+msgid "Placeholder"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:225
+msgid "Point links and images in the content to this site"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:127
+msgid "Popular"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:340
+msgid "Port"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:295
+msgid "Post Comment"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:295
+msgid "Posting…"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/AuthShell.jsx:22
+msgid "Powered by"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:226
+msgid "Press Run to see the answer."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Customize.jsx:132
+msgid "Preview updates after publishing."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:112
+msgid "Previous revision"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:228
+msgid "Price"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:126
+msgid "Print"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:173
+#: app/Cms/Core/CoreAdmin.php:487
+#: app/Cms/Core/CoreAdmin.php:487
+#: resources/js/admin/Pages/About/Index.jsx:377
+msgid "Privacy"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:368
+msgid "Privacy Policy"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:190
+msgid "Privacy Policy Page"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:490
+#: app/Cms/Core/CoreAdmin.php:491
+msgid "Privacy Policy page"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:488
+msgid "Privacy laws in many countries require a page explaining what data your site collects. Write and publish one, then select it here so templates can link to it."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:410
+msgid "Privacy settings"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:216
+msgid "Problems"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:496
+msgid "Production mode"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:141
+msgid "Profile"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:366
+msgid "Profile → API Keys"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:73
+msgid "Public storage link"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:191
+#: resources/js/admin/Pages/Entries/Edit.jsx:235
+msgid "Publish"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:371
+msgid "Publish a sitemap at /sitemap.xml and announce it in robots.txt (off while search engines are discouraged)"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:273
+msgid "Publishing Soon"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:260
+msgid "Pull one first, e.g. “ollama pull qwen3”."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:218
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:219
+msgid "Query"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:622
+msgid "Quick Entry"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:93
+msgid "Quote"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:514
+msgid "REST API"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:232
+msgid "Re-check"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:190
+#: resources/js/admin/Pages/Users/Edit.jsx:214
+msgid "Read and write"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:332
+msgid "Read every line of the code and adapt it to your needs."
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:190
+#: resources/js/admin/Pages/Users/Edit.jsx:214
+msgid "Read only"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:365
+msgid "Read the full license text"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:350
+msgid "Reading"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:350
+msgid "Reading Settings"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:398
+msgid "Reading settings"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:140
+msgid "Ready to go live?"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:275
+msgid "Recent Comments"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:373
+msgid "Recent builds"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:274
+msgid "Recently Published"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:233
+msgid "Recently updated"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:17
+msgid "Recommended"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:95
+msgid "Recurrence"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:117
+msgid "Redo"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:571
+msgid "Reference site"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:337
+msgid "Reference sites"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:248
+msgid "Refresh"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:32
+msgid "Refresh list"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:101
+msgid "Region"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/Login.jsx:30
+#: resources/js/admin/Pages/Auth/Register.jsx:43
+msgid "Register"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:390
+#: resources/js/admin/Pages/Auth/Register.jsx:16
+msgid "Registration"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:170
+#: resources/js/admin/Pages/About/Index.jsx:214
+msgid "Release History"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:133
+msgid "Release notes"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:23
+msgid "Released"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:281
+msgid "Released under the"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Customize.jsx:150
+msgid "Reload preview"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/Login.jsx:54
+msgid "Remember Me"
+msgstr ""
+
+#: resources/js/admin/Components/FieldRenderer.jsx:195
+#: resources/js/admin/Pages/Appearance/Menus.jsx:220
+#: resources/js/admin/Pages/Entries/Edit.jsx:550
+msgid "Remove"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:224
+msgid "Remove block editor markup (the “wp:” comments around blocks); the HTML is kept"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:324
+msgid "Remove featured image"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:122
+msgid "Remove from this site"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:118
+msgid "Remove key"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:112
+msgid "Remove link"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:122
+msgid "Remove the license from this site? You can then use the key on another site. Updates stop until a key is entered again."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:73
+msgid "Removed on save"
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:14
+msgid "Removed:"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:119
+msgid "Repeat New Password"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:244
+msgid "Replace if it already exists"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:124
+msgid "Replace key"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:64
+msgid "Replace the current version if this extension is already installed"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:58
+msgid "Replaced by a newer build"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:94
+#: resources/js/front/template-api.jsx:206
+msgid "Reply"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:249
+msgid "Reply to %s"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:251
+msgid "Required by:"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:216
+msgid "Requires"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:24
+msgid "Requires BoholwebCMS"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:25
+msgid "Requires PHP"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:240
+msgid "Requires:"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:23
+msgid "Reset Password"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:240
+#: resources/js/admin/Pages/Entries/Revisions.jsx:135
+#: resources/js/admin/Pages/Extensions/History.jsx:65
+#: resources/js/admin/Pages/Extensions/History.jsx:111
+msgid "Restore"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:171
+#: resources/js/admin/Pages/Entries/Revisions.jsx:105
+msgid "Restore this revision"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:131
+msgid "Restore this revision?"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:108
+msgid "Restore version :v?"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:187
+msgid "Restoring saves this text to the file (PHP is syntax-checked first). The text it replaces stays in the revisions."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:534
+msgid "Restyle my site: dark, modern, big hero, services grid"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:225
+msgid "Result"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:141
+#: resources/js/admin/Pages/Entries/Edit.jsx:382
+#: resources/js/admin/Pages/Entries/Revisions.jsx:55
+#: resources/js/admin/Pages/Entries/Revisions.jsx:57
+msgid "Revisions"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:339
+msgid "Revisions to keep"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:72
+msgid "Revisions, newest first"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:224
+msgid "Revoke"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:222
+msgid "Revoke this API key? Apps using it will stop working."
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:58
+#: resources/js/admin/Pages/Users/Edit.jsx:124
+#: resources/js/admin/Pages/Users/Index.jsx:66
+msgid "Role"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:310
+msgid "Role for new accounts"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:140
+#: resources/js/admin/Pages/Users/Roles.jsx:19
+msgid "Roles"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:21
+msgid "Roles & Permissions"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:22
+msgid "Roles decide what users can do. Extensions can register new permissions (they appear below automatically) and new entry types get their own edit/publish/delete permissions."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:209
+#: resources/js/admin/ai/BoholwebAiChat.jsx:209
+msgid "Roll back"
+msgstr ""
+
+#: app/Cms/Ai/Build/Activator.php:227
+msgid "Roll this build back before discarding it."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:55
+msgid "Rolled back"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:218
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:111
+msgid "Run"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:545
+msgid "Run \"composer install\" (or \"composer require webonyx/graphql-php\") in the site folder, then reload this page."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:26
+#: resources/js/admin/Pages/Tools/Import.jsx:38
+msgid "Run Importer"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:127
+msgid "Run again"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:589
+msgid "Run an audit"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:55
+msgid "Run due tasks now"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:331
+msgid "Run it for any website and any purpose — personal, business or for clients."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:127
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:139
+msgid "Run the audit"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:231
+msgid "Run the import"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:259
+msgid "Running version"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:468
+msgid "SMTP host"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:473
+msgid "SMTP password"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:469
+msgid "SMTP port"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:472
+msgid "SMTP username"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:333
+msgid "SQLite is great for small sites and testing. For busy production sites, MySQL, MariaDB or PostgreSQL are recommended."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:195
+#: resources/js/admin/Pages/Media/Index.jsx:177
+msgid "Save"
+msgstr ""
+
+#: resources/js/admin/Pages/Settings/Page.jsx:59
+#: resources/js/admin/ai/AiSettingsScreen.jsx:297
+#: resources/js/admin/ai/AiSettingsScreen.jsx:395
+msgid "Save Changes"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:332
+msgid "Save Draft"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:67
+msgid "Save Password"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:79
+msgid "Save Role"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:36
+msgid "Save a copy now"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:180
+msgid "Save before it"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:373
+msgid "Save changes"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:461
+#: resources/js/admin/Pages/Appearance/Menus.jsx:551
+msgid "Save menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:463
+msgid "Save this password somewhere safe — you’ll use it to log in."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:393
+msgid "Saved"
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:65
+msgid "Saved by hand"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:44
+msgid "Saved versions"
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:70
+msgid "Saved versions are turned off (Configuration → Writing)."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:47
+msgid "Saved versions are turned off."
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:143
+msgid "Saved versions of the whole package →"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:153
+#: app/Cms/Core/CoreAdmin.php:604
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:32
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:33
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:50
+msgid "Scheduled Tasks"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:74
+msgid "Scheduled events"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:228
+msgid "Schema"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:507
+msgid "Schema introspection"
+msgstr ""
+
+#: resources/js/admin/Components/ViewOptions.jsx:31
+msgid "Screen elements"
+msgstr ""
+
+#: resources/js/admin/Components/ui.jsx:334
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:54
+#: resources/js/front/template-api.jsx:162
+#: resources/js/front/template-api.jsx:174
+msgid "Search"
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:87
+#: app/Cms/Content/TaxonomyRegistry.php:63
+msgid "Search "
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:225
+msgid "Search all extensions on boholwebcms.com…"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:225
+msgid "Search all templates on boholwebcms.com…"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:39
+msgid "Search comments"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:80
+#: app/Cms/Core/CoreAdmin.php:368
+msgid "Search engine visibility"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:279
+#: app/Cms/Core/CoreAdmin.php:366
+msgid "Search engines"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:263
+msgid "Search engines discouraged"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:223
+msgid "Search extensions"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:71
+msgid "Search hook, args and group"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:71
+msgid "Search installed extensions"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:107
+msgid "Search media"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:158
+msgid "Search media…"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Index.jsx:83
+msgid "Search results for “"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:223
+msgid "Search templates"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Index.jsx:37
+msgid "Search users"
+msgstr ""
+
+#: resources/js/admin/Components/ui.jsx:322
+#: resources/js/admin/Pages/Appearance/Menus.jsx:72
+#: resources/js/front/template-api.jsx:162
+msgid "Search…"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:158
+msgid "Sections"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:50
+msgid "Security"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:600
+msgid "See every action, filter and shortcode registered on this request — handy when building extensions."
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:150
+msgid "See what’s new"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:605
+msgid "See, run and cancel the background tasks extensions have scheduled."
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:59
+msgid "Select"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:306
+msgid "Select All"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:142
+#: resources/js/admin/Pages/Media/Index.jsx:64
+msgid "Select Files"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:203
+msgid "Select a file to see its details."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:385
+msgid "Select a menu to edit:"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:87
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:89
+msgid "Select all"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:18
+msgid "Select media"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:150
+#: resources/js/admin/ai/BoholwebAiChat.jsx:582
+msgid "Send"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:476
+msgid "Send a test email"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Index.jsx:94
+msgid "Send password reset"
+msgstr ""
+
+#: app/Http/Controllers/Api/MediaController.php:78
+msgid "Send the file name in a Content-Disposition header."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:460
+msgid "Sender"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:341
+msgid "Sent with every request, e.g. brand colours, tone, languages, things every site needs."
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:533
+msgid "Server"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:89
+msgid "Server address"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:236
+msgid "Server and site details"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:330
+msgid "Set featured image"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:333
+msgid "Share it"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:141
+msgid "Shop Manager"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:220
+#: resources/js/admin/Components/RichEditor.jsx:130
+msgid "Shortcode"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:362
+msgid "Should be improved"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:191
+msgid "Show"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:408
+msgid "Show Avatars"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:492
+msgid "Show a cookie consent notice on the front end (templates read this setting)"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:216
+msgid "Show changes"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:52
+msgid "Show comments for all entries"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:117
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:165
+msgid "Show entry counts"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:48
+#: resources/js/admin/Pages/Install/Wizard.jsx:352
+#: resources/js/admin/Pages/Install/Wizard.jsx:447
+msgid "Show password"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:335
+msgid "Show the BoholwebAI button on every admin screen"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:91
+msgid "Show the date"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:307
+msgid "Shown in browser tabs. Should be square and at least 512 × 512 pixels."
+msgstr ""
+
+#: resources/js/admin/Pages/Terms/Index.jsx:42
+msgid "Shown on the site wherever this term appears."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:285
+msgid "Shown under the title in search results and when the link is shared. About 150–160 characters. Leave it empty to use the excerpt or the start of the content."
+msgstr ""
+
+#: app/Http/Controllers/Api/CommentsController.php:98
+msgid "Sign in to leave a comment."
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:86
+msgid "Signed in as"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:157
+msgid "Signed release — verified before anything is installed."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:182
+msgid "Since"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:18
+msgid "Site"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:152
+#: app/Cms/Core/CoreAdmin.php:587
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:118
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:120
+msgid "Site Audit"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:119
+#: resources/js/admin/Pages/Appearance/Customize.jsx:82
+#: resources/js/admin/Pages/Appearance/Customize.jsx:116
+#: resources/js/admin/Pages/Appearance/Templates.jsx:106
+#: resources/js/admin/Pages/Appearance/Templates.jsx:156
+msgid "Site Designer"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:307
+msgid "Site Icon"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:311
+msgid "Site Language"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:618
+msgid "Site Overview"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:305
+msgid "Site Title"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:426
+msgid "Site address (URL)"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:24
+msgid "Site and menus"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:308
+msgid "Site notifications and alerts are sent here."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Customize.jsx:157
+msgid "Site preview"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:420
+msgid "Site title"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:133
+msgid "Sites"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:485
+msgid "Sizes are measured when you open this tab."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:223
+msgid "Skip items that already exist here (same type and slug)"
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:48
+msgid "Skip to main content"
+msgstr ""
+
+#: resources/js/admin/Pages/Terms/Index.jsx:45
+#: resources/js/admin/Pages/Terms/Index.jsx:86
+#: resources/js/admin/Pages/Terms/Index.jsx:182
+msgid "Slug"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Roles.jsx:145
+msgid "Slug (optional)"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:409
+msgid "Some items point to content that was deleted or unpublished. They’re hidden on the site — open them and click Remove to tidy up."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:148
+msgid "Some screen elements can be shown or hidden by using the checkboxes. Expand or collapse the boxes by clicking their headings, and arrange them by dragging their headings or by clicking the up and down arrows."
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:156
+msgid "Sorry, you are not allowed to change roles."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:84
+msgid "Sorry, you are not allowed to create items of this type."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:354
+msgid "Sorry, you are not allowed to publish items of this type."
+msgstr ""
+
+#: app/Http/Controllers/Api/RevisionsController.php:105
+msgid "Sorry, you are not allowed to see the revisions of this item."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:360
+msgid "Sorry, you are not allowed to set another author."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:146
+#: resources/js/admin/Components/PackageDirectory.jsx:231
+msgid "Sort by"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:27
+msgid "Source"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:24
+#: resources/js/admin/Pages/Comments/Index.jsx:96
+msgid "Spam"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:341
+msgid "Standing instructions"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:25
+msgid "Start writing or type [ to insert a shortcode…"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:469
+msgid "Starting template"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:510
+#: resources/js/admin/Components/PackageDirectory.jsx:129
+#: resources/js/admin/Pages/Entries/Edit.jsx:206
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:191
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:216
+msgid "Status"
+msgstr ""
+
+#: app/Http/Controllers/Api/CommentsController.php:36
+#: app/Http/Controllers/Api/ContentController.php:173
+msgid "Status is forbidden."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:578
+msgid "Stop after this step"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:578
+msgid "Stopping after this step…"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:559
+msgid "Store extra name/value data with this item for templates and extensions to use."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:426
+msgid "Store uploads in year/month folders"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:89
+msgid "Strikethrough"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:90
+#: resources/js/admin/Pages/Install/Wizard.jsx:659
+msgid "Strong"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:436
+msgid "Structure"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:332
+msgid "Study and change it"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:344
+msgid "Styles"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:271
+msgid "Submit for Review"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:67
+msgid "Submitted on"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:513
+msgid "Success!"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:179
+msgid "Suggestions"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:442
+msgid "Switch the site back to how it was before this build went live?"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:305
+msgid "Switch to a provider that has a key:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:148
+#: app/Cms/Core/CoreAdmin.php:582
+#: app/Cms/Core/CoreAdmin.php:620
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:70
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:73
+msgid "System Status"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:185
+msgid "System Status Info"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:375
+msgid "System Status screen"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:99
+#: resources/js/admin/Pages/Updates/Index.jsx:89
+#: resources/js/admin/Pages/Updates/Index.jsx:91
+msgid "System Updates"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:361
+msgid "Table prefix"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:66
+msgid "Tag"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:451
+msgid "Tag base"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:306
+msgid "Tagline"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:423
+msgid "Tagline / description"
+msgstr ""
+
+#: app/Cms/Core/CoreContent.php:65
+msgid "Tags"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:373
+msgid "Take a look at the"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Hooks.jsx:45
+msgid "Taxonomies"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:376
+#: resources/js/admin/ai/BoholwebAiChat.jsx:113
+msgid "Template"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:88
+msgid "Template Details"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:123
+msgid "Template File Editor"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:342
+msgid "Template and extension versions to keep"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:355
+msgid "Template builds"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:343
+msgid "Template locations"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:175
+msgid "Template name"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:118
+#: resources/js/admin/Pages/Appearance/Templates.jsx:36
+#: resources/js/admin/Pages/Appearance/Templates.jsx:38
+#: resources/js/admin/Pages/Extensions/History.jsx:39
+msgid "Templates"
+msgstr ""
+
+#: app/Cms/Ai/Template/TemplateBuilder.php:60
+msgid "Templates are built in your browser (CMS_AI_BUILD_MODE=browser)."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:117
+msgid "Test & save key"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:290
+#: resources/js/admin/ai/AiSettingsScreen.jsx:117
+msgid "Test connection"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:265
+msgid "Testing the preview"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:264
+msgid "Testing the preview…"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:37
+msgid "Text"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:35
+msgid "Text with basic formatting and shortcodes."
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:153
+msgid "Thank you for creating with"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:311
+msgid "Thank you to the people who make and maintain these projects."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:68
+msgid "Thanks for keeping your site up to date. Here is what this version brings."
+msgstr ""
+
+#: resources/js/front/template-api.jsx:202
+msgid "Thanks! Your comment will appear once it’s approved."
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:207
+msgid "That package is no longer installed."
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:401
+msgid "The %s website"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:142
+msgid "The :type is published, so visitors see the change right away."
+msgstr ""
+
+#: app/Http/Middleware/ApiAuthenticate.php:70
+msgid "The API key is not valid."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:544
+msgid "The GraphQL library is not installed."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:209
+msgid "The GraphQL library is not installed. Run \"composer install\" in the site folder."
+msgstr ""
+
+#: resources/js/admin/Pages/Terms/Index.jsx:47
+msgid "The URL-friendly version of the name."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:345
+#: resources/js/admin/Pages/Appearance/Menus.jsx:516
+msgid "The active template doesn’t declare any menu locations."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:243
+msgid "The active template has no block areas. Templates declare them with"
+msgstr ""
+
+#: resources/js/front/Template.jsx:136
+msgid "The active template’s bundle isn’t loaded (or has no view for"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:96
+msgid "The address of the machine running Ollama, as seen from this web server. 32k+ context is recommended — templates are long."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:303
+msgid "The chat uses"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:265
+msgid "The directory has no packages yet."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:213
+msgid "The directory is turned off on this site (CMS_DIRECTORY_ENABLED)."
+msgstr ""
+
+#: app/Http/Controllers/Api/MediaController.php:100
+msgid "The file is larger than the upload limit."
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:180
+msgid "The file now"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:106
+msgid "The files for version"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:115
+msgid "The files there now are saved first, so you can undo this."
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:134
+#: resources/js/admin/Pages/Entries/Revisions.jsx:52
+msgid "The first revision"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:296
+msgid "The following"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:276
+msgid "The import stopped:"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:145
+msgid "The key is checked with boholwebcms.com and stored encrypted on this site. Each key works on a limited number of sites."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:312
+msgid "The language of the admin (unless users choose their own in their profile) and of text from templates and extensions on the site. Add languages by putting translation files in the lang/ folder or storage/app/languages."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:78
+msgid "The language of the admin for you. The site itself uses the site language."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:196
+msgid "The last update of"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:185
+msgid "The latest approved comments."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:550
+msgid "The live check failed; the site was switched back."
+msgstr ""
+
+#: app/Cms/Api/RestServer.php:142
+msgid "The method is not allowed for this route."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:94
+msgid "The newest :keep are kept."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:360
+msgid "The one condition:"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:178
+msgid "The page, entry or category for this item was deleted or unpublished. It’s hidden on the site until you remove it."
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:524
+msgid "The password you chose."
+msgstr ""
+
+#: app/Cms/Ai/Providers/Provider.php:119
+msgid "The provider is rate-limiting this key; wait a minute and try again."
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:220
+msgid "The saved copy could not be opened."
+msgstr ""
+
+#: app/Cms/Extensions/PackageHistory.php:210
+msgid "The saved copy is missing."
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:102
+msgid "The saved copy was deleted."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ScheduledActions.jsx:34
+msgid "The scheduled tasks table doesn’t exist yet. Finish the update (Dashboard → System Updates) or run"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:184
+msgid "The search failed. Try again."
+msgstr ""
+
+#: app/Cms/Ai/AiSettings.php:203
+#: app/Cms/Ai/Http/AdminAjax.php:291
+msgid "The server address must start with http:// or https://"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:361
+msgid "The software comes without warranty. Extensions and templates by other authors may use their own licenses."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:142
+msgid "The status stays as it is."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:101
+msgid "The system status check shows information about your BoholwebCMS configuration and items that may need your attention."
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:403
+msgid "The team behind %s — support and custom work."
+msgstr ""
+
+#: app/Cms/Ai/Template/TemplateBuilder.php:105
+msgid "The template kit's packages are not installed: run \"npm ci\" in the site folder once."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:208
+msgid "The template’s JavaScript bundle is missing. Build it with"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:62
+msgid "The test did not finish."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:139
+msgid "The title, content, excerpt and saved fields go back to how they were on :date."
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:50
+msgid "The username stays the same once the account exists."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:159
+msgid "The variables are not valid JSON."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:369
+msgid "There is a critical problem to fix. Open the details to see what it is and how to fix it."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:64
+msgid "There is a new version of"
+msgstr ""
+
+#: app/Cms/Api/RestServer.php:143
+#: app/Http/Controllers/Api/ContentController.php:58
+#: app/Http/Controllers/Api/ContentController.php:77
+#: app/Http/Controllers/Api/ContentController.php:93
+#: app/Http/Controllers/Api/ContentController.php:115
+msgid "There is no API route for this address and method."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:561
+msgid "Thinking…"
+msgstr ""
+
+#: app/Http/Middleware/ApiAuthenticate.php:73
+#: app/Sdk/GraphQL.php:150
+msgid "This API key is read-only."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:189
+msgid "This block's type is no longer available (its extension may be inactive). It is kept but not shown."
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:52
+msgid "This content contains HTML the visual editor may simplify (e.g. div/class/style attributes). Switch anyway?"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:69
+msgid "This file is larger than the server allows. Split the export in WordPress (export each post type separately) or raise upload_max_filesize."
+msgstr ""
+
+#: app/Http/Controllers/Api/MediaController.php:97
+msgid "This file type is not allowed."
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:138
+msgid "This is a paid package. Enter the license key from your purchase email to install updates."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:121
+msgid "This is how the :type is now. Pick an older revision to see what changed and restore it."
+msgstr ""
+
+#: resources/js/front/template-api.jsx:313
+msgid "This page is protected. Enter the password to read it."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SystemStatus.jsx:186
+msgid "This page shows details about the configuration of your BoholwebCMS site. If someone is helping you fix a problem, copy this information and send it to them."
+msgstr ""
+
+#: app/Cms/Ai/Ai.php:97
+msgid "This preview link is for another user or has expired."
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:188
+msgid "This revision is the same as the file now."
+msgstr ""
+
+#: app/Http/Controllers/Frontend/SeoController.php:44
+msgid "This sitemap tells search engines about the pages on this site."
+msgstr ""
+
+#: app/Cms/Ai/Http/AdminAjax.php:202
+msgid "This template is live; ask BoholwebAI for changes in a new conversation."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:145
+msgid "This update can’t be installed yet:"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:394
+msgid "Threaded comments"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:418
+msgid "Thumbnail height"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:417
+msgid "Thumbnail width"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:318
+msgid "Time Format"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:81
+#: app/Cms/Core/CoreAdmin.php:314
+#: resources/js/admin/Pages/Install/Wizard.jsx:429
+msgid "Timezone"
+msgstr ""
+
+#: app/Cms/Content/RevisionPresenter.php:74
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:30
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:146
+#: resources/js/admin/Components/MediaPicker.jsx:238
+#: resources/js/admin/Pages/Dashboard.jsx:329
+msgid "Title"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:143
+msgid "Today’s version stays in the history, so you can undo this."
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:51
+msgid "Toggle menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:193
+msgid "Toggle panel:"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:345
+msgid "Tokens. Raise it if the AI says its replies are being cut off."
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:21
+msgid "Too long to show line by line: :removed lines before, :added after."
+msgstr ""
+
+#: app/Sdk/GraphQL.php:156
+msgid "Too many changes from this address. Try again in a minute."
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:87
+#: resources/js/admin/Pages/Install/Wizard.jsx:656
+msgid "Too short"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:144
+msgid "Tools"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Index.jsx:15
+msgid "Tools registered by the core and by extensions (Panel::tool())."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:51
+msgid "Tools → Export"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:458
+msgid "Tools → Hooks"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:423
+msgid "Translate"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:25
+#: resources/js/admin/Pages/Comments/Index.jsx:97
+#: resources/js/admin/Pages/Entries/Index.jsx:250
+msgid "Trash"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:553
+#: resources/js/admin/ai/BoholwebAiChat.jsx:565
+msgid "Try again"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:38
+msgid "Type a model id"
+msgstr ""
+
+#: app/Http/Controllers/Frontend/SeoController.php:44
+msgid "URL"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:91
+msgid "Unapprove"
+msgstr ""
+
+#: resources/js/admin/Components/RevisionDiff.jsx:69
+msgid "Unchanged:"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:217
+msgid "Under previous"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:88
+msgid "Underline"
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:116
+msgid "Undo"
+msgstr ""
+
+#: app/Http/Controllers/Api/SiteController.php:207
+msgid "Unknown settings: "
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:459
+msgid "Unsaved changes"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:162
+#: resources/js/admin/Pages/Entries/Edit.jsx:400
+msgid "Unsaved changes are not in the revisions until you save."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:509
+msgid "Untitled"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:208
+msgid "Up"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:263
+#: resources/js/admin/Pages/Extensions/Index.jsx:75
+#: resources/js/admin/Pages/Terms/Index.jsx:170
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:216
+#: resources/js/admin/Pages/Updates/Index.jsx:285
+msgid "Update"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:27
+msgid "Update Available"
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:165
+msgid "Update Comment"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:81
+msgid "Update File"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:131
+msgid "Update Profile"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:131
+msgid "Update User"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:53
+#: resources/js/admin/Pages/Extensions/Index.jsx:59
+msgid "Update all"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:291
+msgid "Update available"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:382
+msgid "Update checks"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:392
+msgid "Update checks are turned off on this site, so it does not contact the update server."
+msgstr ""
+
+#: app/Http/Middleware/HandleInertiaRequests.php:180
+msgid "Update extensions"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:204
+#: app/Cms/Admin/SystemStatus.php:218
+#: resources/js/admin/Pages/Appearance/Templates.jsx:223
+#: resources/js/admin/Pages/Extensions/Index.jsx:222
+#: resources/js/admin/Pages/Updates/Index.jsx:236
+msgid "Update now"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:211
+msgid "Update source"
+msgstr ""
+
+#: app/Http/Middleware/HandleInertiaRequests.php:180
+msgid "Update templates"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:322
+#: resources/js/admin/Pages/Updates/Index.jsx:160
+msgid "Update to"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:246
+#: resources/js/admin/ai/AiSettingsScreen.jsx:376
+msgid "Updated"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:113
+msgid "Updated to match:"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:61
+msgid "Updating"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:256
+msgid "Updating to"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:39
+msgid "Upload Extension"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:234
+msgid "Upload Template"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:63
+msgid "Upload a .zip"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:235
+msgid "Upload a template packaged as a .zip file to add it to your site."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:209
+msgid "Upload an extension .zip from"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:40
+msgid "Upload an extension packaged as a .zip file. Tick “Replace” to update an extension you already have."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:61
+msgid "Upload and import"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:73
+msgid "Upload file and continue"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:25
+msgid "Upload or create"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:79
+msgid "Upload size"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:53
+msgid "Upload that .xml file here. Nothing is imported until you confirm on the next screen."
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:197
+msgid "Uploaded by:"
+msgstr ""
+
+#: resources/js/admin/Pages/Media/Index.jsx:196
+msgid "Uploaded on:"
+msgstr ""
+
+#: resources/js/admin/Components/MediaPicker.jsx:133
+msgid "Uploading"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:425
+msgid "Uploading Files"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:306
+msgid "Use"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:463
+msgid "Use an address on your own domain (e.g. no-reply@yourdomain.com) so emails aren’t marked as spam."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:331
+msgid "Use it"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:81
+msgid "Use this"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:188
+msgid "Use this name"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:81
+#: resources/js/admin/ai/AiSettingsScreen.jsx:146
+msgid "Used by the chat"
+msgstr ""
+
+#: resources/js/admin/Layouts/AdminLayout.jsx:71
+msgid "User"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:340
+msgid "User interface library"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:373
+msgid "User-agent: GPTBot\nDisallow: /"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:346
+#: resources/js/admin/Pages/Install/Wizard.jsx:437
+#: resources/js/admin/Pages/Install/Wizard.jsx:519
+#: resources/js/admin/Pages/Users/Edit.jsx:50
+msgid "Username"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:46
+msgid "Username (required)"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ForgotPassword.jsx:37
+#: resources/js/admin/Pages/Auth/Login.jsx:44
+msgid "Username or email"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:137
+#: resources/js/admin/Pages/Users/Index.jsx:28
+#: resources/js/admin/Pages/Users/Index.jsx:30
+msgid "Users"
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:196
+msgid "Users can’t be trashed. Add force=true and reassign=<user id>."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:45
+msgid "Users without the “html.unfiltered” permission can only save safe HTML."
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:549
+msgid "Value"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:221
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:222
+msgid "Variables (JSON)"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:22
+#: resources/js/admin/Components/PackageDirectory.jsx:295
+#: resources/js/admin/Layouts/AdminLayout.jsx:164
+#: resources/js/admin/Pages/Appearance/Templates.jsx:167
+#: resources/js/admin/Pages/Extensions/Index.jsx:161
+msgid "Version"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:292
+msgid "Version %1$s fixed %2$s, and has %3$s."
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:295
+msgid "Version %1$s fixed %2$s."
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:298
+msgid "Version %1$s has %2$s."
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:301
+msgid "Version %s is a maintenance release."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:57
+msgid "Version :v"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:32
+msgid "Version :version installed now."
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:91
+#: resources/js/admin/Pages/Install/Wizard.jsx:660
+msgid "Very strong"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Revisions.jsx:60
+#: resources/js/admin/Pages/Terms/Index.jsx:123
+msgid "View"
+msgstr ""
+
+#: app/Cms/Content/EntryTypeRegistry.php:86
+msgid "View "
+msgstr ""
+
+#: resources/js/admin/Pages/Comments/Index.jsx:118
+msgid "View Entry"
+msgstr ""
+
+#: resources/js/admin/Components/ViewOptions.jsx:53
+#: resources/js/admin/Components/ViewOptions.jsx:101
+msgid "View Options"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:606
+msgid "View actions"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:171
+msgid "View details"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:290
+msgid "View entries"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:292
+msgid "View pages"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:349
+msgid "View past-due actions"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:584
+msgid "View report"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:66
+msgid "View version"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:533
+msgid "View your site"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:219
+msgid "Visibility"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:177
+msgid "Visit extension site"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:389
+msgid "Visitors must give a name and email to comment"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:248
+msgid "Visitors will see a short “updating” message for the minute or so it takes. Your extensions, templates, uploads and settings are kept."
+msgstr ""
+
+#: resources/js/admin/Components/RichEditor.jsx:145
+msgid "Visual"
+msgstr ""
+
+#: resources/js/admin/Pages/ExtensionPage.jsx:29
+msgid "Waiting for component"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:51
+msgid "Waiting for your approval"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:62
+msgid "Ways to add a template"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:24
+msgid "Ways to add an extension"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:88
+#: resources/js/admin/Pages/Install/Wizard.jsx:657
+msgid "Weak"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:83
+#: resources/js/front/template-api.jsx:278
+msgid "Website"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:320
+msgid "Week Starts On"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:617
+#: resources/js/admin/Pages/Install/Wizard.jsx:16
+msgid "Welcome"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:222
+msgid "Welcome to"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:144
+msgid "Welcome to version"
+msgstr ""
+
+#: app/Http/Controllers/Admin/PackageHistoryController.php:134
+#: resources/js/admin/Pages/Entries/Revisions.jsx:52
+msgid "What changed in this save"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:147
+msgid "What should change?"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:148
+msgid "What should change? (optional)"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:173
+msgid "What should the new template be called? It appears under Design and Branding → Templates."
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Export.jsx:25
+msgid "What to include"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:169
+msgid "What’s New"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:30
+#: resources/js/admin/Pages/Updates/Index.jsx:138
+msgid "What’s new"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:206
+msgid "What’s new in this version"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:330
+msgid "What’s on your mind?"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Import.jsx:21
+msgid "WordPress"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:303
+msgid "Working…"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:216
+msgid "Works with"
+msgstr ""
+
+#: app/Cms/Admin/SystemStatus.php:72
+msgid "Writable folders"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:421
+msgid "Write an extension"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:594
+msgid "Write and run GraphQL queries against this site, browse the schema and copy a ready curl command."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:211
+msgid "Write your first entry"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:327
+msgid "Writing"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:327
+msgid "Writing Settings"
+msgstr ""
+
+#: app/Http/Controllers/Frontend/SeoController.php:44
+msgid "XML Sitemap"
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:370
+msgid "XML sitemap"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:110
+msgid "You also received the changes of the versions in between — see them below."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Customize.jsx:97
+msgid "You are customizing"
+msgstr ""
+
+#: app/Cms/Ai/Http/AdminAjax.php:92
+msgid "You are not allowed to change BoholwebAI settings."
+msgstr ""
+
+#: app/Cms/Ai/Http/AdminAjax.php:85
+msgid "You are not allowed to use BoholwebAI."
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:63
+msgid "You aren’t signed in."
+msgstr ""
+
+#: app/Cms/Ai/Agent/Transcript.php:50
+#: resources/js/admin/ai/BoholwebAiChat.jsx:189
+#: resources/js/admin/ai/BoholwebAiChat.jsx:426
+msgid "You choose"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:403
+msgid "You don’t have any menus yet. Create your first one below — until then your template shows its default menu."
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:87
+msgid "You don’t have permission to add users."
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:107
+#: app/Http/Controllers/Api/UsersController.php:160
+msgid "You don’t have permission to assign that role."
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:193
+msgid "You don’t have permission to delete this user."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:128
+msgid "You don’t have permission to delete this."
+msgstr ""
+
+#: app/Http/Controllers/Api/UsersController.php:137
+msgid "You don’t have permission to edit this user."
+msgstr ""
+
+#: app/Http/Controllers/Api/ContentController.php:104
+msgid "You don’t have permission to edit this."
+msgstr ""
+
+#: app/Http/Controllers/Api/MediaController.php:71
+msgid "You don’t have permission to upload files."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:131
+msgid "You have"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:172
+msgid "You have the latest version of"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:393
+msgid "You have unsaved changes."
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:34
+msgid "You have unsaved changes. Discard them?"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:249
+msgid "You have unsaved menu changes. Leave anyway?"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:330
+msgid "You have version"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:235
+msgid "You must be"
+msgstr ""
+
+#: app/Cms/Ai/Build/Activator.php:56
+msgid "You need the \"templates.switch\" permission to activate a template."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:292
+msgid "Your"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:337
+msgid "Your Recent Drafts"
+msgstr ""
+
+#: app/Cms/Admin/AboutPage.php:172
+msgid "Your Rights"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:380
+msgid "Your content, users and settings stay on your own server."
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:440
+msgid "Your email"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:245
+msgid "Your files are backed up automatically and restored if something goes wrong, but database changes can’t be undone."
+msgstr ""
+
+#: app/Cms/Core/CoreAdmin.php:354
+msgid "Your homepage displays"
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:86
+msgid "Your most recent entries."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:402
+msgid "Your privacy policy"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:340
+msgid "Your rights"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:418
+msgid "Your site"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:404
+msgid "Your site has a privacy policy page."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:404
+msgid "Your site has no privacy policy page yet."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:109
+msgid "Your site was updated from"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:369
+msgid "Your site’s health is looking good, but there are still some things you can do to improve its performance and security."
+msgstr ""
+
+#: app/Cms/ContentBlocks/CoreContentBlocks.php:123
+msgid "Your tags, shown larger the more often they are used."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:129
+msgid "a static page"
+msgstr ""
+
+#: app/Http/Middleware/HandleInertiaRequests.php:185
+#: resources/js/admin/Pages/Extensions/Add.jsx:142
+msgid "and"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:51
+msgid "and click"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:292
+msgid "are all up to date"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:106
+msgid "are in place, but the last step (database updates and cache clearing) hasn’t run yet."
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:173
+msgid "available"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:132
+msgid "available in the directory:"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:64
+msgid "available."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:254
+msgid "awaiting moderation"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:205
+msgid "built"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:74
+msgid "by"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:14
+msgid "checking everything else"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:399
+msgid "create a new menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:71
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:152
+msgid "critical"
+msgstr ""
+
+#: resources/js/admin/Pages/Entries/Edit.jsx:389
+msgid "current"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:66
+msgid "details"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:302
+msgid "downloads"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:177
+msgid "e.g. Harbor"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:437
+msgid "e.g. Main menu"
+msgstr ""
+
+#: resources/js/admin/Pages/Users/Edit.jsx:186
+msgid "e.g. Mobile app"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:21
+msgid "extension"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:49
+msgid "free"
+msgstr ""
+
+#: resources/js/admin/Pages/ExtensionPage.jsx:29
+msgid "from a script enqueued on"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:546
+msgid "from an MCP client"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:259
+msgid "from boholwebcms.com"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:265
+msgid "from the directory"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:380
+msgid "has no tracking, no analytics and no advertising. It only contacts other servers for the things listed here."
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:296
+msgid "have new versions available. Check the ones you want to update and then click “Update"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:386
+msgid "hours, the site asks"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Widgets.jsx:243
+msgid "in template.json; extensions can add more with"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:330
+msgid "installed. Update to"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:131
+msgid "installed:"
+msgstr ""
+
+#: resources/js/admin/Pages/Updates/Index.jsx:126
+msgid "is available"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/Hooks.jsx:50
+msgid "is available in the console. JS hooks fired so far:"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:343
+msgid "is free and open-source software under the"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:307
+msgid "is installed, so this one can’t be installed or update it."
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:514
+msgid "is installed. Time to make it yours."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:360
+msgid "keep the copyright notice and the license text in copies of the software."
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:277
+msgid "key saved"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:95
+msgid "last :when"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:129
+msgid "latest entries"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:79
+msgid "lines · Ctrl/⌘ + S to save"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:235
+msgid "logged in"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:152
+msgid "media files"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:154
+msgid "menu items"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:201
+msgid "missing"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:54
+msgid "models shown"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:123
+msgid "needs other extensions"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:134
+msgid "not in the directory — upload it first"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:133
+#: resources/js/admin/ai/AiSettingsScreen.jsx:54
+msgid "of"
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:373
+msgid "on the"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:54
+msgid "only models that can use tools are listed"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:70
+msgid "or"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:301
+msgid "out of 5"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:204
+#: resources/js/admin/ai/BoholwebAiChat.jsx:546
+msgid "pages"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:71
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:154
+msgid "passed"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:80
+msgid "passed check"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:80
+msgid "passed checks"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:71
+#: resources/js/admin/Pages/Tools/SiteAudit.jsx:153
+msgid "recommended"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/GraphQL.jsx:207
+msgid "runs as you, with your permissions."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:58
+msgid "same as installed"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:111
+msgid "saved"
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:34
+msgid "saving"
+msgstr ""
+
+#: resources/js/admin/Components/FieldRenderer.jsx:40
+msgid "search engines may cut it short"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:166
+msgid "sub item"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/History.jsx:21
+msgid "template"
+msgstr ""
+
+#: app/Cms/Ai/Template/TemplateBuilder.php:104
+msgid "template-kit/build-all.mjs is missing from this installation."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:259
+msgid "template."
+msgstr ""
+
+#: resources/js/admin/ai/BoholwebAiChat.jsx:206
+msgid "tested"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:133
+msgid "the directory has"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:307
+msgid "then Save Changes."
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:109
+msgid "to"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:59
+msgid "to edit:"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ClearCache.jsx:16
+msgid "to flush their own caches."
+msgstr ""
+
+#: resources/js/front/template-api.jsx:235
+msgid "to post a comment."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:131
+msgid "update it first"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:71
+msgid "update now"
+msgstr ""
+
+#: resources/js/admin/Components/PackageDirectory.jsx:133
+msgid "used"
+msgstr ""
+
+#: resources/js/admin/Pages/About/Index.jsx:386
+msgid "whether a new version exists, and downloads it when you click Update. Extensions and templates with an update address are checked the same way."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:133
+msgid "which doesn’t fit"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:79
+msgid "with a header, an activation hook, an example shortcode and an admin page — then opens it in the Extension File Editor."
+msgstr ""
+
+#: resources/js/admin/Pages/Dashboard.jsx:259
+msgid "with the"
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:441
+msgid "you@example.com"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:165
+msgid "| By"
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Index.jsx:180
+msgid "| Works with"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:180
+msgid "· By"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:44
+msgid "— Add a key first —"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:44
+msgid "— Choose a model —"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:139
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:140
+msgid "— Don’t import —"
+msgstr ""
+
+#: resources/js/admin/ai/AiSettingsScreen.jsx:44
+msgid "— Load the models to choose —"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Menus.jsx:364
+msgid "— Template default —"
+msgstr ""
+
+#: resources/js/admin/Pages/Appearance/Templates.jsx:208
+msgid "— the site falls back to a basic built-in template meanwhile."
+msgstr ""
+
+#: resources/js/admin/Pages/Extensions/Add.jsx:149
+msgid "“Install anyway” adds the files, but it can’t be activated until what it needs is installed."
+msgstr ""
+
+#: resources/js/admin/Pages/Install/Wizard.jsx:380
+msgid "” for me"
+msgstr ""
+
+#: resources/js/admin/Pages/ExtensionPage.jsx:29
+msgid "… It must be registered with"
+msgstr ""
+
+#: resources/js/admin/Pages/Tools/ImportWordPress.jsx:36
+msgid "← All importers"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/ForgotPassword.jsx:19
+#: resources/js/admin/Pages/Auth/ResetPassword.jsx:26
+msgid "← Back to log in"
+msgstr ""
+
+#: resources/js/admin/Pages/Auth/Login.jsx:35
+msgid "← Go to site"
+msgstr ""
+
+#: resources/js/front/template-api.jsx:139
+msgid "← Newer"
+msgstr ""
+
+#: resources/js/admin/Pages/Editors/FileEditor.jsx:73
+msgid "● unsaved"
+msgstr ""
+
+#: app/Sdk/I18n.php:163
+msgctxt "decimal point"
+msgid "."
+msgstr ""
+
+#: app/Sdk/I18n.php:164
+msgctxt "thousands separator"
+msgid ","
+msgstr ""

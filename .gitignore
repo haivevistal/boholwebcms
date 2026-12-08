@@ -1,0 +1,58 @@
+# --- Secrets: never commit ------------------------------------------------
+.env
+.env.*
+!.env.example
+/auth.json
+# Release signing key (lives in ~/.boholwebcms/, but block stray copies)
+*.key
+release.key
+/storage/*.key
+
+# --- Dependencies ---------------------------------------------------------
+/vendor
+/node_modules
+
+# --- Build output ------------------------------------------------------------
+# public/build, content/templates/*/dist and resources/bundled ARE committed, so
+# `composer create-project` gives a working site without Node. Rebuild them with
+# `npm run build:all` (and `php tools/bundle-packages.php`) before committing.
+/public/hot
+
+# --- Generated at runtime on the server -------------------------------------
+/public/storage
+/public/content
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# --- Releases (built with tools/release.php, uploaded to the server) --------
+/release
+/versions
+/public/versions
+
+# --- Anything a running site writes (never commit) ---------------------------
+# storage/ and bootstrap/cache/ keep their own .gitignore files.
+/content/uploads
+/content/backups
+/content/extensions/*
+!/content/extensions/simple-shop/
+/content/templates/*
+!/content/templates/aurora/
+!/content/templates/aurora-child/
+!/content/templates/minimal/
+*.sql
+*.sql.gz
+*.bak
+*.dump
+backup*.zip
+
+# --- Tests, logs, editors, OS files ---------------------------------------
+/.phpunit.cache
+.phpunit.result.cache
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+/.fleet
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary
+*.woff2 binary
+
+# Not part of the download that `composer create-project` installs
+/.github           export-ignore
+/tests             export-ignore
+/phpunit.xml       export-ignore
+/tools/release.php export-ignore
+/.gitattributes    export-ignore

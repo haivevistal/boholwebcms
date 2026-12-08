@@ -1,0 +1,30 @@
+# Closes pull requests from people without write access unless they reference an issue labelled "approved".
+# Uses pull_request_target but never checks out or runs the pull request's code.
+name: PR gate
+on:
+  pull_request_target:
+    types: [opened, reopened, edited]
+permissions:
+  pull-requests: write
+  issues: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            const { owner, repo } = context.repo;
+            const { data: perm } = await github.rest.repos.getCollaboratorPermissionLevel({ owner, repo, username: pr.user.login });
+            if (['admin', 'maintain', 'write'].includes(perm.permission)) return;
+            const refs = [...(pr.body || '').matchAll(/#(\d+)/g)].map(m => Number(m[1]));
+            for (const n of refs) {
+              try {
+                const { data: issue } = await github.rest.issues.get({ owner, repo, issue_number: n });
+                if (!issue.pull_request && issue.labels.some(l => (l.name || l) === 'approved')) return;
+              } catch (e) {}
+            }
+            await github.rest.issues.createComment({ owner, repo, issue_number: pr.number,
+              body: 'Thanks! Pull requests need to be agreed on first: please open an issue, wait for the `approved` label, then reopen this with `Fixes #<issue>` in the description. See CONTRIBUTING.md.' });
+            await github.rest.pulls.update({ owner, repo, pull_number: pr.number, state: 'closed' });

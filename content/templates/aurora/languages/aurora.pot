@@ -1,0 +1,71 @@
+# Translation of aurora.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: aurora\n"
+
+#: src/views/NotFound.jsx:19
+msgid "Back to the homepage"
+msgstr ""
+
+#: src/views/Page.jsx:27
+msgid "In this section"
+msgstr ""
+
+#: src/views/NotFound.jsx:15
+msgid "It may have moved, or the link might be broken. Try searching instead."
+msgstr ""
+
+#: src/views/FrontPage.jsx:54
+#: src/views/Index.jsx:14
+msgid "Latest entries"
+msgstr ""
+
+#: src/views/Single.jsx:67
+msgid "Next →"
+msgstr ""
+
+#: src/components.jsx:73
+msgid "Nothing found here yet."
+msgstr ""
+
+#: src/views/FrontPage.jsx:55
+msgid "Older entries →"
+msgstr ""
+
+#: src/Layout.jsx:69
+msgid "Primary"
+msgstr ""
+
+#: src/components.jsx:63
+msgid "Read more →"
+msgstr ""
+
+#: src/Layout.jsx:71
+msgid "Search"
+msgstr ""
+
+#: src/Layout.jsx:82
+msgid "Search the site…"
+msgstr ""
+
+#: src/Layout.jsx:51
+msgid "Skip to content"
+msgstr ""
+
+#: src/Layout.jsx:64
+msgid "Toggle navigation"
+msgstr ""
+
+#: src/views/NotFound.jsx:14
+msgid "We couldn’t find that page"
+msgstr ""
+
+#: src/views/Single.jsx:46
+msgid "Written by"
+msgstr ""
+
+#: src/views/Single.jsx:59
+msgid "← Previous"
+msgstr ""

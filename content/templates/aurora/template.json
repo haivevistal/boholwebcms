@@ -1,0 +1,194 @@
+{
+    "name": "Aurora",
+    "version": "2.2.0",
+    "author": "BoholwebWP",
+    "author_website": "https://boholwebwp.com",
+    "update_feed": "https://boholwebcms.com/versions/packages.json",
+    "description": "The default BoholwebCMS template: a modern, flexible design with a customizable homepage hero, accent colour, grid or list blog layout, sidebar and footer widget regions, and Full Width & Landing page templates. Built with React.",
+    "tags": [
+        "blog",
+        "business",
+        "right-sidebar",
+        "custom-colors",
+        "custom-logo",
+        "full-width-template",
+        "threaded-comments"
+    ],
+    "screenshot": "screenshot.png",
+    "script": "dist/template.js",
+    "style": "dist/template.css",
+    "regions": {
+        "sidebar": "Sidebar",
+        "footer": "Footer Widgets",
+        "before_content": "Before Content"
+    },
+    "menus": {
+        "primary": "Primary Menu",
+        "footer": "Footer Menu"
+    },
+    "layout": {
+        "width": 1280
+    },
+    "customizer": [
+        {
+            "id": "aurora_colors",
+            "title": "Colors",
+            "controls": [
+                {
+                    "id": "accent_color",
+                    "label": "Accent color",
+                    "type": "color",
+                    "default": "#4f46e5"
+                },
+                {
+                    "id": "header_style",
+                    "label": "Header style",
+                    "type": "radio",
+                    "default": "light",
+                    "choices": {
+                        "light": "Light",
+                        "dark": "Dark",
+                        "accent": "Accent"
+                    }
+                },
+                {
+                    "id": "body_font",
+                    "label": "Font",
+                    "type": "select",
+                    "default": "sans",
+                    "choices": {
+                        "sans": "Modern sans-serif",
+                        "serif": "Classic serif",
+                        "mono": "Monospace"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "aurora_hero",
+            "title": "Homepage Hero",
+            "description": "A large banner shown at the top of the homepage.",
+            "controls": [
+                {
+                    "id": "hero_enabled",
+                    "label": "Show the hero on the homepage",
+                    "type": "checkbox",
+                    "default": true
+                },
+                {
+                    "id": "hero_title",
+                    "label": "Headline",
+                    "type": "text",
+                    "default": "Ideas worth sharing"
+                },
+                {
+                    "id": "hero_text",
+                    "label": "Text",
+                    "type": "textarea",
+                    "default": "Welcome to our corner of the web. Read the latest stories, guides and updates from our team."
+                },
+                {
+                    "id": "hero_button_text",
+                    "label": "Button text",
+                    "type": "text",
+                    "default": "Start reading"
+                },
+                {
+                    "id": "hero_button_url",
+                    "label": "Button link",
+                    "type": "text",
+                    "default": "#latest"
+                },
+                {
+                    "id": "hero_image",
+                    "label": "Background image",
+                    "type": "media"
+                }
+            ]
+        },
+        {
+            "id": "aurora_layout",
+            "title": "Layout",
+            "controls": [
+                {
+                    "id": "blog_layout",
+                    "label": "Blog layout",
+                    "type": "radio",
+                    "default": "grid",
+                    "choices": {
+                        "grid": "Cards grid",
+                        "list": "Classic list"
+                    }
+                },
+                {
+                    "id": "show_sidebar",
+                    "label": "Show the sidebar on entries and archives",
+                    "type": "checkbox",
+                    "default": true
+                },
+                {
+                    "id": "show_author_box",
+                    "label": "Show the author box after entries",
+                    "type": "checkbox",
+                    "default": true
+                },
+                {
+                    "id": "page_width",
+                    "label": "Width of pages",
+                    "type": "radio",
+                    "default": "wide",
+                    "choices": {
+                        "wide": "Same as the site width",
+                        "narrow": "Reading width (narrower, easier to read)"
+                    }
+                },
+                {
+                    "id": "reading_width",
+                    "label": "Reading width (px)",
+                    "type": "range",
+                    "default": 820,
+                    "description": "Used for pages set to “Reading width” and for text-only front pages.",
+                    "attributes": {
+                        "min": 640,
+                        "max": 1200,
+                        "step": 20
+                    }
+                },
+                {
+                    "id": "sidebar_width",
+                    "label": "Sidebar width (px)",
+                    "type": "range",
+                    "default": 320,
+                    "attributes": {
+                        "min": 240,
+                        "max": 420,
+                        "step": 10
+                    }
+                }
+            ]
+        },
+        {
+            "id": "aurora_footer",
+            "title": "Footer",
+            "controls": [
+                {
+                    "id": "footer_text",
+                    "label": "Copyright text",
+                    "type": "text",
+                    "default": "© {year} {site}. Proudly powered by BoholwebCMS.",
+                    "description": "Use {year} and {site} as placeholders."
+                }
+            ]
+        }
+    ],
+    "license": "MIT",
+    "copyright": "© 2026 BoholwebWP",
+    "page_layouts": {
+        "full-width": "Full Width (whole screen)",
+        "landing": "Landing Page (no header & footer)",
+        "narrow": "Reading width"
+    },
+    "translation_domain": "aurora",
+    "translations_folder": "/languages",
+    "requires": "2.11"
+}

@@ -1,0 +1,179 @@
+/*!
+ * BoholwebCMS — BoholwebAI. Copyright (c) 2026 BoholwebWP. Licensed under the MIT License. https://boholwebcms.com
+ */
+
+.bwai-root {
+  --bwai-bg: #ffffff;
+  --bwai-surface: #f6f7f9;
+  --bwai-border: #e2e5ea;
+  --bwai-text: #1d2330;
+  --bwai-muted: #5d6676;
+  --bwai-accent: var(--color-brand-600, #4f46e5);
+  --bwai-accent-text: #ffffff;
+  --bwai-user: var(--color-brand-600, #4f46e5);
+  --bwai-ok: #1f8a4c;
+  --bwai-warn: #b26a00;
+  --bwai-err: #c0362c;
+  --bwai-radius: 14px;
+  --bwai-shadow: 0 18px 50px rgb(16 24 40 / 0.18), 0 2px 6px rgb(16 24 40 / 0.08);
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--bwai-text);
+}
+.dark .bwai-root, [data-theme="dark"] .bwai-root {
+  --bwai-bg: #161a22; --bwai-surface: #1e232d; --bwai-border: #2c3340; --bwai-text: #e8ebf1; --bwai-muted: #9aa3b2;
+  --bwai-accent: #6c8cff; --bwai-user: #3d5fd9; --bwai-ok: #4cc27d; --bwai-warn: #e2a640; --bwai-err: #f07167;
+}
+
+.bwai-root *, .bwai-root *::before, .bwai-root *::after { box-sizing: border-box; }
+.bwai-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.bwai-fab {
+  position: fixed; right: 20px; bottom: 20px; z-index: 9998;
+  width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center; color: var(--bwai-accent-text);
+  background: linear-gradient(135deg, var(--bwai-accent), #7c3aed);
+  box-shadow: var(--bwai-shadow); transition: transform .15s ease;
+}
+.bwai-fab:hover { transform: translateY(-2px); }
+.bwai-fab:focus-visible, .bwai-root button:focus-visible, .bwai-root a:focus-visible, .bwai-root textarea:focus-visible, .bwai-root input:focus-visible {
+  outline: 2px solid var(--bwai-accent); outline-offset: 2px;
+}
+.bwai-fab.is-busy::after {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%;
+  border: 2px solid transparent; border-top-color: var(--bwai-accent); animation: bwai-spin 1s linear infinite;
+}
+.bwai-badge { position: absolute; top: 4px; right: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--bwai-warn); border: 2px solid var(--bwai-bg); }
+
+.bwai-panel {
+  position: fixed; right: 20px; bottom: 84px; z-index: 9999;
+  width: min(440px, calc(100vw - 32px)); height: min(680px, calc(100vh - 110px));
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--bwai-bg); border: 1px solid var(--bwai-border); border-radius: var(--bwai-radius); box-shadow: var(--bwai-shadow);
+}
+@media (max-width: 600px) {
+  .bwai-panel { inset: 0; width: 100%; height: 100%; border-radius: 0; }
+  .bwai-fab { right: 14px; bottom: 14px; }
+}
+
+.bwai-head { display: flex; align-items: center; gap: 4px; padding: 10px 10px 10px 14px; border-bottom: 1px solid var(--bwai-border); }
+.bwai-logo { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; color: #fff; background: linear-gradient(135deg, var(--bwai-accent), #7c3aed); margin-right: 6px; flex: none; }
+.bwai-head-text { flex: 1; min-width: 0; }
+.bwai-title { margin: 0; font-size: 15px; font-weight: 650; line-height: 1.2; }
+.bwai-sub { margin: 0; font-size: 12px; color: var(--bwai-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.bwai-icon-btn {
+  display: inline-grid; place-items: center; width: 32px; height: 32px; flex: none;
+  border: 0; border-radius: 8px; background: transparent; color: var(--bwai-muted); cursor: pointer; text-decoration: none;
+}
+.bwai-icon-btn:hover:not(:disabled) { background: var(--bwai-surface); color: var(--bwai-text); }
+.bwai-icon-btn:disabled { opacity: .4; cursor: default; }
+
+.bwai-history { max-height: 45%; overflow: auto; border-bottom: 1px solid var(--bwai-border); background: var(--bwai-surface); }
+.bwai-history ul { list-style: none; margin: 0; padding: 6px; }
+.bwai-history li { display: flex; align-items: center; border-radius: 8px; }
+.bwai-history li.is-current { background: var(--bwai-bg); }
+.bwai-history-item { flex: 1; min-width: 0; text-align: left; background: none; border: 0; padding: 8px 10px; color: var(--bwai-text); cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: inherit; }
+.bwai-history-item small { color: var(--bwai-muted); margin-left: 6px; }
+
+.bwai-buildbar { display: flex; align-items: center; gap: 8px; padding: 6px 10px 6px 14px; border-bottom: 1px solid var(--bwai-border); background: var(--bwai-surface); font-size: 12.5px; }
+.bwai-buildbar-text { flex: 1; min-width: 0; color: var(--bwai-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bwai-buildbar-text strong { color: var(--bwai-text); }
+.bwai-pill { padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: var(--bwai-border); color: var(--bwai-text); white-space: nowrap; }
+.bwai-pill.is-active { background: color-mix(in srgb, var(--bwai-ok) 18%, transparent); color: var(--bwai-ok); }
+.bwai-pill.is-awaiting_approval, .bwai-pill.is-testing { background: color-mix(in srgb, var(--bwai-warn) 18%, transparent); color: var(--bwai-warn); }
+.bwai-pill.is-failed, .bwai-pill.is-rolled_back { background: color-mix(in srgb, var(--bwai-err) 15%, transparent); color: var(--bwai-err); }
+
+.bwai-body { flex: 1; overflow-y: auto; padding: 14px; scroll-behavior: smooth; }
+.bwai-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+
+.bwai-msg { display: flex; }
+.bwai-msg.is-user { justify-content: flex-end; }
+.bwai-bubble { max-width: 88%; padding: 9px 12px; border-radius: 12px; background: var(--bwai-surface); overflow-wrap: anywhere; }
+.bwai-msg.is-user .bwai-bubble { background: var(--bwai-user); color: #fff; border-bottom-right-radius: 4px; }
+.bwai-msg.is-assistant .bwai-bubble { border-bottom-left-radius: 4px; }
+.bwai-bubble p { margin: 0 0 6px; } .bwai-bubble p:last-child { margin-bottom: 0; }
+.bwai-bubble ul, .bwai-bubble ol { margin: 4px 0 6px; padding-left: 20px; }
+.bwai-bubble .bwai-h { font-weight: 650; }
+.bwai-bubble code { font: 12.5px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; background: rgb(127 127 127 / .15); padding: 1px 4px; border-radius: 4px; }
+.bwai-bubble a { color: inherit; text-decoration: underline; }
+.bwai-code { margin: 6px 0; padding: 8px 10px; border-radius: 8px; background: rgb(0 0 0 / .06); overflow-x: auto; }
+.bwai-code code { background: none; padding: 0; }
+
+.bwai-tool { font-size: 12.5px; }
+.bwai-tool-head { display: flex; align-items: center; gap: 6px; width: 100%; padding: 3px 4px; border: 0; background: none; color: var(--bwai-muted); cursor: pointer; text-align: left; font: inherit; border-radius: 6px; }
+.bwai-tool-head:disabled { cursor: default; }
+.bwai-tool-head:hover:not(:disabled) { background: var(--bwai-surface); }
+.bwai-tool-icon { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; flex: none; }
+.bwai-tool.is-ok .bwai-tool-icon { color: var(--bwai-ok); }
+.bwai-tool.is-error .bwai-tool-icon { color: var(--bwai-err); }
+.bwai-tool.is-running .bwai-tool-icon { color: var(--bwai-accent); animation: bwai-pulse 1.2s ease-in-out infinite; }
+.bwai-tool-label { color: var(--bwai-text); font-weight: 550; white-space: nowrap; }
+.bwai-tool-detail { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bwai-tool-result { margin: 2px 0 6px 28px; padding: 6px 8px; border-left: 2px solid var(--bwai-border); color: var(--bwai-muted); white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.bwai-card { margin-top: 12px; padding: 14px; border: 1px solid var(--bwai-border); border-radius: 12px; background: var(--bwai-bg); }
+.bwai-card.is-approval { border-color: color-mix(in srgb, var(--bwai-accent) 45%, var(--bwai-border)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bwai-accent) 12%, transparent); }
+.bwai-card-title { margin: 0 0 6px; font-size: 14.5px; font-weight: 650; }
+.bwai-card-text { margin: 0 0 8px; }
+.bwai-card-text p { margin: 0 0 6px; }
+.bwai-changes { display: grid; grid-template-columns: max-content 1fr; gap: 4px 10px; margin: 8px 0; font-size: 12.5px; }
+.bwai-changes dt { color: var(--bwai-muted); }
+.bwai-changes dd { margin: 0; overflow-wrap: anywhere; }
+
+.bwai-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+.bwai-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 34px; padding: 0 14px;
+  border-radius: 8px; border: 1px solid var(--bwai-border); background: var(--bwai-bg); color: var(--bwai-text);
+  font: inherit; font-weight: 600; cursor: pointer; text-decoration: none;
+}
+.bwai-btn.is-primary { background: var(--bwai-accent); border-color: var(--bwai-accent); color: var(--bwai-accent-text); }
+.bwai-btn:disabled { opacity: .5; cursor: default; }
+.bwai-input { flex: 1; min-width: 0; min-height: 34px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--bwai-border); background: var(--bwai-bg); color: var(--bwai-text); font: inherit; }
+
+.bwai-note { margin: 6px 0 0; font-size: 12.5px; color: var(--bwai-muted); }
+.bwai-note.is-warn { color: var(--bwai-warn); }
+.bwai-error { display: flex; gap: 6px; align-items: flex-start; margin: 10px 0 0; padding: 8px 10px; border-radius: 8px; color: var(--bwai-err); background: color-mix(in srgb, var(--bwai-err) 10%, transparent); }
+.bwai-progress { display: flex; align-items: center; gap: 8px; margin: 10px 0 0; font-size: 12.5px; color: var(--bwai-muted); }
+.bwai-spinner { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--bwai-border); border-top-color: var(--bwai-accent); animation: bwai-spin .8s linear infinite; flex: none; }
+
+.bwai-empty { padding: 18px 4px; color: var(--bwai-muted); }
+.bwai-empty-title { color: var(--bwai-text); font-size: 15px; font-weight: 650; margin: 0 0 6px; }
+.bwai-empty p { margin: 0 0 10px; }
+.bwai-suggestions { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.bwai-chip { width: 100%; text-align: left; padding: 8px 10px; border: 1px dashed var(--bwai-border); border-radius: 10px; background: none; color: var(--bwai-text); font: inherit; cursor: pointer; }
+.bwai-chip:hover { border-style: solid; background: var(--bwai-surface); }
+
+.bwai-composer { position: relative; padding: 10px; border-top: 1px solid var(--bwai-border); }
+.bwai-hint { display: flex; align-items: center; gap: 4px; margin: 0 0 6px; font-size: 12px; color: var(--bwai-accent); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.bwai-textarea {
+  display: block; width: 100%; min-height: 44px; max-height: 160px; resize: vertical; padding: 10px 46px 10px 12px;
+  border-radius: 10px; border: 1px solid var(--bwai-border); background: var(--bwai-surface); color: var(--bwai-text); font: inherit;
+}
+.bwai-send {
+  position: absolute; right: 18px; bottom: 18px; width: 32px; height: 32px; border-radius: 8px; border: 0; cursor: pointer;
+  display: grid; place-items: center; background: var(--bwai-accent); color: var(--bwai-accent-text);
+}
+.bwai-send:disabled { opacity: .4; cursor: default; }
+
+@keyframes bwai-spin { to { transform: rotate(360deg); } }
+@keyframes bwai-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) {
+  .bwai-fab, .bwai-body { transition: none; scroll-behavior: auto; }
+  .bwai-spinner, .bwai-fab.is-busy::after, .bwai-tool.is-running .bwai-tool-icon { animation: none; }
+}
+
+
+/* Name your template */
+.bwai-card.is-name { border-color: color-mix(in srgb, var(--bwai-accent) 45%, var(--bwai-border)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bwai-accent) 12%, transparent); }
+.bwai-name-form { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.bwai-name-form .bwai-input { width: 100%; font-size: 15px; font-weight: 600; }
+.bwai-suggestions.is-inline { flex-direction: row; flex-wrap: wrap; margin: 0; }
+.bwai-suggestions.is-inline .bwai-chip { width: auto; padding: 5px 11px; border-radius: 999px; font-size: 13px; }
+.bwai-chip.is-selected { border-style: solid; border-color: var(--bwai-accent); background: color-mix(in srgb, var(--bwai-accent) 10%, transparent); color: var(--bwai-text); }
+.bwai-error { flex-direction: column; }
+.bwai-error > p { display: flex; gap: 6px; align-items: flex-start; margin: 0; }
+.bwai-error > .bwai-btn { align-self: flex-start; }
+
+/* Admin notifications sit above the floating button instead of under it. */
+:root:has(.bwai-fab) { --cms-toast-bottom: 88px; }
+@media (max-width: 640px) { :root:has(.bwai-fab) { --cms-toast-bottom: 80px; } }

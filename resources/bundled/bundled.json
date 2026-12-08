@@ -1,0 +1,38 @@
+[
+    {
+        "type": "template",
+        "slug": "aurora-child",
+        "name": "Aurora Child (example)",
+        "version": "2.1.0",
+        "requires": "2.10",
+        "file": "template-aurora-child.zip",
+        "sha256": "e80f532a89f14630fa1270a72a5b1e83cf349a23738d466337e13b5aafe8e0dd"
+    },
+    {
+        "type": "template",
+        "slug": "aurora",
+        "name": "Aurora",
+        "version": "2.2.0",
+        "requires": "2.11",
+        "file": "template-aurora.zip",
+        "sha256": "ce6c39d5cec9af32da93cc15e90ff37a631980d099eaf8e6f0ff30d8edb27700"
+    },
+    {
+        "type": "template",
+        "slug": "minimal",
+        "name": "Minimal Journal",
+        "version": "2.1.0",
+        "requires": "2.11",
+        "file": "template-minimal.zip",
+        "sha256": "df25491aaf148539ed7e117559e84e7bbe8fe05fdc081a1b931cf99d2be25773"
+    },
+    {
+        "type": "extension",
+        "slug": "simple-shop",
+        "name": "Simple Shop",
+        "version": "2.1.0",
+        "requires": "2.10",
+        "file": "extension-simple-shop.zip",
+        "sha256": "b687fc95d10711dd5e9efdd8e5d0bb6be5a0d1a166c57400eb2a646e263b9e99"
+    }
+]

@@ -1,0 +1,32 @@
+{
+    "": {
+        "language": "fil",
+        "plural-forms": "nplurals=2; plural=(n > 1);"
+    },
+    "Products": "Mga Produkto",
+    "Product": "Produkto",
+    "All Products": "Lahat ng Produkto",
+    "Add Product": "Magdagdag ng Produkto",
+    "Product Categories": "Mga Kategorya ng Produkto",
+    "Product Category": "Kategorya ng Produkto",
+    "Categories": "Mga Kategorya",
+    "Regular price": "Regular na presyo",
+    "Sale price": "Presyong naka-sale",
+    "SKU": "SKU",
+    "Stock quantity": "Dami ng stock",
+    "Track stock quantity for this product": "Subaybayan ang dami ng stock ng produktong ito",
+    "Leave empty when the product is not on sale.": "Iwanang blangko kung hindi naka-sale ang produkto.",
+    "Shop Settings": "Mga Setting ng Tindahan",
+    "Shop": "Tindahan",
+    "Currency": "Pera",
+    "Currency position": "Posisyon ng pera",
+    "Cart page": "Pahina ng cart",
+    "Checkout page": "Pahina ng checkout",
+    "Checkout": "Checkout",
+    "Guest checkout": "Checkout ng bisita",
+    "Payment instructions": "Mga tagubilin sa pagbabayad",
+    "Cart (%d)": "Cart (%d)",
+    "Store": "Tindahan",
+    "Title": "Pamagat",
+    "Number of products": "Bilang ng produkto"
+}

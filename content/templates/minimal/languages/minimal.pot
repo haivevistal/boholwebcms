@@ -1,0 +1,34 @@
+# Translation of minimal.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: minimal\n"
+
+#: src/index.jsx:94
+msgid "Not found"
+msgstr ""
+
+#: src/index.jsx:62
+msgid "Nothing here yet."
+msgstr ""
+
+#: src/index.jsx:64
+msgid "Older →"
+msgstr ""
+
+#: src/index.jsx:29
+msgid "Primary"
+msgstr ""
+
+#: src/index.jsx:20
+msgid "Skip to content"
+msgstr ""
+
+#: src/index.jsx:95
+msgid "Sorry, that page doesn’t exist. Try a search:"
+msgstr ""
+
+#: src/index.jsx:64
+msgid "← Newer"
+msgstr ""
