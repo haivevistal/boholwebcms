@@ -32,6 +32,7 @@ class CoreUpdater
         'bootstrap/app.php',
         'bootstrap/providers.php',
         'bootstrap/preinstall.php',
+        'bootstrap/ssr',    // server-side rendering bundle (2.21.2)
         'config',
         'database/migrations',
         'database/seeders',
