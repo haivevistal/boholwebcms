@@ -9,6 +9,11 @@ change starting with `New:`, `Improved:`, `Changed:`, `Fixed:`, `Security:`,
 `Removed:` or `New for developers:`. A bold opening phrase in a `New:` line of an x.y.0 release becomes
 a feature card on What's New.
 
+## 2.22.1 — 2026-12-09
+
+Fixed: Updating from the admin now also installs the server-side rendering bundle (`bootstrap/ssr`), so SSR works on sites updated from 2.21.x.
+Fixed: Templates can read `window.location` (pathname, origin, search …) while the page is rendered on the server, e.g. to highlight the active menu item.
+
 ## 2.22.0 — 2026-12-09
 
 The public site can now be rendered on the server, so search engines and AI crawlers read your page text straight from the HTML.
