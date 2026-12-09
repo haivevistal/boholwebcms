@@ -5,7 +5,7 @@
 
 import '../css/front.css';
 import { createInertiaApp } from '@inertiajs/react';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import { createRuntime } from './shared/runtime';
 import { waitFor } from './shared/registry';
 import * as templateApi from './front/template-api';
@@ -37,7 +37,16 @@ createInertiaApp({
     },
     setup({ el, App, props }) {
         CMS.Hook.trigger('front:ready', props);
-        createRoot(el).render(<App {...props} />);
+        if (!el.hasChildNodes()) {
+            createRoot(el).render(<App {...props} />);
+            return;
+        }
+        // Server-rendered (SSR): hydrate once the template bundles are registered, so the first browser
+        // render matches the HTML. They normally already are (footer scripts run before this module).
+        const stack = props.initialPage?.props?.template?.stack || [];
+        Promise.all(stack.map((slug) => waitFor(CMS.registries.templates, slug, 3000)))
+            .catch(() => {})
+            .then(() => hydrateRoot(el, <App {...props} />));
     },
     progress: { color: '#6366f1', delay: 150 },
 });

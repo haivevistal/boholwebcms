@@ -5,6 +5,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { useRegistry } from '../shared/registry';
+import { getCMS } from '../shared/runtime';
 import { Comments, Content, CookieNotice, DocumentHead, Flash, Menu, Pagination, PasswordForm, SearchForm, SmartLink, TemplateContext, Toolbar, layoutVars } from './template-api';
 import { __ } from '../shared/i18n';
 
@@ -16,7 +17,7 @@ import { __ } from '../shared/i18n';
  * template lacks them.
  */
 export default function Template(props) {
-    const CMS = window.CMS;
+    const CMS = getCMS();
     const designs = useRegistry(CMS.registries.templates);
     const extensionViews = useRegistry(CMS.registries.views);
     const [preview, setPreview] = useState(null);

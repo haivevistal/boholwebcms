@@ -6,6 +6,7 @@
 import { createContext, useContext, useEffect, useState } from 'react';
 import { Head, Link, router, useForm, usePage } from '@inertiajs/react';
 import HtmlContent from '../shared/HtmlContent';
+import { getCMS } from '../shared/runtime';
 import { __, plural, format, getLocale } from '../shared/i18n';
 
 /*
@@ -62,12 +63,12 @@ export function useTemplateMedia(id) {
 
 /** Run a value through the modifiers extensions added with CMS.Hook.modify(name, fn). */
 export function process(name, value, ...args) {
-    return window.CMS.Hook.process(name, value, ...args);
+    return getCMS().Hook.process(name, value, ...args);
 }
 
 /** Trigger an event for listeners added with CMS.Hook.on(name, fn). */
 export function trigger(name, ...args) {
-    window.CMS.Hook.trigger(name, ...args);
+    getCMS().Hook.trigger(name, ...args);
 }
 
 /** Entry content / any server HTML (shortcodes already rendered on the server). */
@@ -140,10 +141,13 @@ export function Menu({ location = 'primary', className, itemClassName, activeCla
 
 /** Inertia <Link> for internal URLs, plain <a> for external ones. */
 export function SmartLink({ href, children, ...props }) {
+    const page = usePage();
     let internal = false;
     try {
-        const url = new URL(href, window.location.href);
-        internal = url.origin === window.location.origin && !/^\/(admin|login|logout|register|forgot-password|reset-password|install|storage|content)(\/|$)/.test(url.pathname);
+        // In the browser: this page's address. During SSR: the site address the server sent.
+        const here = typeof window !== 'undefined' ? window.location.href : new URL(page.url || '/', page.props?.site?.url || 'http://localhost').href;
+        const url = new URL(href, here);
+        internal = url.host === new URL(here).host && !/^\/(admin|login|logout|register|forgot-password|reset-password|install|storage|content)(\/|$)/.test(url.pathname);
     } catch {
         internal = false;
     }
@@ -248,13 +252,14 @@ export function Comments({ className = 'comments', title }) {
 
 export function CommentForm({ parent = null, onCancel }) {
     const ctx = useTemplate();
+    const { url: pageUrl } = usePage();
     const c = ctx.comments;
     const form = useForm({ entry_id: c.entry_id, parent_id: parent?.id ?? null, content: '', author_name: '', author_email: '', author_url: '', website: '' });
 
     if (c.registration_required && !c.logged_in) {
         return (
             <p className="must-log-in">
-                {__("You must be")} <a href={`${ctx.site.login_url}?return_to=${encodeURIComponent(window.location.pathname)}`}>{__("logged in")}</a> {__("to post a comment.")}
+                {__("You must be")} <a href={`${ctx.site.login_url}?return_to=${encodeURIComponent(String(pageUrl || '/').split('?')[0])}`}>{__("logged in")}</a> {__("to post a comment.")}
             </p>
         );
     }
@@ -376,13 +381,15 @@ export function Flash() {
 
 export function CookieNotice() {
     const ctx = useTemplate();
-    const [hidden, setHidden] = useState(() => {
+    // Hidden until mounted: the server can't read localStorage, and the first browser render must match it.
+    const [hidden, setHidden] = useState(true);
+    useEffect(() => {
         try {
-            return localStorage.getItem('cms_cookie_ok') === '1';
+            setHidden(localStorage.getItem('cms_cookie_ok') === '1');
         } catch {
-            return false;
+            setHidden(false);
         }
-    });
+    }, []);
     if (!ctx?.privacy?.cookie_notice || hidden) return null;
     return (
         <div className="cms-cookie-notice" role="dialog" aria-live="polite">
@@ -411,7 +418,7 @@ export function Toolbar() {
     if (!ctx?.toolbar || ctx.customizePreview) return null;
     return (
         <div className="cms-admin-bar">
-            <a href="/admin" className="cms-admin-bar__logo">{(window.CMS?.name || 'P')[0]}</a>
+            <a href="/admin" className="cms-admin-bar__logo">{(getCMS()?.name || ctx.site?.name || 'P')[0]}</a>
             {ctx.toolbar.items.map((item) => (
                 <a key={item.id} href={item.url}>
                     {item.title}
@@ -426,7 +433,8 @@ export function Toolbar() {
 
 export function formatDate(iso, options = { year: 'numeric', month: 'long', day: 'numeric' }) {
     if (!iso) return '';
-    return new Date(iso).toLocaleDateString(document.documentElement.lang || undefined, options);
+    const lang = typeof document !== 'undefined' ? document.documentElement.lang : getLocale().replace('_', '-');
+    return new Date(iso).toLocaleDateString(lang || undefined, options);
 }
 
 export { Head, Link, router, useForm, usePage, HtmlContent };

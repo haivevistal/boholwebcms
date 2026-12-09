@@ -19,6 +19,7 @@
 const GLUE = '\u0004';
 const data = typeof window !== 'undefined' && window.cmsI18n ? window.cmsI18n : { locale: 'en', domains: {} };
 data.domains = data.domains || {};
+const runtimeCMS = () => (typeof window !== 'undefined' ? window.CMS : globalThis.CMS);
 
 /* -------------------------------------------------- plural expressions */
 const LEVELS = [['||'], ['&&'], ['==', '!='], ['<', '>', '<=', '>='], ['+', '-'], ['*', '/', '%']];
@@ -73,7 +74,7 @@ let pluralIndex = compilePlural(data.plural);
 /* --------------------------------------------------------------- lookups */
 const lookup = (key, domain) => data.domains?.[domain || 'default']?.[key];
 
-const filter = (name, value, ...args) => (typeof window !== 'undefined' && window.CMS?.Hook ? window.CMS.Hook.process(`i18n:${name}`, value, ...args) : value);
+const filter = (name, value, ...args) => (runtimeCMS()?.Hook ? runtimeCMS().Hook.process(`i18n:${name}`, value, ...args) : value);
 
 export function __(text, domain = 'default') {
     const found = lookup(text, domain);
@@ -119,6 +120,17 @@ export function format(pattern, ...args) {
 
 export const getLocale = () => data.locale || 'en';
 export const isRTL = () => !!data.rtl;
+
+/**
+ * Server-side rendering: use the language data the server would print as window.cmsI18n for this page
+ * (resources/js/ssr.jsx calls it right before each render).
+ */
+export function setI18nData(next) {
+    const d = next && typeof next === 'object' ? next : { locale: 'en', domains: {} };
+    for (const key of Object.keys(data)) delete data[key];
+    Object.assign(data, d, { domains: d.domains && typeof d.domains === 'object' ? d.domains : {} });
+    pluralIndex = compilePlural(data.plural);
+}
 
 /** Add or replace translations at runtime (e.g. from an extension's own JSON). */
 export function addTranslations(domain, messages, plural) {

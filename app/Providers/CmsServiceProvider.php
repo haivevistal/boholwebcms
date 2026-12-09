@@ -70,6 +70,9 @@ class CmsServiceProvider extends ServiceProvider
             $this->app->singleton($service);
         }
 
+        // Server-side rendering of the public site (INERTIA_SSR_ENABLED=true + `php artisan inertia:start-ssr`).
+        $this->app->bind(\Inertia\Ssr\Gateway::class, \App\Cms\Frontend\SsrGateway::class);
+
         // Interface translations: __('Text', 'domain'), I18n::context(), I18n::plural() … (see App\Cms\I18n\Translations).
         $this->app->singleton(\App\Cms\I18n\Translations::class, function ($app) {
             $t = new \App\Cms\I18n\Translations($app->langPath(), [storage_path('app/languages')]);

@@ -20,15 +20,27 @@ import i18n from './i18n';
  * `@inertiajs/react` and `@boholwebcms/template` to these globals).
  */
 
+/** True while rendering on the server (SSR): there is no window or document. */
+export const isServer = typeof window === 'undefined';
+
+/** The global object the runtime lives on: window in the browser, globalThis during SSR. */
+const host = () => (typeof window !== 'undefined' ? window : globalThis);
+
+/** window.CMS in the browser, the SSR runtime on the server. */
+export function getCMS() {
+    return host().CMS;
+}
+
 export function createRuntime(context, extra = {}) {
-    if (window.CMS?.__ready) return window.CMS;
+    const g = host();
+    if (g.CMS?.__ready) return g.CMS;
 
     const templates = createRegistry(); // designs: slug => { Layout, views }
     const views = createRegistry(); // single views provided by extensions
     const adminComponents = createRegistry();
     const adminPages = createRegistry();
     const fields = createRegistry();
-    const csrf = () => document.querySelector('meta[name="csrf-token"]')?.content;
+    const csrf = () => (typeof document !== 'undefined' ? document.querySelector('meta[name="csrf-token"]')?.content : undefined);
 
     const registerDesign = (slug, definition) => {
         const def = definition?.default ?? definition;
@@ -77,9 +89,9 @@ export function createRuntime(context, extra = {}) {
     };
 
     // Flush registrations queued before the runtime existed.
-    for (const [slug, def] of window.__cmsPendingTemplates || []) CMS.registerTemplate(slug, def);
+    for (const [slug, def] of g.__cmsPendingTemplates || []) CMS.registerTemplate(slug, def);
 
-    window.CMS = CMS;
-    window.React ??= React;
+    g.CMS = CMS;
+    g.React ??= React;
     return CMS;
 }
