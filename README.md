@@ -1,7 +1,59 @@
-# BoholwebCMS
+<h1 align="center">BoholwebCMS</h1>
 
-[Website](https://boholwebcms.com) · [Marketplace](https://boholwebcms.com/marketplace) · [Forum](https://forum.boholwebcms.com) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · MIT License
+<p align="center"><strong>A free, open-source CMS built on Laravel, React and Inertia.js: the WordPress way of working, on a modern stack.</strong></p>
 
+<p align="center">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/github/license/haivevistal/boholwebcms?color=blue"></a>
+  <a href="https://github.com/haivevistal/boholwebcms/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/haivevistal/boholwebcms"></a>
+  <a href="https://packagist.org/packages/boholweb/boholwebcms"><img alt="Packagist" src="https://img.shields.io/packagist/v/boholweb/boholwebcms?label=packagist"></a>
+  <img alt="PHP 8.2+" src="https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white">
+  <img alt="Laravel 12 / 13" src="https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20?logo=laravel&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-Inertia.js-61DAFB?logo=react&logoColor=black">
+  <a href="https://github.com/haivevistal/boholwebcms/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/haivevistal/boholwebcms?style=social"></a>
+</p>
+
+<p align="center">
+  <a href="https://boholwebcms.com">Website</a> ·
+  <a href="https://boholwebcms.com/boholwebcms-quick-start-guide"><strong>Quick-start guide</strong></a> ·
+  <a href="https://www.youtube.com/watch?v=doPhFFylMxM">Video tour</a> ·
+  <a href="https://boholwebcms.com/marketplace">Marketplace</a> ·
+  <a href="https://forum.boholwebcms.com">Forum</a> ·
+  <a href="SECURITY.md">Security</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
+
+<p align="center">
+  <img src="content/templates/aurora/screenshot.png" alt="A BoholwebCMS site using the Aurora template" width="49%">
+  <img src=".github/assets/admin-dashboard.webp" alt="The BoholwebCMS admin dashboard" width="49%">
+</p>
+
+## Why BoholwebCMS
+
+- **Familiar if you know WordPress**: entries, pages, media, comments, menus, users and roles, with extensions and templates you install from a `.zip`.
+- **Modern stack**: Laravel 12 or 13 on the back end, React and Inertia.js in the admin and templates. No legacy PHP templates to fight.
+- **Up and running in minutes**: a 4-step web installer, or `composer create-project`. MySQL, MariaDB, PostgreSQL, SQL Server or SQLite.
+- **Built-in essentials**: SEO basics (titles, meta, sitemap, robots.txt), a demo online store, REST and GraphQL APIs, translations and in-admin updates. Add more, like the FlexiBuild visual page builder, from the [Marketplace](https://boholwebcms.com/marketplace).
+- **Free and MIT-licensed**: self-host it anywhere, on any PHP host.
+
+## Quick start
+
+```bash
+composer create-project boholweb/boholwebcms my-site
+cd my-site
+php artisan serve        # open http://localhost:8000 and follow the installer
+```
+
+New to BoholwebCMS? The **[quick-start guide](https://boholwebcms.com/boholwebcms-quick-start-guide)** takes you from download to a live site in about 10 minutes.
+
+## Video tour
+
+<a href="https://www.youtube.com/watch?v=doPhFFylMxM"><img src="https://img.youtube.com/vi/doPhFFylMxM/hqdefault.jpg" alt="Watch the BoholwebCMS video tour on YouTube" width="480"></a>
+
+<p>
+  <img src=".github/assets/page-builder.webp" alt="The FlexiBuild page builder extension" width="70%">
+</p>
+
+## How it works
 A CMS built on **Laravel 12 or 13 + Inertia.js + React**. Add features with **Extensions**, change the look with **Templates** (both installable from `.zip` files), extend everything with **events, modifiers and shortcodes**, and add your own admin menus and pages through a small developer API (`Hook`, `Panel`, `Content`, `Setting` …).
 
 - **Extensions** live in `content/extensions/{slug}`. They have a header comment (`Extension Name: …`), activation/deactivation/uninstall hooks, their own migrations, and they load on every request while active.
