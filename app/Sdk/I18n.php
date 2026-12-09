@@ -179,11 +179,16 @@ final class I18n
     /** The <script> with the translations the browser needs (printed in the <head>). */
     public static function script(): string
     {
+        return '<script>window.cmsI18n='.json_encode(static::scriptData(), JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE).';</script>';
+    }
+
+    /** The window.cmsI18n data (also handed to the server-side renderer, so SSR output matches the browser). */
+    public static function scriptData(): array
+    {
         $t = static::t();
         $domains = array_merge(['default'], $t->domains(), array_keys($GLOBALS['__cms_script_domains'] ?? []));
-        $data = $t->getLocale() === 'en' ? ['locale' => 'en', 'rtl' => false, 'domains' => (object) []] : $t->jsData($domains);
 
-        return '<script>window.cmsI18n='.json_encode($data, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE).';</script>';
+        return $t->getLocale() === 'en' ? ['locale' => 'en', 'rtl' => false, 'domains' => (object) []] : $t->jsData($domains);
     }
 
     /**

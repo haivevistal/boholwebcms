@@ -8,10 +8,11 @@
     "type": "module",
     "scripts": {
         "dev": "vite",
-        "build": "vite build",
+        "build": "vite build && vite build --ssr",
         "build:templates": "node template-kit/build-all.mjs",
         "build:themes": "node template-kit/build-all.mjs",
-        "build:all": "vite build && node template-kit/build-all.mjs"
+        "build:ssr": "vite build --ssr",
+        "build:all": "vite build && vite build --ssr && node template-kit/build-all.mjs"
     },
     "dependencies": {
         "@inertiajs/react": "^2.3.28",

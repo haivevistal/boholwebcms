@@ -40,11 +40,13 @@ function optionalEsbuildWasm() {
 
 const banner = '/*! BoholwebCMS — Copyright (c) 2026 BoholwebWP — MIT License — https://boholwebcms.com */';
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
     plugins: [
         optionalEsbuildWasm(),
         laravel({
             input: ['resources/js/admin.jsx', 'resources/js/front.jsx'],
+            // Server-side rendering of the public site → bootstrap/ssr/ssr.mjs (`vite build --ssr`).
+            ssr: 'resources/js/ssr.jsx',
             refresh: ['resources/views/**', 'routes/**', 'app/**', 'content/**/*.php', 'content/**/dist/**'],
         }),
         react(),
@@ -53,5 +55,11 @@ export default defineConfig({
     ],
     build: {
         chunkSizeWarningLimit: 1200,
+        // The SSR bundle is committed like public/build: keep it small.
+        ...(isSsrBuild ? { minify: true } : {}),
     },
-});
+    // The SSR bundle includes its dependencies, so the server needs Node.js but not node_modules.
+    ssr: {
+        noExternal: true,
+    },
+}));
