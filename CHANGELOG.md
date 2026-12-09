@@ -9,6 +9,15 @@ change starting with `New:`, `Improved:`, `Changed:`, `Fixed:`, `Security:`,
 `Removed:` or `New for developers:`. A bold opening phrase in a `New:` line of an x.y.0 release becomes
 a feature card on What's New.
 
+## 2.22.0 — 2026-12-09
+
+The public site can now be rendered on the server, so search engines and AI crawlers read your page text straight from the HTML.
+
+New: **Server-side rendering for the public site.** Set `INERTIA_SSR_ENABLED=true` in `.env` and keep `php artisan inertia:start-ssr` running (Supervisor, pm2 or systemd; needs Node.js 18+). Off by default. If the SSR service is down or slow, pages render in the browser as before. The admin and sign-in pages are never server-rendered.
+New for developers: `npm run build` now also builds the SSR bundle (`bootstrap/ssr/ssr.js`); `npm run build:ssr` builds it alone. Templates' `dist/template.js` bundles are loaded by the SSR service, with only `window.CMS` available, so they must not use `document` or other browser APIs while the module loads.
+Improved: README with screenshots, quick start and a video tour.
+Changed: npm dependency security updates (Dependabot).
+
 ## 2.21.1 — 2026-12-08
 
 Security release. Install on every site.
