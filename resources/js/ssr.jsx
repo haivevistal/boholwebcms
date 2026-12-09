@@ -33,8 +33,21 @@ const CMS = createRuntime('front', {
 
 /* ------------------------------------------------------------ template bundles */
 
-// A stand-in `window` for template bundles: CMS and React, nothing else (no DOM on the server).
-const sandboxWindow = { CMS, React: CMS.React, __cmsPendingTemplates: [] };
+// A stand-in `window` for template bundles: CMS, React and `location` (set for each page, so templates can
+// read window.location.pathname / origin while rendering, e.g. to mark the active menu item). No DOM.
+const sandboxWindow = { CMS, React: CMS.React, __cmsPendingTemplates: [], location: new URL('http://localhost/') };
+
+/** The page's address as a read-only Location-like object (href, origin, pathname, search, hash, host …). */
+function pageLocation(page) {
+    let url;
+    try {
+        url = new URL(page.url || '/', page.props?.site?.url || 'http://localhost/');
+    } catch {
+        url = new URL('http://localhost/');
+    }
+    const { href, origin, protocol, host, hostname, port, pathname, search, hash } = url;
+    return Object.freeze({ href, origin, protocol, host, hostname, port, pathname, search, hash, toString: () => href });
+}
 const loaded = new Map(); // file => mtime
 
 function loadScript({ slug, file }) {
@@ -69,6 +82,7 @@ async function render(page) {
     }
 
     CMS.name = clean.props?.site?.name;
+    const location = pageLocation(clean);
 
     const result = await createInertiaApp({
         page: clean,
@@ -78,9 +92,10 @@ async function render(page) {
             throw new Error(`SSR renders the front-end template only, not ${name}`);
         },
         setup: ({ App, props }) => <App {...props} />,
-        // Runs synchronously with renderToString, so concurrent requests can't swap the language in between.
+        // Runs synchronously with renderToString, so concurrent requests can't swap the language or location in between.
         render: (element) => {
             setI18nData(ssr.i18n);
+            sandboxWindow.location = location;
             return renderToString(element);
         },
     });
