@@ -191,7 +191,9 @@ final class Seo
      */
     public static function robotsTxt(?string $sitemapUrl, string $extra = '', bool $discouraged = false): string
     {
-        $lines = ['User-agent: *', 'Disallow: /admin/', 'Disallow: /install'];
+        // "/install$" and "/install/" block the installer only. A bare "/install" is a prefix rule, so it would also
+        // hide every page whose address starts with "install" (for example /install-in-10-minutes) from search engines.
+        $lines = ['User-agent: *', 'Disallow: /admin/', 'Disallow: /install$', 'Disallow: /install/'];
         if (trim($extra) !== '') {
             $lines[] = '';
             foreach (preg_split('/\R/', trim($extra)) as $line) {
