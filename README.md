@@ -32,7 +32,8 @@
 - **Familiar if you know WordPress**: entries, pages, media, comments, menus, users and roles, with extensions and templates you install from a `.zip`.
 - **Modern stack**: Laravel 12 or 13 on the back end, React and Inertia.js in the admin and templates. No legacy PHP templates to fight.
 - **Up and running in minutes**: a 4-step web installer, or `composer create-project`. MySQL, MariaDB, PostgreSQL, SQL Server or SQLite.
-- **Built-in essentials**: SEO basics (titles, meta, sitemap, robots.txt), a demo online store, REST and GraphQL APIs, translations and in-admin updates. Add more, like the FlexiBuild visual page builder, from the [Marketplace](https://boholwebcms.com/marketplace).
+- **Visual page builder included**: FlexiBuild comes with every site and is switched on from the start. Design pages, headers, footers and popups with drag & drop and live responsive editing.
+- **Built-in essentials**: SEO basics (titles, meta, sitemap, robots.txt), REST and GraphQL APIs, translations and in-admin updates. Add more, like FlexiBuild Pro or the ShopCore store, from the [Marketplace](https://boholwebcms.com/marketplace).
 - **Free and MIT-licensed**: self-host it anywhere, on any PHP host.
 
 ## Quick start
@@ -92,7 +93,7 @@ Get the latest zip from https://boholwebcms.com or from the
 3. Open your site in the browser — you are sent to **`/install`**, a 4-step wizard:
    - **Server check** — PHP version, extensions, database drivers and writable folders.
    - **Database** — choose **MySQL, MariaDB, PostgreSQL, SQL Server or SQLite**, enter host, port, database name, username, password and a **table prefix** (e.g. `bw_`, so several sites can share one database). *Test connection* checks the credentials, shows the server version, warns if the prefix is already in use, and offers to **create the database** if it doesn’t exist.
-   - **Site information** — site title, tagline, site URL, timezone, administrator username / email / password (with generator and strength meter), starting template, sample content, the Simple Shop demo, search-engine visibility and production mode.
+   - **Site information** — site title, tagline, site URL, timezone, administrator username / email / password (with generator and strength meter), starting template, sample content, the FlexiBuild page builder (on by default), search-engine visibility and production mode.
    - **Install** — saves everything to `.env`, creates the tables, roles, admin account, settings and sample content, links `public/storage`, and shows a step-by-step log, then a **Log In** button.
 
 On a fresh server the installer creates `.env` from `.env.example` and generates the `APP_KEY` automatically (`bootstrap/preinstall.php`). The site folder (or at least `.env`), `storage/`, `bootstrap/cache/` and `content/` must be writable by the web server. Once installed, `/install` is locked; to reinstall, delete `storage/app/.cms-installed` and the database tables.
@@ -103,7 +104,7 @@ On a fresh server the installer creates `.env` from `.env.example` and generates
 composer install
 cp .env.example .env               # set DB_CONNECTION / DB_* (SQLite works out of the box)
 php artisan key:generate
-php artisan cms:install            # --title= --username= --email= --password= --template= --demo --no-sample --fresh --force
+php artisan cms:install            # --title= --username= --email= --password= --template= --no-flexibuild --no-sample --fresh --force
 php artisan serve                  # http://localhost:8000  —  admin at /admin
 ```
 
@@ -119,7 +120,7 @@ Production: run `php artisan storage:link` if the installer couldn’t, add the 
 Useful commands:
 
 ```bash
-php artisan cms:extension list | activate simple-shop | deactivate simple-shop | delete simple-shop | make "My Extension"
+php artisan cms:extension list | activate flexibuild | deactivate flexibuild | delete my-extension | make "My Extension"
 php artisan cms:template list | activate minimal
 npm run build:templates -- aurora           # rebuild one template   (node template-kit/build-all.mjs aurora --watch)
 php artisan test                         # PHPUnit suite
@@ -185,7 +186,7 @@ can use the same component (`CMS.components.ViewOptions`, `CMS.saveViewOptions`)
 ### Moving from WordPress
 
 **Tools → Import → WordPress** reads the file from WordPress' *Tools → Export → All content* and imports posts (as
-entries), pages, WooCommerce products (prices, sale prices, SKU, stock, gallery → Simple Shop), any custom post type
+entries), pages, WooCommerce products (prices, sale prices, SKU, stock, gallery → product fields such as `_price`, `_sku`, `_stock`), any custom post type
 (you choose what each becomes), media files (downloaded into the media library), comments with replies, custom
 fields, categories, tags, custom taxonomies and navigation menus. Authors become users or are assigned to existing
 ones. Block-editor markup is cleaned up, classic-editor text gets paragraphs, and links/images pointing at the old site
@@ -389,7 +390,7 @@ Hooks: events `cron:task:starting`, `cron:task:done`, `cron:task:failed`; modifi
 
 ## Languages (interface translation)
 
-Every text in the admin, the core templates and Simple Shop goes through `__()`, so the interface can be shown in any
+Every text in the admin, the core templates and FlexiBuild goes through `__()`, so the interface can be shown in any
 language. **Configuration → General → Site Language** sets the language of the site and the default for the admin; each
 user can pick their own admin language in **Profile → Language**. Dates follow the language too, and right-to-left
 languages (Arabic, Hebrew, Persian …) get `dir="rtl"`. A starter **Filipino** translation is included.
@@ -422,7 +423,7 @@ Make a translation template (`.pot`) for translators (Poedit, Loco Translate …
 
 ```bash
 php tools/make-pot.php                                    # core → lang/boholwebcms.pot
-php tools/make-pot.php content/extensions/simple-shop     # → languages/simple-shop.pot
+php tools/make-pot.php content/extensions/my-extension    # → languages/my-extension.pot
 php tools/make-pot.php content/templates/aurora --json    # also a {"text": ""} JSON template
 ```
 
@@ -743,7 +744,7 @@ error: its database table bw_timespark_bookings is missing (deactivate and activ
 (Bookings.php:143)”. Exceptions thrown on purpose (validation, 404, permission) are not code errors. Hooks: modifier
 `recovery:is_code_error` (`$bool, $e`); events `recovery:deactivated` and `recovery:recorded` (`$type, $key, $message`).
 
-See **`content/extensions/simple-shop`** for a complete example that uses every extension point (custom entry type + taxonomy, editor panels, cart/checkout shortcodes, routes, AJAX, orders table, Shop menu with badge, Tools page, Settings page, dashboard card, list-table columns, a React admin screen, a custom role and permission, uninstall cleanup).
+Start a new extension with `php artisan cms:extension make "My Extension"`. For a large real-world example, see **`content/extensions/flexibuild`** (the bundled FlexiBuild page builder: admin screens, a React editor, shortcodes, routes, migrations, settings and uninstall cleanup).
 
 #### Admin pages may return
 
@@ -940,7 +941,7 @@ template.json) plus any registered with `ContentBlock::area('shop_top', 'Shop to
 Placements are kept per area, so switching templates and back doesn't lose anything.
 
 Core blocks: Text, Custom HTML, Image, Search, Recent Entries, Categories, Tags, Pages, Archives, Recent Comments,
-Navigation Menu, Shortcode. Simple Shop adds Products and Cart.
+Navigation Menu, Shortcode. Extensions add their own (ShopCore adds Products and Cart, for example).
 
 ```php
 Hook::on('content_blocks:register', function () {
@@ -1140,7 +1141,7 @@ Sites update themselves from **https://boholwebcms.com/versions/** with one clic
    if anything fails, they are put back automatically.
 4. A second request (now running the *new* code) runs database migrations, clears caches
    and triggers `core:updated`.
-5. The official extensions and templates (Aurora, Aurora Child, Minimal Journal, Simple Shop) are brought up to the
+5. The official extensions and templates (Aurora, Aurora Child, Minimal Journal, FlexiBuild) are brought up to the
    versions shipped in the release. `content/` itself is never replaced, so every release carries copies in
    `resources/bundled/` (made by `php tools/bundle-packages.php`); an older installed copy by BoholwebWP is replaced
    (the old folder goes to `storage/app/updates/package-backups/`). This also happens when the files were updated by
@@ -1188,7 +1189,7 @@ Also: `admin:about:releases` (the parsed release notes), `admin:about:links` (Co
 **Updating by hand** (uploading the new files over the old ones, without one click): replace the core folders listed
 below, then open the site. On the first request the new database migrations run automatically
 (`App\Cms\Install\DatabaseUpgrade`) and the official extensions and templates are brought up to date.
-Upload the core first: Aurora 2.x, Simple Shop 2.x … stop with a “needs BoholwebCMS 2.0 or newer” message on a 1.x core.
+Upload the core first: Aurora 2.x, FlexiBuild 2.x … stop with a “needs BoholwebCMS 2.0 or newer” message on a 1.x core.
 
 **“Checksum mismatch”** means the zip on the update server is not the one `latest.json` describes — an incomplete
 or text-mode (ASCII) FTP upload, or a zip from another `build` run. Check what is online with
@@ -1235,7 +1236,7 @@ A package says where its updates come from:
 `{"version": "2.1.0", "download": "acme-forms-2.1.0.zip", "sha256": "…", "requires": "2.0", "requires_php": "8.2",
 "tested": "2.0", "changelog": "- …", "info_url": "…"}` or a list `{"extensions": {"acme-forms": {…}}, "templates": {…}}`.
 A sha256 checksum and an https download are required. Packages whose Update Feed points at **boholwebcms.com** (the
-bundled Simple Shop, Aurora, Minimal Journal) are updated from the official `versions/packages.json` and must also
+bundled FlexiBuild, Aurora, Minimal Journal) are updated from the official `versions/packages.json` and must also
 be **signed** with the release key. Licensed/commercial extensions can supply updates from code with the
 `package:updates` modifier. Other hooks: `package:update_problems`, `package:update_feed`, events `package:updated
 ($type, $slug, $from, $to)`, `package:update_failed`. Permissions: `extensions.update`, `templates.update`.
@@ -1243,7 +1244,7 @@ be **signed** with the release key. Licensed/commercial extensions can supply up
 Publishing an official package update (bump its Version first; notes come from the package's CHANGELOG.md):
 
 ```bash
-php tools/release.php package content/extensions/simple-shop
+php tools/release.php package content/extensions/my-extension
 php tools/release.php package content/templates/aurora
 ```
 

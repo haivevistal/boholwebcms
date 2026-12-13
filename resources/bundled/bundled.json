@@ -28,11 +28,11 @@
     },
     {
         "type": "extension",
-        "slug": "simple-shop",
-        "name": "Simple Shop",
-        "version": "2.1.0",
-        "requires": "2.10",
-        "file": "extension-simple-shop.zip",
-        "sha256": "b687fc95d10711dd5e9efdd8e5d0bb6be5a0d1a166c57400eb2a646e263b9e99"
+        "slug": "flexibuild",
+        "name": "FlexiBuild",
+        "version": "2.11.9",
+        "requires": "2.0",
+        "file": "extension-flexibuild.zip",
+        "sha256": "9fa7d4fcefc6e43de286ce1dc91123249195b45c7825e74e31e6603cca4fc4be"
     }
 ]

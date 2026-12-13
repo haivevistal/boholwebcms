@@ -5,7 +5,8 @@ Licensed under the MIT License — see [LICENSE](LICENSE).
 
 This includes the BoholwebCMS core (`app/`, `routes/`, `config/cms.php`, `bootstrap/preinstall.php`,
 `database/migrations/`), the admin and front-end React code (`resources/js/`), the template kit, the bundled
-templates (Aurora, Minimal Journal, Aurora Child) and the Simple Shop example extension.
+templates (Aurora, Minimal Journal, Aurora Child) and the FlexiBuild page builder extension (its own LICENSE,
+NOTICE.md and THIRD-PARTY-LICENSES.md are in content/extensions/flexibuild/).
 
 When you redistribute BoholwebCMS or a modified version, keep the LICENSE file and this notice.
 

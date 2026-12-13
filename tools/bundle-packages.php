@@ -17,7 +17,7 @@
 |
 | Core updates replace resources/ but never touch content/, so these copies
 | are how an updated site gets matching versions of Aurora, Minimal Journal,
-| Simple Shop … (see App\Cms\Extensions\BundledPackages). `php tools/release.php
+| FlexiBuild … (see App\Cms\Extensions\BundledPackages). `php tools/release.php
 | build` runs this automatically; run it yourself after changing a bundled
 | package and building it (npm run build:all).
 */

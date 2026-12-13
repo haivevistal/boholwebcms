@@ -32,10 +32,11 @@ use Throwable;
  */
 class Installer
 {
-    public const DEMO_EXTENSION = 'simple-shop/simple-shop.php';
-
-    /** @deprecated use DEMO_EXTENSION */
-    public const DEMO_PLUGIN = self::DEMO_EXTENSION;
+    /**
+     * Extensions switched on in every new site (2.23.0): the FlexiBuild page builder ships with the core.
+     * Change the list with the modifier `install:default_extensions` (array $extensions, array $site).
+     */
+    public const DEFAULT_EXTENSIONS = ['flexibuild/flexibuild.php'];
 
     /** @var array<int, array{step:string, ok:bool, detail:?string}> */
     protected array $log = [];
@@ -155,7 +156,7 @@ class Installer
 
     /**
      * @param  array{title:string, description?:string, url?:string, admin_username:string, owner_email:string, admin_password:string,
-     *               timezone?:string, template?:string, discourage_search_engines?:bool, sample_content?:bool, demo?:bool, fresh?:bool}  $site
+     *               timezone?:string, template?:string, discourage_search_engines?:bool, sample_content?:bool, flexibuild?:bool, fresh?:bool}  $site
      */
     public function install(array $site): User
     {
@@ -240,20 +241,29 @@ class Installer
             File::put(config('cms.installed_marker'), now()->toIso8601String());
         });
 
-        if (! empty($site['demo'])) {
-            $this->step('Activating the Simple Shop demo extension', function () {
+        $defaults = ($site['flexibuild'] ?? true) ? self::DEFAULT_EXTENSIONS : array_values(array_diff(self::DEFAULT_EXTENSIONS, ['flexibuild/flexibuild.php']));
+        foreach ((array) Hook::process('install:default_extensions', $defaults, $site) as $key) {
+            $this->step('Activating '.$this->extensionName((string) $key), function () use ($key) {
                 $extensions = app(ExtensionManager::class);
-                if (! $extensions->get(self::DEMO_EXTENSION)) {
-                    throw new RuntimeException('The Simple Shop extension folder is missing.');
+                if (! $extensions->get((string) $key)) {
+                    throw new RuntimeException('The extension folder is missing ('.$key.').');
                 }
-                $extensions->activate(self::DEMO_EXTENSION);
-                Hook::trigger('install:demo_content', self::DEMO_EXTENSION);
+                $extensions->activate((string) $key);
             }, critical: false);
         }
 
         Hook::trigger('install:done', $admin, $site);
 
         return $admin;
+    }
+
+    protected function extensionName(string $key): string
+    {
+        try {
+            return (string) (app(ExtensionManager::class)->get($key)['name'] ?? '') ?: $key;
+        } catch (\Throwable) {
+            return $key;
+        }
     }
 
     public static function defaultOptions(): array

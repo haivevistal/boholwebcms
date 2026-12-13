@@ -20,7 +20,7 @@ use Throwable;
 
 /**
  * Keeps the official extensions and templates (Aurora, Minimal Journal,
- * Simple Shop …) in step with the core.
+ * FlexiBuild …) in step with the core.
  *
  * A core update replaces resources/ but never content/, so an updated site
  * could keep e.g. Aurora 1.3 — written for the 1.x API — next to a 2.x core.

@@ -189,7 +189,7 @@ class WordPressContent
     }
 
     /**
-     * WooCommerce product meta → Simple Shop meta (_price is the regular price,
+     * WooCommerce product meta → shop product meta (_price is the regular price,
      * _sale_price, _sku, _manage_stock, _stock).
      */
     public static function productMeta(array $meta): array

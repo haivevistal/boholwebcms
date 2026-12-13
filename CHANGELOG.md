@@ -9,6 +9,15 @@ change starting with `New:`, `Improved:`, `Changed:`, `Fixed:`, `Security:`,
 `Removed:` or `New for developers:`. A bold opening phrase in a `New:` line of an x.y.0 release becomes
 a feature card on What's New.
 
+## 2.23.0 — 2026-12-13
+
+FlexiBuild, the visual page builder, now comes with BoholwebCMS and is switched on in every new site.
+
+New: **FlexiBuild included.** The drag & drop page builder ships in `content/extensions/flexibuild` and is switched on by the installer, so new sites can design pages, headers, footers and popups straight away. Untick “Switch on the FlexiBuild page builder” in the installer, or run `php artisan cms:install --no-flexibuild`, to leave it off. FlexiBuild updates keep coming from the Marketplace, and FlexiBuild Pro stays a separate add-on.
+New for developers: `Installer::DEFAULT_EXTENSIONS` lists the extensions every new site starts with; change it with the modifier `install:default_extensions` (`$extensions, $site`).
+Removed: The Simple Shop example extension and the installer’s “Install the Simple Shop demo” option (`cms:install --demo`). Sites that already have Simple Shop keep it. Use ShopCore from the Marketplace for a full store.
+Changed: Existing sites are not changed by this update: FlexiBuild is only installed on new sites. Install it from Extensions → Add Extension if you don’t have it yet.
+
 ## 2.22.1 — 2026-12-09
 
 Fixed: Updating from the admin now also installs the server-side rendering bundle (`bootstrap/ssr`), so SSR works on sites updated from 2.21.x.

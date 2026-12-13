@@ -492,7 +492,7 @@ class WordPressImporter
             $entry->forceFill(['created_at' => $data['published_at']])->saveQuietly();
         }
 
-        // Meta (WooCommerce products → Simple Shop fields).
+        // Meta (WooCommerce products → shop product fields).
         $meta = WordPressContent::meta($item['meta']);
         if ($type === 'product' || $item['post_type'] === 'product') {
             $meta = WordPressContent::productMeta($meta);

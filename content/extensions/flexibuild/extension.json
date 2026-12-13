@@ -1,0 +1,13 @@
+{
+    "name": "FlexiBuild",
+    "slug": "flexibuild",
+    "version": "2.11.9",
+    "description": "Visual drag & drop page builder — pages, headers, footers, site layouts, global blocks, popups and forms with live responsive editing, global styles, dynamic data and display conditions.",
+    "author": "BoholwebWP",
+    "homepage": "https://boholwebcms.com/extensions/flexibuild/",
+    "license": "MIT",
+    "main": "flexibuild.php",
+    "cms": { "min": "2.0.0", "max": "3.x" },
+    "php": ">=8.2",
+    "dependencies": {}
+}

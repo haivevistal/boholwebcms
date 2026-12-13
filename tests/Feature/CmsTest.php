@@ -114,17 +114,14 @@ class CmsTest extends TestCase
         $this->assertSame('minimal', Setting::get('active_template'));
     }
 
-    public function test_activating_the_shop_extension_registers_its_features(): void
+    public function test_activating_the_bundled_flexibuild_extension(): void
     {
-        $key = 'simple-shop/simple-shop.php';
+        $key = 'flexibuild/flexibuild.php';
+        $this->assertContains($key, \App\Cms\Install\Installer::DEFAULT_EXTENSIONS);
+        $this->assertNotNull(app(ExtensionManager::class)->get($key));
+
         app(ExtensionManager::class)->activate($key);
-
         $this->assertContains($key, Setting::get('active_extensions'));
-        $this->assertNotNull(Setting::get('shop_cart_page'));
-
-        Hook::trigger('cms:init'); // the extension hooks into init; simulate the next request
-        $this->assertTrue(Content::typeExists('product'));
-        $this->assertTrue(Shortcode::exists('products'));
     }
 
     public function test_comment_submission_respects_moderation(): void
@@ -417,18 +414,26 @@ class CmsTest extends TestCase
 
     public function test_extension_and_template_updates_are_listed(): void
     {
-        \Illuminate\Support\Facades\Http::fake([
-            'boholwebcms.com/versions/latest.json' => \Illuminate\Support\Facades\Http::response(['version' => '0.0.1'], 200),
-            'boholwebcms.com/versions/packages.json' => \Illuminate\Support\Facades\Http::response([
-                'extensions' => ['simple-shop' => ['version' => '9.0.0', 'download' => 'packages/simple-shop-9.0.0.zip', 'sha256' => str_repeat('a', 64), 'signature' => 'x', 'changelog' => '- Better']],
-                'templates' => ['aurora' => ['version' => '9.1.0', 'download' => 'packages/aurora-9.1.0.zip', 'sha256' => str_repeat('b', 64), 'signature' => 'y']],
-            ], 200),
-        ]);
-        $this->actingAs($this->admin)->post('/admin/updates/check')->assertRedirect();
-        $this->actingAs($this->admin)->get('/admin/updates')->assertInertia(fn (Assert $page) => $page
-            ->where('extensions.0.id', 'extension:simple-shop')->where('extensions.0.version', '9.0.0')
-            ->where('templates.0.id', 'template:aurora')->where('templates.0.official', true));
-        $this->actingAs($this->admin)->get('/admin/extensions')->assertInertia(fn (Assert $page) => $page->where('updates.simple-shop', '9.0.0'));
+        // An official extension that updates from the boholwebcms.com packages feed.
+        $dir = config('cms.extensions_path').'/feed-demo';
+        \Illuminate\Support\Facades\File::ensureDirectoryExists($dir);
+        file_put_contents($dir.'/feed-demo.php', "<?php\n/**\n * Extension Name: Feed Demo\n * Version: 1.0.0\n * Author: BoholwebWP\n * Update Feed: https://boholwebcms.com/versions/packages.json\n */\n");
+        try {
+            \Illuminate\Support\Facades\Http::fake([
+                'boholwebcms.com/versions/latest.json' => \Illuminate\Support\Facades\Http::response(['version' => '0.0.1'], 200),
+                'boholwebcms.com/versions/packages.json' => \Illuminate\Support\Facades\Http::response([
+                    'extensions' => ['feed-demo' => ['version' => '9.0.0', 'download' => 'packages/feed-demo-9.0.0.zip', 'sha256' => str_repeat('a', 64), 'signature' => 'x', 'changelog' => '- Better']],
+                    'templates' => ['aurora' => ['version' => '9.1.0', 'download' => 'packages/aurora-9.1.0.zip', 'sha256' => str_repeat('b', 64), 'signature' => 'y']],
+                ], 200),
+            ]);
+            $this->actingAs($this->admin)->post('/admin/updates/check')->assertRedirect();
+            $this->actingAs($this->admin)->get('/admin/updates')->assertInertia(fn (Assert $page) => $page
+                ->where('extensions.0.id', 'extension:feed-demo')->where('extensions.0.version', '9.0.0')
+                ->where('templates.0.id', 'template:aurora')->where('templates.0.official', true));
+            $this->actingAs($this->admin)->get('/admin/extensions')->assertInertia(fn (Assert $page) => $page->where('updates.feed-demo', '9.0.0'));
+        } finally {
+            \Illuminate\Support\Facades\File::deleteDirectory($dir);
+        }
     }
 
     public function test_wordpress_export_is_imported(): void
@@ -436,8 +441,9 @@ class CmsTest extends TestCase
         Hook::modify('importer:wordpress:allow_private_urls', fn () => true);
         $png = base64_decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==');
         \Illuminate\Support\Facades\Http::fake(['old.example.com/*' => \Illuminate\Support\Facades\Http::response($png, 200, ['Content-Type' => 'image/png'])]);
-        app(ExtensionManager::class)->activate('simple-shop/simple-shop.php');
-        \SimpleShop\Shop::registerContent(); // `init` already ran in this test request
+        // A shop extension's product type (ShopCore registers the same names).
+        Content::registerType('product', ['label' => 'Products', 'public' => true, 'features' => ['title', 'editor', 'excerpt', 'thumbnail'], 'taxonomies' => ['product_cat']]);
+        Content::registerTaxonomy('product_cat', 'product', ['label' => 'Product Categories', 'hierarchical' => true]);
 
         $file = new \Illuminate\Http\UploadedFile(base_path('tests/fixtures/wordpress-export.xml'), 'export.xml', 'text/xml', null, true);
         $response = $this->actingAs($this->admin)->post('/admin/tools/import/wordpress', ['file' => $file])->assertRedirect();

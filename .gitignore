@@ -34,7 +34,7 @@ release.key
 /content/uploads
 /content/backups
 /content/extensions/*
-!/content/extensions/simple-shop/
+!/content/extensions/flexibuild/
 /content/templates/*
 !/content/templates/aurora/
 !/content/templates/aurora-child/

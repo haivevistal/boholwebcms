@@ -22,7 +22,7 @@ const STEPS = [
 const csrf = () => document.querySelector('meta[name="csrf-token"]')?.content;
 const postJson = (url, data) => axios.post(url, data, { headers: { 'X-CSRF-TOKEN': csrf(), Accept: 'application/json' } });
 
-export default function Wizard({ requirements, drivers, defaults, timezones, templates, demoAvailable, cms }) {
+export default function Wizard({ requirements, drivers, defaults, timezones, templates, flexibuildAvailable, cms }) {
     const [step, setStep] = useState(0);
     const firstDriver = drivers.find((d) => d.value === defaults.db.driver && d.available) || drivers.find((d) => d.available) || drivers[0];
 
@@ -50,7 +50,7 @@ export default function Wizard({ requirements, drivers, defaults, timezones, tem
         timezone: guessTimezone(timezones, defaults.timezone),
         template: templates[0]?.slug || 'aurora',
         sample_content: true,
-        demo: false,
+        flexibuild: true,
         discourage_search_engines: false,
         production: !/localhost|127\.0\.0\.1|\.test$/.test(new URL(defaults.url).hostname),
     });
@@ -198,7 +198,7 @@ export default function Wizard({ requirements, drivers, defaults, timezones, tem
                             clearError={(keys) => setSiteErrors((e) => Object.fromEntries(Object.entries(e).filter(([k]) => !keys.includes(k))))}
                             timezones={timezones}
                             templates={templates}
-                            demoAvailable={demoAvailable}
+                            flexibuildAvailable={flexibuildAvailable}
                             onBack={() => setStep(1)}
                             onNext={() => validateSite() && runInstall()}
                         />
@@ -391,7 +391,7 @@ function DatabaseStep({ drivers, db, changeDb, setDb, result, errors, testing, o
  | Step 3 — site information
  * =================================================================== */
 
-function SiteStep({ site, setSite, errors, clearError, timezones, templates, demoAvailable, onBack, onNext }) {
+function SiteStep({ site, setSite, errors, clearError, timezones, templates, flexibuildAvailable, onBack, onNext }) {
     const [showPassword, setShowPassword] = useState(true);
     const strength = useMemo(() => passwordStrength(site.admin_password), [site.admin_password]);
     const set = (patch) => {
@@ -489,8 +489,8 @@ function SiteStep({ site, setSite, errors, clearError, timezones, templates, dem
             <Section title={__("Options")}>
                 <div className="grid gap-3">
                     <Checkbox label={__("Add sample content")} description={__("A welcome entry, an About page, a comment and a draft privacy policy to show how things work.")} checked={site.sample_content} onChange={(e) => set({ sample_content: e.target.checked })} />
-                    {demoAvailable && (
-                        <Checkbox label={__("Install the Simple Shop demo")} description={__("Activates the example e-commerce extension with products, cart and checkout pages.")} checked={site.demo} onChange={(e) => set({ demo: e.target.checked })} />
+                    {flexibuildAvailable && (
+                        <Checkbox label={__("Switch on the FlexiBuild page builder")} description={__("Design pages, headers and footers visually with drag & drop. You can switch it off later under Extensions.")} checked={site.flexibuild} onChange={(e) => set({ flexibuild: e.target.checked })} />
                     )}
                     <Checkbox label={__("Ask search engines not to index this site")} description={__("Handy while you’re still building the site. Most search engines respect this, but it isn’t guaranteed.")} checked={site.discourage_search_engines} onChange={(e) => set({ discourage_search_engines: e.target.checked })} />
                     <Checkbox label={__("Production mode")} description={__("Hides detailed error messages from visitors (recommended on live servers).")} checked={site.production} onChange={(e) => set({ production: e.target.checked })} />
