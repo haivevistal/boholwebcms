@@ -17,7 +17,7 @@ return [
     */
     'name' => env('CMS_NAME', 'BoholwebCMS'),
 
-    'version' => '2.22.0',
+    'version' => '2.22.1',
 
     // Open the home page and dashboard right after an extension is activated, and switch it off again if they fail.
     'activation_check' => (bool) env('CMS_ACTIVATION_CHECK', true),
