@@ -56,7 +56,8 @@ check('multibyte text is cut safely', mb_check_encoding(Seo::clean(str_repeat('P
 
 echo "robots.txt\n";
 $robots = Seo::robotsTxt('https://dive.test/sitemap.xml', "User-agent: GPTBot\r\nDisallow: /");
-check('keeps search engines out of the admin and installer', [str_contains($robots, "Disallow: /admin/\n"), str_contains($robots, "Disallow: /install\n")], [true, true]);
+check('keeps search engines out of the admin and installer', [str_contains($robots, "Disallow: /admin/\n"), str_contains($robots, "Disallow: /install$\n"), str_contains($robots, "Disallow: /install/\n")], [true, true, true]);
+check('does not hide pages whose address starts with "install"', str_contains($robots, "Disallow: /install\n"), false);
 check('announces the sitemap', str_contains($robots, "\nSitemap: https://dive.test/sitemap.xml\n"), true);
 check('adds the owner’s rules', str_contains($robots, "User-agent: GPTBot\nDisallow: /\n"), true);
 check('discouraged: no sitemap, nothing blocked beyond the admin (pages say noindex)', [str_contains(Seo::robotsTxt('https://dive.test/sitemap.xml', '', true), 'Sitemap'), str_contains(Seo::robotsTxt(null, '', true), "Disallow: /\n")], [false, false]);

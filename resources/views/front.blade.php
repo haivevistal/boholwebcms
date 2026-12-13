@@ -71,6 +71,10 @@
 </head>
 <body class="cms-body">
     @inertia
+    {{-- Without server-side rendering the page above is an empty mount point, so give crawlers its text. --}}
+    @if (empty($__inertiaSsrResponse))
+        @include('partials.crawler-fallback')
+    @endif
     {{-- Footer scripts: the template bundle, extension scripts, cms_footer action --}}
     {!! \App\Sdk\Asset::footer('front') !!}
 </body>
