@@ -20,7 +20,7 @@ use Illuminate\Support\Facades\File;
 /**
  * Command-line installer (the web installer lives at /install):
  *   php artisan cms:install
- *   php artisan cms:install --title="My Site" --username=admin --email=me@site.com --password=secret --demo --force
+ *   php artisan cms:install --title="My Site" --username=admin --email=me@site.com --password=secret --force
  *
  * Uses the database configured in .env.
  */
@@ -35,7 +35,7 @@ class InstallCommand extends Command
         {--template= : Template to activate (default: aurora)}
         {--no-sample : Skip the sample entry, page and comment}
         {--fresh : Drop all tables first (destroys data)}
-        {--demo : Activate the Simple Shop demo extension with sample products}
+        {--no-flexibuild : Don’t switch on the bundled FlexiBuild page builder}
         {--force : Run without confirmation prompts}';
 
     protected $description = 'Install BoholwebCMS: run migrations, create the admin account and default content';
@@ -68,7 +68,7 @@ class InstallCommand extends Command
             'template' => $this->option('template') ?: config('cms.default_template'),
             'timezone' => config('app.timezone', 'UTC'),
             'sample_content' => ! $this->option('no-sample'),
-            'demo' => (bool) $this->option('demo'),
+            'flexibuild' => ! $this->option('no-flexibuild'),
             'fresh' => (bool) $this->option('fresh'),
         ];
 

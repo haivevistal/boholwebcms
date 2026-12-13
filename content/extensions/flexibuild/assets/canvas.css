@@ -1,0 +1,66 @@
+/*! FlexiBuild — editor canvas helpers (only loaded inside the builder). */
+html{scroll-behavior:auto}
+body.flx-canvas{min-height:100vh;margin:0;background:#fff}
+#flx-canvas-root{min-height:100vh;padding-bottom:120px}
+[data-flx-id]{cursor:default}
+.flx-canvas a,.flx-canvas button{cursor:pointer}
+.flx-drop-hint{min-height:64px;border:1.5px dashed #c7c3f7;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#8b84e8;font:500 13px/1.3 Inter,system-ui,sans-serif;background:rgba(109,93,252,.03);padding:12px;text-align:center;width:100%}
+.flx-section>.flx-section__inner>.flx-drop-hint{min-height:120px}
+.flx-canvas-empty{min-height:70vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.flx-canvas-empty>div{text-align:center;max-width:420px;border:2px dashed #d6d3fb;border-radius:20px;padding:56px 40px;color:#475569;font-family:Inter,system-ui,sans-serif}
+.flx-canvas-empty svg{width:36px;height:36px;color:#6d5dfc}
+.flx-canvas-empty h2{margin:12px 0 6px;font-size:22px;color:#0f172a}
+.flx-canvas-empty p{margin:0;font-size:15px}
+.flx-loading-ph{display:flex;gap:6px;justify-content:center;padding:18px}
+.flx-loading-ph span{width:8px;height:8px;border-radius:99px;background:#c7c3f7;animation:flxpulse 1s infinite alternate}
+.flx-loading-ph span:nth-child(2){animation-delay:.2s}.flx-loading-ph span:nth-child(3){animation-delay:.4s}
+@keyframes flxpulse{to{opacity:.3;transform:scale(.7)}}
+.flx-empty-ph{padding:18px;border:1px dashed #cbd5e1;border-radius:10px;color:#64748b;font:13px Inter,system-ui,sans-serif;text-align:center}
+.flx-editor-shield{position:absolute;inset:0;z-index:3}
+.flx-video,.flx-map{position:relative}
+.flx-loop__item--clone{pointer-events:none;opacity:.92}
+.flx-tabs__panels>.flx-tabs__panel .flx-drop-hint{min-height:48px}
+.flxui-editing{outline:2px solid #6d5dfc!important;outline-offset:3px;cursor:text!important;border-radius:2px}
+.flxui-editing:focus{outline:2px solid #6d5dfc}
+.flx-popup,.flx-adminbar{display:none!important}
+
+/* UI layer */
+#flx-ui{position:absolute;left:0;top:0;width:0;height:0;z-index:2147483000;font:12px/1 Inter,system-ui,sans-serif}
+#flx-ui>div{position:absolute;left:0;top:0;pointer-events:none;display:none}
+.flxui-hover{outline:1px dashed #8b7ff7;outline-offset:-1px}
+.flxui-label{position:absolute;left:-1px;top:-20px;background:#8b7ff7;color:#fff;padding:4px 7px;border-radius:5px 5px 0 0;white-space:nowrap;font-weight:600;font-size:11px}
+.flxui-hover.is-top .flxui-label{top:0;border-radius:0 0 5px 0}
+.flxui-sel{outline:2px solid #6d5dfc;outline-offset:-1px}
+.flxui-bar{position:absolute;left:-2px;top:-30px;display:flex;align-items:stretch;background:#6d5dfc;border-radius:7px 7px 0 0;pointer-events:auto;box-shadow:0 4px 14px rgba(55,40,200,.25);height:28px}
+.flxui-sel.is-top .flxui-bar{top:0;border-radius:0 0 7px 0}
+.flxui-bar button,.flxui-drag{all:unset;display:inline-flex;align-items:center;justify-content:center;gap:5px;color:#fff;padding:0 7px;cursor:pointer}
+.flxui-bar button:hover,.flxui-drag:hover{background:rgba(255,255,255,.16)}
+.flxui-bar svg{width:14px;height:14px}
+.flxui-drag{cursor:grab;padding-right:10px;border-right:1px solid rgba(255,255,255,.2)}
+.flxui-drag b{font-weight:600;font-size:12px;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.flxui-drop{z-index:3}
+.flxui-drop.is-line{background:#6d5dfc;border-radius:4px;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
+.flxui-drop.is-box{background:rgba(109,93,252,.12);outline:2px dashed #6d5dfc;outline-offset:-2px;border-radius:8px}
+#flx-ui.is-dragging,#flx-ui.is-dragging *{pointer-events:none!important}
+#flx-ui.is-dragging .flxui-sel,#flx-ui.is-dragging .flxui-hover{display:none!important}
+.flxui-inline-bar{display:none;pointer-events:auto!important;background:#111827;border-radius:8px;padding:3px;gap:2px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.flxui-inline-bar button{all:unset;color:#fff;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;cursor:pointer}
+.flxui-inline-bar button:hover{background:#374151}
+.flxui-inline-bar svg{width:14px;height:14px}
+.flxui-inline-bar .flxui-done{width:auto;padding:0 10px;font-weight:600;background:#6d5dfc}
+
+.flx-canvas img,.flx-canvas a{-webkit-user-drag:none}
+body.flx-canvas.is-moving,body.flx-canvas.is-moving *{cursor:grabbing!important;user-select:none!important}
+
+/* Entrance animations: always visible while editing (they play on the live site); a short preview plays when one is chosen. */
+body.flx-canvas .flx-anim[data-flx-anim]{opacity:1!important;transform:none!important}
+@keyframes flx-anim-preview{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+body.flx-canvas .flx-anim[data-flx-anim].is-previewing{animation:flx-anim-preview .7s cubic-bezier(.2,.7,.2,1)}
+
+/* Advanced → Hide on: on the device being previewed the element is faded and marked instead of removed, so it can still be edited. */
+@media (min-width:1025px){body.flx-canvas .flx-ed-hide-desktop{opacity:.35;outline:1.5px dashed #a5adc4;outline-offset:-1.5px;background-image:repeating-linear-gradient(135deg,rgba(165,173,196,.12) 0 8px,transparent 8px 16px)}}
+@media (min-width:768px) and (max-width:1024px){body.flx-canvas .flx-ed-hide-tablet{opacity:.35;outline:1.5px dashed #a5adc4;outline-offset:-1.5px;background-image:repeating-linear-gradient(135deg,rgba(165,173,196,.12) 0 8px,transparent 8px 16px)}}
+@media (max-width:767px){body.flx-canvas .flx-ed-hide-mobile{opacity:.35;outline:1.5px dashed #a5adc4;outline-offset:-1.5px;background-image:repeating-linear-gradient(135deg,rgba(165,173,196,.12) 0 8px,transparent 8px 16px)}}
+/* loop builders: labels and the greyed copies */
+.flx-ed-loop-label{font:600 11px/1.4 Inter,system-ui,sans-serif;color:#5b4cf0;background:#eef0ff;border:1px dashed #b9b4ff;border-radius:6px;padding:4px 8px;margin:0 0 8px;word-break:break-word}
+.flx-flex__row{outline:1px dashed #c7c3ff;outline-offset:4px;margin:10px 0}

@@ -157,7 +157,7 @@ function Mapping({ summary }) {
             </Card>
 
             <Card title={__("2. Content types")}>
-                <p className="mb-3 text-sm text-slate-600">{__("Choose what each WordPress post type becomes here. Products need an extension that adds them (such as Simple Shop) to be active.")}</p>
+                <p className="mb-3 text-sm text-slate-600">{__("Choose what each WordPress post type becomes here. Products need an extension that adds them (such as ShopCore) to be active.")}</p>
                 <table className="w-full text-sm">
                     <tbody className="divide-y divide-slate-100">
                         {summary.types.map((t) => (

@@ -13,7 +13,7 @@
 | Translation template generator 
 |--------------------------------------------------------------------------
 |   php tools/make-pot.php                                   core → lang/boholwebcms.pot + lang/en.json.example
-|   php tools/make-pot.php content/extensions/simple-shop    → content/extensions/simple-shop/languages/simple-shop.pot
+|   php tools/make-pot.php content/extensions/my-extension   → content/extensions/my-extension/languages/my-extension.pot
 |   php tools/make-pot.php content/templates/aurora           → content/templates/aurora/languages/aurora.pot
 |   options: --domain=my-domain  --out=path.pot  --json (also write a {"text": ""} JSON template)
 |

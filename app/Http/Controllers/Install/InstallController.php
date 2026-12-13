@@ -62,7 +62,7 @@ class InstallController extends Controller
                 'name' => $t['name'],
                 'screenshot' => $t['screenshot'] ? $templates->assetUrl($t, $t['screenshot']) : null,
             ])->values(),
-            'demoAvailable' => is_dir(config('cms.extensions_path').'/simple-shop'),
+            'flexibuildAvailable' => is_dir(config('cms.extensions_path').'/flexibuild'),
             'cms' => Site::credits(),
         ]);
     }
@@ -96,7 +96,7 @@ class InstallController extends Controller
             'site.template' => 'nullable|string|max:100',
             'site.discourage_search_engines' => 'boolean',
             'site.sample_content' => 'boolean',
-            'site.demo' => 'boolean',
+            'site.flexibuild' => 'boolean',
             'site.production' => 'boolean',
         ], [], [
             'site.title' => 'site title', 'site.url' => 'site address', 'site.admin_username' => 'username',

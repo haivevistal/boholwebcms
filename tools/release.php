@@ -36,7 +36,7 @@
 |
 |   php tools/release.php package <folder> [--key=PATH] [--out=DIR] [--changelog=TEXT]
 |       Packs one extension or template folder, e.g.
-|         php tools/release.php package content/extensions/simple-shop
+|         php tools/release.php package content/extensions/my-extension
 |       into packages/<slug>-<version>.zip, signs it and adds it to
 |       packages.json. Sites update packages whose "Update Feed" points at
 |       boholwebcms.com from that file (Dashboard → System Updates). Bump the

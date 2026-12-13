@@ -275,7 +275,7 @@ msgid "Activate with"
 msgstr ""
 
 #: resources/js/admin/Pages/Install/Wizard.jsx:493
-msgid "Activates the example e-commerce extension with products, cart and checkout pages."
+msgid "Design pages, headers and footers visually with drag & drop. You can switch it off later under Extensions."
 msgstr ""
 
 #: resources/js/admin/ai/BoholwebAiChat.jsx:52
@@ -969,7 +969,7 @@ msgid "Choose a template"
 msgstr ""
 
 #: resources/js/admin/Pages/Tools/ImportWordPress.jsx:160
-msgid "Choose what each WordPress post type becomes here. Products need an extension that adds them (such as Simple Shop) to be active."
+msgid "Choose what each WordPress post type becomes here. Products need an extension that adds them (such as ShopCore) to be active."
 msgstr ""
 
 #: app/Cms/Core/CoreAdmin.php:609
@@ -2321,7 +2321,7 @@ msgid "Install anyway"
 msgstr ""
 
 #: resources/js/admin/Pages/Install/Wizard.jsx:493
-msgid "Install the Simple Shop demo"
+msgid "Switch on the FlexiBuild page builder"
 msgstr ""
 
 #: resources/js/admin/Components/PackageDirectory.jsx:21

@@ -31,7 +31,7 @@ if ($code !== 0) {
     exit(1);
 }
 $out = [];
-exec("$php $artisan cms:install --force --demo --title=\"DB Test\" --username=dbadmin --email=dbadmin@example.com --password=Secret-pass-123 2>&1", $out, $code);
+exec("$php $artisan cms:install --force --title=\"DB Test\" --username=dbadmin --email=dbadmin@example.com --password=Secret-pass-123 2>&1", $out, $code);
 $installLog = implode("\n", $out);
 
 // 2. Boot the site.
@@ -104,7 +104,8 @@ $check('core tables exist', function () {
 });
 $admin = User::where('username', 'dbadmin')->first();
 $check('admin user created', fn () => $admin !== null && $admin->role === 'administrator');
-$check('sample content and demo shop installed', fn () => Entry::count() > 2);
+$check('sample content installed', fn () => Entry::count() >= 2);
+$check('FlexiBuild switched on by default', fn () => in_array('flexibuild/flexibuild.php', (array) App\Sdk\Setting::get('active_extensions'), true));
 
 /* ── content ──────────────────────────────────────────────────────────── */
 echo "\nContent\n";

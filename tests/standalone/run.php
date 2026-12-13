@@ -110,10 +110,10 @@ check('description strips */', $h['description'], 'Does stuff');
 
 echo "Extension discovery\n";
 $extensions = app(App\Cms\Extensions\ExtensionManager::class)->all();
-check('simple-shop discovered', isset($extensions['simple-shop/simple-shop.php']), true);
-check('extension metadata', $extensions['simple-shop/simple-shop.php']['name'] ?? null, 'Simple Shop');
-check('migrations detected', $extensions['simple-shop/simple-shop.php']['has_migrations'] ?? null, true);
-check('keyForFile', app(App\Cms\Extensions\ExtensionManager::class)->keyForFile($base.'/content/extensions/simple-shop/src/Shop.php'), 'simple-shop/simple-shop.php');
+check('flexibuild discovered', isset($extensions['flexibuild/flexibuild.php']), true);
+check('extension metadata', $extensions['flexibuild/flexibuild.php']['name'] ?? null, 'FlexiBuild');
+check('migrations detected', $extensions['flexibuild/flexibuild.php']['has_migrations'] ?? null, true);
+check('keyForFile', app(App\Cms\Extensions\ExtensionManager::class)->keyForFile($base.'/content/extensions/flexibuild/src/Admin.php'), 'flexibuild/flexibuild.php');
 
 echo "Templates\n";
 $tm = app(App\Cms\Extensions\TemplateManager::class);
@@ -193,7 +193,7 @@ $footer = app(App\Cms\Support\Assets::class)->renderFooter();
 check('deps ordered first', strpos($footer, 'c.js') < strpos($footer, 'b.js'), true);
 check('versioned src', str_contains($footer, '/c.js?ver=1.2'), true);
 check('localized data before script', strpos($footer, 'BConf') < strpos($footer, 'b.js'), true);
-check('content url', Extension::url($base.'/content/extensions/simple-shop/simple-shop.php', 'assets/shop.js'), 'http://localhost/content/extensions/simple-shop/assets/shop.js');
+check('content url', Extension::url($base.'/content/extensions/flexibuild/flexibuild.php', 'assets/editor.js'), 'http://localhost/content/extensions/flexibuild/assets/editor.js');
 
 echo "HTML sanitizer\n";
 $clean = Safe::richText('<p onclick="x()">Hi <script>alert(1)</script><a href="javascript:bad()">l</a> <b>b</b><custom>t</custom><img src="/a.png" onerror="x"></p>');
