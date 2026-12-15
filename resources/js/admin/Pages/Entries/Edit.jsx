@@ -48,6 +48,23 @@ export default function EntryEdit(props) {
     const session = useEditorSession({ entry, entryType, form, lockedBy: props.lockedBy, autosave: props.autosave });
 
     const [visibility, setVisibility] = useState(entry.status === 'private' ? 'private' : entry.password ? 'password' : 'public');
+
+    // Keep the form's status and date in step with what was saved (2.23.1). Publish, Schedule and Submit for
+    // Review send their status in the request only, and after saving Inertia keeps this same form — so its status
+    // stayed "draft" and the next Update quietly moved a published page back to Draft.
+    useEffect(() => {
+        if (!entry.status) return;
+        if (form.data.status !== entry.status) {
+            form.setData('status', entry.status);
+            form.setDefaults('status', entry.status);
+        }
+        if ((entry.published_at || '') !== (form.data.published_at || '')) {
+            form.setData('published_at', entry.published_at || '');
+            form.setDefaults('published_at', entry.published_at || '');
+        }
+        setVisibility(entry.status === 'private' ? 'private' : entry.password ? 'password' : 'public');
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [entry.id, entry.status, entry.published_at]);
     const [featured, setFeatured] = useState(entry.featured_media);
     const [mediaOpen, setMediaOpen] = useState(false);
     const [editingSlug, setEditingSlug] = useState(false);

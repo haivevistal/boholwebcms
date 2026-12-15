@@ -9,6 +9,10 @@ change starting with `New:`, `Improved:`, `Changed:`, `Fixed:`, `Security:`,
 `Removed:` or `New for developers:`. A bold opening phrase in a `New:` line of an x.y.0 release becomes
 a feature card on What's New.
 
+## 2.23.1 — 2026-12-16
+
+Fixed: **Updating a published entry or page could move it back to Draft** (and its address then showed “Page not found”). After you clicked Publish, Schedule or Submit for Review, the editor kept its old status; the next Update sent “draft”. The editor now takes the saved status and publish date after every save, so Update keeps the page published unless you change the status yourself.
+
 ## 2.23.0 — 2026-12-13
 
 FlexiBuild, the visual page builder, now comes with BoholwebCMS and is switched on in every new site.
