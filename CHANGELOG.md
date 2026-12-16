@@ -12,6 +12,7 @@ a feature card on What's New.
 ## 2.23.1 — 2026-12-16
 
 Fixed: **Updating a published entry or page could move it back to Draft** (and its address then showed “Page not found”). After you clicked Publish, Schedule or Submit for Review, the editor kept its old status; the next Update sent “draft”. The editor now takes the saved status and publish date after every save, so Update keeps the page published unless you change the status yourself.
+Fixed: content images marked `fetchpriority="high"` (a hero image) are no longer given `loading="lazy"`, which made the first screen load late on phones (PageSpeed “Largest Contentful Paint”).
 
 ## 2.23.0 — 2026-12-13
 

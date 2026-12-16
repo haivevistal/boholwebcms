@@ -81,9 +81,10 @@ class CoreContent
         Hook::on('cron:tick', [$this, 'publishScheduled']);
     }
 
+    /** Lazy-load content images — but never one marked fetchpriority="high" (a hero: the first thing on screen). */
     public function lazyLoadImages(string $html): string
     {
-        return preg_replace('/<img(?![^>]*\bloading=)/i', '<img loading="lazy"', $html) ?? $html;
+        return preg_replace('/<img(?![^>]*\b(?:loading=|fetchpriority=["\']?high))/i', '<img loading="lazy"', $html) ?? $html;
     }
 
     public function publishScheduled(): void
