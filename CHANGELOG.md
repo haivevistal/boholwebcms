@@ -9,6 +9,10 @@ change starting with `New:`, `Improved:`, `Changed:`, `Fixed:`, `Security:`,
 `Removed:` or `New for developers:`. A bold opening phrase in a `New:` line of an x.y.0 release becomes
 a feature card on What's New.
 
+## 2.24.1
+
+- Fixed: **AI → BoholwebAI** showed a blank page (React error #310) after updating to 2.24.0. The new Connect Claude button set up its state after the page's loading check; it is now set up with the rest.
+
 ## 2.24.0 — 2026-12-18
 
 Connect Claude to your site: the Boholweb MCP extension now comes with BoholwebCMS (switched off), and pages BoholwebAI builds open correctly in FlexiBuild.

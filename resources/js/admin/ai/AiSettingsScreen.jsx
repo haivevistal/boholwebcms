@@ -211,6 +211,7 @@ export default function AiSettingsScreen({ handler = 'bwai_settings_get' }) {
     const [dirty, setDirty] = useState(false);
     const [savedAt, setSavedAt] = useState(null);
     const [viewing, setViewing] = useState(null);
+    const [connecting, setConnecting] = useState(false);
 
     const take = (d) => {
         setData(d);
@@ -265,8 +266,6 @@ export default function AiSettingsScreen({ handler = 'bwai_settings_get' }) {
     const set = (k, v) => { setForm((f) => ({ ...f, [k]: v })); setDirty(true); setSavedAt(null); };
     const setKey = (id, v) => { setKeys((k) => ({ ...k, [id]: v })); setDirty(true); setSavedAt(null); };
 
-    /** Save only one provider's key (after a successful test), keeping every other unsaved edit on screen. */
-    const [connecting, setConnecting] = useState(false);
     const activateConnector = async () => {
         setConnecting(true);
         try {
@@ -279,6 +278,7 @@ export default function AiSettingsScreen({ handler = 'bwai_settings_get' }) {
         }
     };
 
+    /** Save only one provider's key (after a successful test), keeping every other unsaved edit on screen. */
     const saveKey = async (p) => {
         const d = await call('bwai_settings_save', { settings: { keys: { [p.id]: keys[p.id] } } });
         setData(d);
