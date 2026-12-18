@@ -275,7 +275,7 @@ export default [
       } else if (c.poster && !c.autoplay) {
         media = `<button type="button" class="flx-video__cover" data-flx-video-src="${esc(src + (src.includes('?') ? '&' : '?') + 'autoplay=1')}" style="background-image:url('${safeUrl(c.poster)}')" aria-label="Play video"><span class="flx-video__play">${iconSvg('play')}</span></button>`;
       } else {
-        media = src ? `<iframe class="flx-video__media" src="${esc(src)}" title="Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
+        media = src ? `<iframe class="flx-video__media" src="${esc(src)}" title="Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>` : '';
       }
       if (h.editor && c.source !== 'file') media = `<div class="flx-editor-shield"></div>` + media;
       return h.root('div', '', `<div class="flx-video__frame" style="${style}">${media}</div>`);

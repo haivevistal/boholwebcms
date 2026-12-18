@@ -6,7 +6,8 @@
 import { esc, b64, hash, cls } from './utils.js';
 import { Hook } from './hooks.js';
 
-export const TOKEN_RE = /\{\{\s*([a-z][a-z0-9_]*(?:\.[A-Za-z0-9_\-]+)*)(?:\s*:\s*([^|}]+?))?(?:\s*\|\s*([^}]*?))?\s*\}\}/g;
+// No overlapping spaces between parts (fast on any input): the argument and fallback keep their spaces and are trimmed by whoever reads them.
+export const TOKEN_RE = /\{\{\s*([a-z][a-z0-9_]*(?:\.[A-Za-z0-9_\-]+)*)\s*(?::([^|}]*))?(?:\|([^}]*))?\}\}/g;
 
 export function placeholder(id, settings, inner = '') {
   return `<!--flx:dyn:${id}:${b64(JSON.stringify(settings))}-->${inner}<!--/flx:dyn:${id}-->`;
@@ -20,6 +21,8 @@ export { PLACEHOLDER_IMG };
 /** Replace tokens with preview values (editor only). */
 export function previewTokens(html, values) {
   return html.replace(TOKEN_RE, (m, key, arg, fb) => {
+    arg = arg === undefined ? undefined : arg.trim();
+    fb = fb === undefined ? undefined : fb.trim();
     let v = values?.[key];
     if (v === undefined || v === null || v === '') {
       if (fb !== undefined && fb !== '') return fb;

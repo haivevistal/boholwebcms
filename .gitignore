@@ -35,6 +35,7 @@ release.key
 /content/backups
 /content/extensions/*
 !/content/extensions/flexibuild/
+!/content/extensions/boholweb-mcp/
 /content/templates/*
 !/content/templates/aurora/
 !/content/templates/aurora-child/

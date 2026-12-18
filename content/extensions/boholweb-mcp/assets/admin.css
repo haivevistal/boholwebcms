@@ -1,0 +1,31 @@
+/*! Boholweb MCP — Copyright (c) 2026 BoholwebWP. MIT License. */
+.bwmcp { max-width: 62rem; }
+.pm-html .bwmcp > section { margin-top: 2.25rem; }
+.pm-html .bwmcp section > * + * { margin-top: .75rem; }
+.pm-html .bwmcp h2 { margin: 0; }
+.bwmcp-address { display: flex; gap: .5rem; max-width: 44rem; }
+.pm-html .bwmcp .bwmcp-address input { flex: 1; min-width: 0; max-width: none; width: 100%; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.bwmcp-checks { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.5rem; margin: 0; }
+.bwmcp-checks dt { color: #475569; }
+.bwmcp-checks dd { margin: 0; }
+.bwmcp-state::before { content: "…"; display: inline-block; width: 1.3em; font-weight: 700; }
+.bwmcp-state.is-ok { color: #15703a; }
+.bwmcp-state.is-ok::before { content: "✓"; }
+.bwmcp-state.is-bad { color: #a8321a; }
+.bwmcp-state.is-bad::before { content: "✕"; }
+.bwmcp-scroll { overflow-x: auto; }
+.pm-html .bwmcp table { width: 100%; min-width: 38rem; }
+.pm-html .bwmcp td { vertical-align: top; overflow-wrap: anywhere; }
+.pm-html .bwmcp td form { margin: 0; }
+.pm-html .bwmcp td button[type='submit'] { background: #fff; border-color: #e3b4a8; color: #a8321a; }
+.pm-html .bwmcp td button[type='submit']:hover { background: #fdf1ee; border-color: #a8321a; }
+.pm-html .bwmcp form > p { margin-top: 1rem; }
+.bwmcp-levels legend { margin-bottom: .5rem; }
+.bwmcp-muted { color: #56627a; font-size: .875rem; }
+.bwmcp-levels { display: grid; gap: .5rem; border: 0; padding: 0; margin: 0; }
+.bwmcp-levels label { display: flex; gap: .6rem; align-items: flex-start; }
+.bwmcp-levels input { margin-top: .3rem; }
+.pm-html .bwmcp ol.bwmcp-steps { padding-left: 1.4rem; max-width: 44rem; }
+.bwmcp-steps li + li { margin-top: .35rem; }
+.pm-html .bwmcp pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 44rem; }
+@media (max-width: 40rem) { .bwmcp-checks { grid-template-columns: 1fr; gap: .1rem; } .bwmcp-checks dd { margin-bottom: .6rem; } }

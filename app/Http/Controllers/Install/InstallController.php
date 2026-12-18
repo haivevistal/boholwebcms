@@ -63,6 +63,7 @@ class InstallController extends Controller
                 'screenshot' => $t['screenshot'] ? $templates->assetUrl($t, $t['screenshot']) : null,
             ])->values(),
             'flexibuildAvailable' => is_dir(config('cms.extensions_path').'/flexibuild'),
+            'mcpAvailable' => is_dir(config('cms.extensions_path').'/boholweb-mcp'),
             'cms' => Site::credits(),
         ]);
     }
@@ -97,6 +98,7 @@ class InstallController extends Controller
             'site.discourage_search_engines' => 'boolean',
             'site.sample_content' => 'boolean',
             'site.flexibuild' => 'boolean',
+            'site.mcp' => 'boolean',
             'site.production' => 'boolean',
         ], [], [
             'site.title' => 'site title', 'site.url' => 'site address', 'site.admin_username' => 'username',

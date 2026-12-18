@@ -249,7 +249,7 @@ const advSlider = {
           (b1 || b2 ? `<div class="flx-aslider__buttons">${b1}${b2}</div>` : '');
         const position = (s.position || c.position || 'middle-left').replace(/[^a-z-]/g, '');
         const overlay = s.overlay ? ` style="background:${esc(s.overlay)}"` : '';
-        const cover = s.slideLink?.url && !h.editor ? `<a class="flx-aslider__cover"${linkAttrs(s.slideLink)} aria-label="${esc(String(s.title || 'Slide ' + (i + 1)).replace(/<[^>]*>/g, ''))}"></a>` : '';
+        const cover = s.slideLink?.url && !h.editor ? `<a class="flx-aslider__cover"${linkAttrs(s.slideLink)} aria-label="${esc(String(s.title || 'Slide ' + (i + 1)).replace(/<[^>]*>/g, '').replace(/[<>]/g, ''))}"></a>` : '';
         return `<div class="flx-aslider__slide${i === active ? ' is-active' : ''}" role="group" aria-roledescription="slide" aria-label="${i + 1} / ${count}"${i === active ? '' : ' aria-hidden="true"'} data-video="${s.video ? 1 : 0}"><div class="flx-aslider__bg">${bg}</div><div class="flx-aslider__overlay"${overlay}></div>${cover}<div class="flx-aslider__content flx-aslider__content--${position}"><div class="flx-aslider__inner">${inner}</div></div></div>`;
       })
       .join('');

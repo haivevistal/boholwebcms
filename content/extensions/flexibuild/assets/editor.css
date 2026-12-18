@@ -365,4 +365,4 @@ select.flx-input{padding-right:24px;appearance:none;background:#fff url("data:im
 .flx-box>.flx-unit__sel{border-left:1px solid var(--ui-line);border-radius:7px;width:40px}
 .flx-unit__sel:focus{outline:none;border-color:var(--ui-accent)}
 .flx-row>.flx-field--half{flex:1 1 0;min-width:0}
-:root{--flx-build:"2.11.8"}
+:root{--flx-build:"2.11.11"}

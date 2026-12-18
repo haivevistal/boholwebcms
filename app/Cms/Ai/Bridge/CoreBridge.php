@@ -71,7 +71,7 @@ interface CoreBridge
     public function flexibuild(): array;
 
     /** Store a FlexiBuild design on an entry; $html is the static fallback shown until the editor compiles it. */
-    public function saveFlexiBuild(int $entryId, array $tree, string $html): void;
+    public function saveFlexiBuild(int $entryId, array $tree, string $html, string $css = ''): void;
 
     public function flexibuildEditorUrl(int $entryId): ?string;
 }

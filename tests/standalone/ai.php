@@ -278,13 +278,17 @@ $tree = (new HtmlToFlexiBuild())->convert($html);
 ok(count($tree) === 2 && $tree[0]['type'] === 'section', 'two sections');
 ok($tree[0]['children'][0]['type'] === 'heading' && $tree[0]['children'][0]['content']['tag'] === 'h1', 'heading node');
 ok($tree[0]['children'][1]['type'] === 'text', 'text node');
-ok($tree[0]['children'][2]['type'] === 'button-group' && count($tree[0]['children'][2]['children']) === 2, 'button group');
-ok($tree[0]['children'][2]['children'][1]['content']['style'] === 'secondary', 'secondary button');
+ok(($tree[0]['children'][1]['content']['html'] ?? '') !== '' && str_contains($tree[0]['children'][1]['content']['html'], '<strong>text</strong>'), 'text kept in content.html (FlexiBuild field)');
+ok($tree[0]['children'][2]['type'] === 'button' && $tree[0]['children'][3]['type'] === 'button', 'paragraph of buttons → buttons');
+ok($tree[0]['children'][3]['content']['variant'] === 'secondary' && $tree[0]['children'][3]['content']['link']['url'] === '/about', 'secondary button with link');
 $s2 = $tree[1]['children'];
-ok($s2[1]['type'] === 'columns' && count($s2[1]['children']) === 2 && $s2[1]['children'][0]['type'] === 'column', 'grid → columns');
-ok($s2[2]['type'] === 'shortcode', 'shortcode node');
+ok($s2[1]['type'] === 'div' && count($s2[1]['children']) === 2 && ($s2[1]['advanced']['cssClasses'] ?? '') === 'grid', 'grid → box with its classes');
+ok($s2[2]['type'] === 'shortcode' && $s2[2]['content']['code'] === '[contact_form id="1"]', 'shortcode in content.code');
 ok($s2[3]['type'] === 'code', 'form kept as code');
-ok(($tree[0]['advanced']['classes'] ?? '') === 'hero', 'section classes kept');
+ok(($tree[0]['advanced']['cssClasses'] ?? '') === 'hero', 'section classes in advanced.cssClasses');
+$built = (new HtmlToFlexiBuild())->build($html, '.hero{color:red}');
+ok(str_contains($built['html'], 'flx-text__inner') && str_contains($built['html'], 'Intro <strong>text</strong>') && str_contains($built['html'], 'flx:dyn:'), 'saved markup has text and shortcode');
+ok(str_starts_with($built['css'], '/*flx:2*/') && ($built['data'][0]['advanced']['customCss'] ?? '') === '.hero{color:red}', 'page CSS kept on the first element');
 $ids = [];
 array_walk_recursive($tree, function ($v, $k) use (&$ids) { if ($k === 'id') { $ids[] = $v; } });
 ok(count($ids) === count(array_unique($ids)), 'unique node ids');
@@ -377,7 +381,7 @@ $mcp = new App\Cms\Ai\Mcp\McpServer($registry,
         public function snapshot(): array { return []; }
         public function restore(array $s): void {}
         public function flexibuild(): array { return ['state' => 'missing']; }
-        public function saveFlexiBuild(int $e, array $t, string $h): void {}
+        public function saveFlexiBuild(int $e, array $t, string $h, string $c = ''): void {}
         public function flexibuildEditorUrl(int $e): ?string { return null; }
     },
     new TemplateFiles($tmp), (new ReflectionClass(App\Cms\Ai\Template\TemplateBuilder::class))->newInstanceWithoutConstructor(), 1);

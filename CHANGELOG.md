@@ -9,10 +9,17 @@ change starting with `New:`, `Improved:`, `Changed:`, `Fixed:`, `Security:`,
 `Removed:` or `New for developers:`. A bold opening phrase in a `New:` line of an x.y.0 release becomes
 a feature card on What's New.
 
-## 2.23.1 — 2026-12-16
+## 2.24.0 — 2026-12-18
 
+Connect Claude to your site: the Boholweb MCP extension now comes with BoholwebCMS (switched off), and pages BoholwebAI builds open correctly in FlexiBuild.
+
+New: **Connect Claude.** Boholweb MCP ships in `content/extensions/boholweb-mcp`, off until you turn it on — in the installer (“Let Claude connect to this site”), under Extensions, or with the new **Connect Claude** panel in BoholwebAI’s settings. Add the site to Claude (claude.ai, the Claude apps or Claude Code) as a connector, sign in and choose what it may do. A connected Claude gets BoholwebAI’s own tools too.
+Security: **Changing code through a connector is locked.** “Build the site and fix code” lets a connected app write PHP on the server, so it also needs `BOHOLWEB_MCP_CODE=true` in `.env` (read into `config('cms.mcp_code')`).
+Fixed: **Pages BoholwebAI made as FlexiBuild designs lost their text, buttons and shortcodes** once FlexiBuild redrew them: it wrote field names FlexiBuild doesn’t read. The converter now uses FlexiBuild’s own names and saves through FlexiBuild’s storage, and is shared with Boholweb MCP.
+Fixed: the bundled FlexiBuild is 2.11.11: YouTube videos no longer show “Error 153”, plus security hardening from a code scan.
 Fixed: **Updating a published entry or page could move it back to Draft** (and its address then showed “Page not found”). After you clicked Publish, Schedule or Submit for Review, the editor kept its old status; the next Update sent “draft”. The editor now takes the saved status and publish date after every save, so Update keeps the page published unless you change the status yourself.
 Fixed: content images marked `fetchpriority="high"` (a hero image) are no longer given `loading="lazy"`, which made the first screen load late on phones (PageSpeed “Largest Contentful Paint”).
+New for developers: `HtmlToFlexiBuild::build($html, $css)` returns the element tree, the saved markup and the CSS; `CoreBridge::saveFlexiBuild()` takes the CSS as a 4th argument; `cms:install --mcp`.
 
 ## 2.23.0 — 2026-12-13
 

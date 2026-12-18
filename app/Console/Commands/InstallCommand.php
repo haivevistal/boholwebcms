@@ -36,6 +36,7 @@ class InstallCommand extends Command
         {--no-sample : Skip the sample entry, page and comment}
         {--fresh : Drop all tables first (destroys data)}
         {--no-flexibuild : Don’t switch on the bundled FlexiBuild page builder}
+        {--mcp : Switch on Boholweb MCP so Claude can connect to the site (after you approve it)}
         {--force : Run without confirmation prompts}';
 
     protected $description = 'Install BoholwebCMS: run migrations, create the admin account and default content';
@@ -69,6 +70,7 @@ class InstallCommand extends Command
             'timezone' => config('app.timezone', 'UTC'),
             'sample_content' => ! $this->option('no-sample'),
             'flexibuild' => ! $this->option('no-flexibuild'),
+            'mcp' => (bool) $this->option('mcp'),
             'fresh' => (bool) $this->option('fresh'),
         ];
 

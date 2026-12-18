@@ -53,8 +53,9 @@ export function Field({ label, children, help, actions, inline, className = '' }
  * An empty field starts from its placeholder. Returns null when the value isn't a number.
  */
 export function stepValue(current, placeholder, dir, e) {
-  const re = /^\s*(-?\d*\.?\d+)\s*([a-z%]*)\s*$/i;
-  const m = re.exec(String(current ?? '')) || (String(current ?? '').trim() === '' ? re.exec(String(placeholder ?? '')) || ['', '0', ''] : null);
+  const re = /^(-?(?:\d+(?:\.\d+)?|\.\d+))\s*([a-z%]*)$/i;
+  const cur = String(current ?? '').trim();
+  const m = re.exec(cur) || (cur === '' ? re.exec(String(placeholder ?? '').trim()) || ['', '0', ''] : null);
   if (!m) return null;
   const num = parseFloat(m[1]);
   const unit = m[2] || '';
@@ -423,7 +424,7 @@ function Repeater({ control, value, onChange }) {
   };
   const title = (it, i) => {
     const t = it[control.titleField || 'title'] || it.label || it.text || it.title;
-    return (t ? String(t).replace(/<[^>]+>/g, '') : '') || `Item ${i + 1}`;
+    return (t ? String(t).replace(/<[^>]*>/g, '').replace(/[<>]/g, '') : '') || `Item ${i + 1}`;
   };
   return (
     <div className="flx-rep">
@@ -668,7 +669,7 @@ export function splitUnit(v) {
 const withUnit = (typed, unit) => {
   const s = String(typed ?? '').trim();
   if (s === '') return '';
-  return /^-?\d*\.?\d+$/.test(s) ? s + (unit || 'px') : s;
+  return /^-?(?:\d+(?:\.\d+)?|\.\d+)$/.test(s) ? s + (unit || 'px') : s;
 };
 
 function UnitSelect({ unit, onChange, title = 'Unit' }) {

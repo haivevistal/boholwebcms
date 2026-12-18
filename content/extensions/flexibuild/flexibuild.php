@@ -2,7 +2,7 @@
 /**
  * Extension Name: FlexiBuild
  * Description: Visual drag & drop page builder for BoholwebCMS — design pages, headers, footers, site layouts, global blocks, popups and forms with live responsive editing, global styles, dynamic data and display conditions.
- * Version: 2.11.9
+ * Version: 2.11.11
  * Requires CMS: 2.0
  * Requires PHP: 8.2
  * Author: BoholwebWP
@@ -22,7 +22,7 @@ defined('CMS_LOADED') || exit;
 if (defined('FLEXIBUILD_VERSION')) {
     return;
 }
-define('FLEXIBUILD_VERSION', '2.11.9');
+define('FLEXIBUILD_VERSION', '2.11.11');
 define('FLEXIBUILD_FILE', __FILE__);
 define('FLEXIBUILD_DIR', __DIR__);
 

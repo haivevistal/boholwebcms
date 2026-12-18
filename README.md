@@ -32,6 +32,7 @@
 - **Familiar if you know WordPress**: entries, pages, media, comments, menus, users and roles, with extensions and templates you install from a `.zip`.
 - **Modern stack**: Laravel 12 or 13 on the back end, React and Inertia.js in the admin and templates. No legacy PHP templates to fight.
 - **Up and running in minutes**: a 4-step web installer, or `composer create-project`. MySQL, MariaDB, PostgreSQL, SQL Server or SQLite.
+- **Connect Claude**: the bundled Boholweb MCP extension (off until you turn it on) lets you add your site to Claude as a connector and ask it to build pages, change the design or fix extensions — after you sign in and approve. Changing code also needs `BOHOLWEB_MCP_CODE=true` in `.env`.
 - **Visual page builder included**: FlexiBuild comes with every site and is switched on from the start. Design pages, headers, footers and popups with drag & drop and live responsive editing.
 - **Built-in essentials**: SEO basics (titles, meta, sitemap, robots.txt), REST and GraphQL APIs, translations and in-admin updates. Add more, like FlexiBuild Pro or the ShopCore store, from the [Marketplace](https://boholwebcms.com/marketplace).
 - **Free and MIT-licensed**: self-host it anywhere, on any PHP host.

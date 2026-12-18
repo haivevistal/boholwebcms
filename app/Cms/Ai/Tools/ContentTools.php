@@ -253,8 +253,8 @@ final class ContentTools
 
             return 'standard';
         }
-        $tree = (new HtmlToFlexiBuild())->convert($html);
-        $ctx->bridge->saveFlexiBuild($id, $tree, $html);
+        $built = (new HtmlToFlexiBuild())->build($html, '');
+        $ctx->bridge->saveFlexiBuild($id, $built['data'], $built['html'], $built['css']);
         Content::setMeta($id, '_boholwebai_editor', 'flexibuild');
 
         return 'flexibuild';

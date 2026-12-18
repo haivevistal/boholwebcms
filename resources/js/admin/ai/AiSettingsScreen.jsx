@@ -165,6 +165,40 @@ function ProviderTiles({ providers, viewing, onView, chosen, clear, keys }) {
     );
 }
 
+function ConnectorCard({ c, onActivate, busy }) {
+    if (!c) return null;
+    return (
+        <Card title={__('Connect Claude')}>
+            <p className="mb-2 text-sm text-slate-600">
+                {__('Add this site to Claude (claude.ai, the Claude apps or Claude Code) as a connector. You sign in and choose what Claude may do; it then works with BoholwebAI\'s tools and the site\'s content, design and settings. Uses the Boholweb MCP extension.')}
+            </p>
+            {c.state === 'active' ? (
+                <FormRow label={__('Connector address')}>
+                    <p className="pt-2"><code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs">{c.url}</code></p>
+                    <p className="mt-2 text-xs text-slate-500">{__('In Claude: Settings → Connectors → Add custom connector, paste this address, then Connect and sign in here.')}</p>
+                    <p className="mt-2 text-xs text-slate-500">
+                        {c.code_unlocked ? __('Code access is allowed on this server.') : __('Code access (changing extension and template code) is locked. It needs BOHOLWEB_MCP_CODE=true in the server\'s .env file.')}
+                    </p>
+                    <p className="mt-2"><a className="text-sm text-brand-600 hover:underline" href={c.manage_url}>{__('Connection check, connected apps and limits')} →</a></p>
+                </FormRow>
+            ) : c.state === 'inactive' ? (
+                <FormRow label={__('Boholweb MCP')}>
+                    <p className="pt-2 text-sm text-slate-600">{__('Off. Turn it on to connect Claude. Nothing can connect until you sign in and approve it.')}</p>
+                    {c.can_activate ? (
+                        <Button type="button" className="mt-2" loading={busy} onClick={onActivate}>{__('Turn on Boholweb MCP')}</Button>
+                    ) : (
+                        <p className="mt-2 text-xs text-slate-500">{__('Ask an administrator to turn it on under Extensions.')}</p>
+                    )}
+                </FormRow>
+            ) : (
+                <FormRow label={__('Boholweb MCP')}>
+                    <p className="pt-2 text-sm text-slate-600">{__('Not installed.')} <a className="text-brand-600 hover:underline" href={`${c.extensions_url}/add?s=boholweb-mcp`}>{__('Add it from Extensions')}</a></p>
+                </FormRow>
+            )}
+        </Card>
+    );
+}
+
 export default function AiSettingsScreen({ handler = 'bwai_settings_get' }) {
     const [data, setData] = useState(null);
     const [form, setForm] = useState(null);
@@ -232,6 +266,19 @@ export default function AiSettingsScreen({ handler = 'bwai_settings_get' }) {
     const setKey = (id, v) => { setKeys((k) => ({ ...k, [id]: v })); setDirty(true); setSavedAt(null); };
 
     /** Save only one provider's key (after a successful test), keeping every other unsaved edit on screen. */
+    const [connecting, setConnecting] = useState(false);
+    const activateConnector = async () => {
+        setConnecting(true);
+        try {
+            const d = await call('bwai_connector_activate');
+            setData((old) => ({ ...old, connector: d.connector }));
+        } catch (e) {
+            setNotice({ type: 'error', text: e.message });
+        } finally {
+            setConnecting(false);
+        }
+    };
+
     const saveKey = async (p) => {
         const d = await call('bwai_settings_save', { settings: { keys: { [p.id]: keys[p.id] } } });
         setData(d);
@@ -357,7 +404,9 @@ export default function AiSettingsScreen({ handler = 'bwai_settings_get' }) {
                 </FormRow>
             </Card>
 
-            <Card title={__('MCP server')}>
+            <ConnectorCard c={data.connector} busy={connecting} onActivate={activateConnector} />
+
+            <Card title={__('MCP server (API key)')}>
                 <p className="mb-2 text-sm text-slate-600">{__('Lets Claude Desktop, Claude Code, Codex, Gemini CLI or any MCP client use this site\'s builder tools. They work on drafts; activation still needs your click in the chat.')}</p>
                 <FormRow label={__('Endpoint')}>
                     <Checkbox checked={form.mcp_enabled} onChange={(e) => set('mcp_enabled', e.target.checked)} label={__('Enable the MCP endpoint')} />

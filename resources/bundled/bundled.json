@@ -28,11 +28,20 @@
     },
     {
         "type": "extension",
+        "slug": "boholweb-mcp",
+        "name": "Boholweb MCP",
+        "version": "1.1.0",
+        "requires": "2.21.1",
+        "file": "extension-boholweb-mcp.zip",
+        "sha256": "acbc7acc4bd209fa3262c664d3f617da8faf3a676367135f7394b600a5fe4b54"
+    },
+    {
+        "type": "extension",
         "slug": "flexibuild",
         "name": "FlexiBuild",
-        "version": "2.11.9",
+        "version": "2.11.11",
         "requires": "2.0",
         "file": "extension-flexibuild.zip",
-        "sha256": "9fa7d4fcefc6e43de286ce1dc91123249195b45c7825e74e31e6603cca4fc4be"
+        "sha256": "231f600bc3d507658b40536c158a53c62ba3648c400e9cd0c1c9380a1d34eead"
     }
 ]

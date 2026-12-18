@@ -271,7 +271,7 @@ namespace {
     echo "\nThe real resources/bundled\n";
     $real = new BundledPackages($base.'/resources/bundled');
     $GLOBALS['version'] = trim((string) (preg_match("/'version'\s*=>\s*'([^']+)'/", file_get_contents($base.'/config/cms.php'), $m) ? $m[1] : ''));
-    check('ships Aurora, Aurora Child, Minimal Journal and FlexiBuild', array_map(fn ($p) => $p['type'].':'.$p['slug'], $real->index()), ['template:aurora-child', 'template:aurora', 'template:minimal', 'extension:flexibuild']);
+    check('ships Aurora, Aurora Child, Minimal Journal, Boholweb MCP and FlexiBuild', array_map(fn ($p) => $p['type'].':'.$p['slug'], $real->index()), ['template:aurora-child', 'template:aurora', 'template:minimal', 'extension:boholweb-mcp', 'extension:flexibuild']);
     foreach ($real->index() as $p) {
         check("{$p['slug']} checksum", hash_file('sha256', $base.'/resources/bundled/'.$p['file']), $p['sha256']);
         check("{$p['slug']} {$p['version']} runs on {$GLOBALS['version']}", BundledPackages::isLegacy($p), false);

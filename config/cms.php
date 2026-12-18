@@ -17,7 +17,7 @@ return [
     */
     'name' => env('CMS_NAME', 'BoholwebCMS'),
 
-    'version' => '2.23.1',
+    'version' => '2.24.0',
 
     // Open the home page and dashboard right after an extension is activated, and switch it off again if they fail.
     'activation_check' => (bool) env('CMS_ACTIVATION_CHECK', true),
@@ -112,6 +112,10 @@ return [
     | Sites created before the rename keep content/plugins & content/themes
     | until the 1.3 upgrade moves them; until then those folders are used.
     */
+    // Boholweb MCP (bundled, off until activated): its "build the site and fix code" access lets a connected app write
+    // PHP on the server, so it also needs BOHOLWEB_MCP_CODE=true in .env (2.24.0).
+    'mcp_code' => (bool) env('BOHOLWEB_MCP_CODE', false),
+
     'extensions_path' => env('CMS_EXTENSIONS_PATH', ! is_dir(base_path('content/extensions')) && is_dir(base_path('content/plugins'))
         ? base_path('content/plugins') : base_path('content/extensions')),
     'templates_path' => env('CMS_TEMPLATES_PATH', ! is_dir(base_path('content/templates')) && is_dir(base_path('content/themes'))

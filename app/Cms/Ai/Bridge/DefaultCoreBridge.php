@@ -290,15 +290,24 @@ class DefaultCoreBridge implements CoreBridge
      * ADAPTER — FlexiBuild's storage (meta keys and the tree format) lives in the FlexiBuild extension, not in core.
      * The page keeps working without this: its standard content is the same HTML.
      */
-    public function saveFlexiBuild(int $entryId, array $tree, string $html): void
+    public function saveFlexiBuild(int $entryId, array $tree, string $html, string $css = ''): void
     {
         $tree = Hook::process('boholwebai:flexibuild:tree', $tree, $entryId);
-        Content::setMeta($entryId, '_flx_data', json_encode(['version' => 2, 'tree' => $tree], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
-        Content::setMeta($entryId, '_flx_html', $html);
-        Content::setMeta($entryId, '_flx_css', '');
-        Content::setMeta($entryId, '_flx_fonts', '[]');
-        Content::setMeta($entryId, '_flx_settings', json_encode(['layout' => 'inside', 'content_width' => 'full']));
-        Content::setMeta($entryId, '_flx_enabled', '1');
+        // FlexiBuild's own storage when it has one (it keeps a revision and runs its save hooks) — 2.24.0.
+        if (class_exists('FlexiBuild\\Storage') && method_exists('FlexiBuild\\Storage', 'save')) {
+            \FlexiBuild\Storage::save('entry', $entryId, [
+                'data' => $tree, 'html' => $html, 'css' => $css, 'fonts' => [],
+                'settings' => ['mode' => 'template', 'width' => 'full'],
+            ]);
+        } else {
+            // The element list itself, as FlexiBuild reads it (not wrapped in {version, tree}).
+            Content::setMeta($entryId, '_flx_data', json_encode($tree, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+            Content::setMeta($entryId, '_flx_html', $html);
+            Content::setMeta($entryId, '_flx_css', $css);
+            Content::setMeta($entryId, '_flx_fonts', '[]');
+            Content::setMeta($entryId, '_flx_settings', json_encode(['mode' => 'template', 'width' => 'full']));
+            Content::setMeta($entryId, '_flx_enabled', '1');
+        }
         Hook::trigger('boholwebai:flexibuild:saved', $entryId, $tree);
     }
 

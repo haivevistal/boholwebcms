@@ -873,6 +873,15 @@
     }
     return links;
   }
+  /** Only http(s) addresses on links (never javascript: or data:). */
+  function safeHref(url) {
+    try {
+      const u = new URL(String(url || ''), location.href);
+      return u.protocol === 'http:' || u.protocol === 'https:' ? u.href : '#';
+    } catch (e) {
+      return '#';
+    }
+  }
   function placeToolbar() {
     if (EDITOR || !TB) return;
     const bar = findBar();
@@ -893,7 +902,7 @@
     a.classList.add('flx-tb__link');
     const look = bar.edit || bar.dash;
     if (look.getAttribute('style')) a.setAttribute('style', look.getAttribute('style'));
-    a.href = main ? main.url : more[0].url;
+    a.href = safeHref(main ? main.url : more[0].url);
     a.innerHTML = '<span class="flx-tb__logo" aria-hidden="true">F</span>';
     a.appendChild(document.createTextNode(main ? main.label : TB.more || 'FlexiBuild'));
     wrap.appendChild(a);
@@ -903,7 +912,7 @@
       menu.className = 'flx-tb__menu';
       more.forEach((l) => {
         const m = document.createElement('a');
-        m.href = l.url;
+        m.href = safeHref(l.url);
         m.textContent = l.label;
         menu.appendChild(m);
       });

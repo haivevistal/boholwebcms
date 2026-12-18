@@ -536,7 +536,7 @@ final class Renderer
             $src = 'https://www.youtube-nocookie.com/embed/'.$m[1].'?rel=0&'.implode('&', $p);
         }
 
-        return $src === '' ? '' : '<iframe class="flx-video__media" src="'.Compat::esc($src).'" title="Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+        return $src === '' ? '' : '<iframe class="flx-video__media" src="'.Compat::esc($src).'" title="Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
     }
 
     /** @return array{0: ?string, 1: bool} value and whether it is trusted HTML */

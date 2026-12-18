@@ -38,6 +38,9 @@ class Installer
      */
     public const DEFAULT_EXTENSIONS = ['flexibuild/flexibuild.php'];
 
+    /** Bundled, off by default: lets Claude connect to the site after the owner signs in and approves (2.24.0). */
+    public const MCP_EXTENSION = 'boholweb-mcp/boholweb-mcp.php';
+
     /** @var array<int, array{step:string, ok:bool, detail:?string}> */
     protected array $log = [];
 
@@ -156,7 +159,7 @@ class Installer
 
     /**
      * @param  array{title:string, description?:string, url?:string, admin_username:string, owner_email:string, admin_password:string,
-     *               timezone?:string, template?:string, discourage_search_engines?:bool, sample_content?:bool, flexibuild?:bool, fresh?:bool}  $site
+     *               timezone?:string, template?:string, discourage_search_engines?:bool, sample_content?:bool, flexibuild?:bool, mcp?:bool, fresh?:bool}  $site
      */
     public function install(array $site): User
     {
@@ -242,6 +245,10 @@ class Installer
         });
 
         $defaults = ($site['flexibuild'] ?? true) ? self::DEFAULT_EXTENSIONS : array_values(array_diff(self::DEFAULT_EXTENSIONS, ['flexibuild/flexibuild.php']));
+        // Boholweb MCP ships with the core but stays off unless the installer asks for it (2.24.0).
+        if (! empty($site['mcp'])) {
+            $defaults[] = self::MCP_EXTENSION;
+        }
         foreach ((array) Hook::process('install:default_extensions', $defaults, $site) as $key) {
             $this->step('Activating '.$this->extensionName((string) $key), function () use ($key) {
                 $extensions = app(ExtensionManager::class);

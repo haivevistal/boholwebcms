@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.11.11
+
+Fixed: YouTube videos in the Video element showed “Error 153 – Video player configuration error” on sites that send a strict Referrer-Policy header. The video now tells YouTube which site it is on, as YouTube requires.
+Changed: build tool update (esbuild).
+
+## 2.11.10
+Security: hardening from a code scan. Size fields, numbers and `{{ dynamic }}` tokens are read with patterns that stay fast on any input (a crafted value could slow down the editor). Text taken from slide and list titles has every `<` and `>` removed. Links in the front-end FlexiBuild toolbar only open http(s) addresses. Icon class names are cleaned, and design style keys like `__proto__` are ignored.
+Fixed: the editor showed “Your browser is using old FlexiBuild files” on 2.11.9 (its script and stylesheet were still the 2.11.8 build).
+
 ## 2.11.9
 Fixed: the Menu element didn't highlight the page being viewed on sites whose menus don't mark the current item. FlexiBuild now works it out from the address: the item for the current page is marked `is-active` (and so is its parent); a post or other page under an item's address (e.g. `/journal/a-post` under `/journal`) highlights that item; Home only highlights on the home page; links to other sites are ignored. Menus that already mark an item are left as they are. Developers: `flexibuild:menu:current_path` (string $path).
 

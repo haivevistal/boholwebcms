@@ -146,7 +146,7 @@ export function unit(v, prop) {
   if (v === undefined || v === null || v === '') return '';
   const s = String(v).trim();
   if (UNITLESS.has(prop)) return s;
-  return /^-?\d*\.?\d+$/.test(s) ? s + 'px' : s;
+  return /^-?(?:\d+(?:\.\d+)?|\.\d+)$/.test(s) ? s + 'px' : s;
 }
 
 const box = (prefix, v, allowAuto) => {
@@ -268,17 +268,19 @@ export const CSS_FORMAT = '/*flx:2*/';
  * so e.g. a hover colour on the whole Button changes the button. Values set on the part itself win.
  */
 const FORWARD_DEFAULT = ['color', 'fontFamily', 'fontSize', 'fontWeight', 'lineHeight', 'letterSpacing', 'textTransform', 'fontStyle', 'textDecoration', 'textShadow', 'backgroundColor', 'backgroundGradient', 'backgroundImage', 'backgroundSize', 'backgroundPosition', 'backgroundRepeat', 'borderWidth', 'borderStyle', 'borderColor', 'borderRadius', 'boxShadow'];
+/** Keys that would reach Object.prototype are never used as property names. */
+const safeKey = (k) => typeof k === 'string' && k !== '__proto__' && k !== 'constructor' && k !== 'prototype';
 function forwardRoot(node, def) {
   const style = node.style && typeof node.style === 'object' && !Array.isArray(node.style) ? node.style : {};
   const fw = def.forwardRoot;
-  if (!fw || !style.root) return style;
+  if (!fw || !style.root || !safeKey(fw.to)) return style;
   const props = fw.props || FORWARD_DEFAULT;
   const out = { ...style, root: {}, [fw.to]: { ...(style[fw.to] || {}) } };
   for (const [bp, vals] of Object.entries(style.root)) {
-    if (!vals || typeof vals !== 'object') continue;
+    if (!safeKey(bp) || !vals || typeof vals !== 'object') continue;
     const keep = {};
     const move = {};
-    for (const [k, v] of Object.entries(vals)) (props.includes(k) ? move : keep)[k] = v;
+    for (const [k, v] of Object.entries(vals)) if (safeKey(k)) (props.includes(k) ? move : keep)[k] = v;
     out.root[bp] = fw.copy ? vals : keep; // copy: the value also stays on the whole element
     if (Object.keys(move).length) out[fw.to][bp] = { ...move, ...(out[fw.to][bp] || {}) };
   }

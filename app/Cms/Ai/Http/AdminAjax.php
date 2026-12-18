@@ -45,6 +45,7 @@ final class AdminAjax
         'bwai_discard' => 'discard',
         'bwai_settings_get' => 'settingsGet',
         'bwai_settings_save' => 'settingsSave',
+        'bwai_connector_activate' => 'connectorActivate',
         'bwai_models' => 'models',
         'bwai_test' => 'test',
     ];
@@ -269,7 +270,45 @@ final class AdminAjax
             'api_keys_url' => url('/admin/profile'),
             'builds' => array_map(fn ($b) => ['id' => (int) $b['id'], 'template' => $b['template_slug'], 'status' => $b['status'], 'updated_at' => (string) $b['updated_at'], 'conversation_id' => $b['conversation_id']], $this->store()->builds(20)),
             'flexibuild' => app(\App\Cms\Ai\Bridge\CoreBridge::class)->flexibuild(),
+            'connector' => self::connector(),
         ];
+    }
+
+    /**
+     * "Connect Claude" (2.24.0): the bundled Boholweb MCP extension, which lets claude.ai (or Claude Code) use this
+     * site — BoholwebAI's tools included — after the owner signs in and approves. It is off until turned on here or
+     * under Extensions.
+     */
+    private static function connector(): array
+    {
+        $key = 'boholweb-mcp/boholweb-mcp.php';
+        $installed = is_file(rtrim((string) config('cms.extensions_path'), '/').'/'.$key);
+        $active = $installed && \App\Sdk\Extension::active('boholweb-mcp');
+
+        return [
+            'state' => $active ? 'active' : ($installed ? 'inactive' : 'missing'),
+            'url' => url('/mcp'),
+            'manage_url' => \App\Sdk\Panel::pageUrl('boholweb-mcp'),
+            'extensions_url' => url('/admin/extensions'),
+            'can_activate' => \App\Sdk\Account::can('extensions.activate'),
+            'code_unlocked' => (bool) config('cms.mcp_code'),
+        ];
+    }
+
+    public function connectorActivate(Request $r): array
+    {
+        $this->needManage();
+        if (! \App\Sdk\Account::can('extensions.activate')) {
+            throw new AjaxError(__('You are not allowed to turn on extensions.'), 403);
+        }
+        $key = 'boholweb-mcp/boholweb-mcp.php';
+        $manager = app(\App\Cms\Extensions\ExtensionManager::class);
+        if (! $manager->get($key)) {
+            throw new AjaxError(__('The Boholweb MCP extension is not installed. Add it from Extensions → Add Extension.'), 404);
+        }
+        $manager->activate($key);
+
+        return $this->settingsGet($r);
     }
 
     public function settingsSave(Request $r): array
