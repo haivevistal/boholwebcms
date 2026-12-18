@@ -33,7 +33,7 @@
         "version": "1.1.0",
         "requires": "2.21.1",
         "file": "extension-boholweb-mcp.zip",
-        "sha256": "acbc7acc4bd209fa3262c664d3f617da8faf3a676367135f7394b600a5fe4b54"
+        "sha256": "dfaa4728abd02557856764413a332edf38c8a87cf820afd779238984d555dfa6"
     },
     {
         "type": "extension",

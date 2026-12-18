@@ -5,6 +5,7 @@
 Security: **"Build the site and fix code" is locked until the server allows it.** It lets an app write PHP that runs on the server, so besides choosing it on the Boholweb MCP screen, add `BOHOLWEB_MCP_CODE=true` to the site's `.env` file. Without that line apps get at most "Build the site", and apps already approved for code access are limited to it. The site's limit now starts at "Build the site".
 New: **BoholwebAI's tools through the connector.** Everything the BoholwebAI chat can do — make and update its pages, plan menus and widgets, set the front page, site audits, and tools that extensions add to BoholwebAI — is offered to the connected app too, with BoholwebAI's own rules and the same access levels.
 Improved: **One page converter.** On BoholwebCMS 2.24 or newer, pages built from HTML use the core's converter, so pages from the BoholwebAI chat and from a connected Claude come out the same.
+Improved: **Make the file** (for servers that answer /.well-known/ themselves, like CloudPanel) also writes the sign-in resource documents, for apps that look there before asking the connector.
 New for developers: modifier `boholweb-mcp:ai_tool_level` ($level, $name).
 
 ## 1.0.0 — 2026-12-18

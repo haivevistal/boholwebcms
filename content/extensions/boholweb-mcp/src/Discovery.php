@@ -11,14 +11,22 @@ final class Discovery
 {
     public function resource()
     {
-        return response()->json([
+        return response()->json(self::resourceDocument(), 200, ['Cache-Control' => 'no-store'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    }
+
+    public static function resourceDocument(): array
+    {
+        return [
             'resource' => Plugin::mcpUrl(),
             'authorization_servers' => [Plugin::base()],
             'bearer_methods_supported' => ['header'],
             'scopes_supported' => ['site'],
             'resource_name' => Site::info('title') ?: Plugin::base(),
-        ], 200, ['Cache-Control' => 'no-store'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+        ];
     }
+
+    /** The files "Make the file" writes under public/.well-known (1.1.0: the resource documents too, for apps that look there first). */
+    private const FILES = ['oauth-authorization-server', 'oauth-protected-resource/mcp'];
 
     public function server()
     {
@@ -51,15 +59,22 @@ final class Discovery
      */
     public static function writeFile(): void
     {
-        $file = public_path('.well-known/oauth-authorization-server');
-        if (is_file($file) && ! Setting::get('bwmcp_discovery_file')) {
+        $dir = public_path('.well-known');
+        if (is_file($dir.'/oauth-authorization-server') && ! Setting::get('bwmcp_discovery_file')) {
             throw new \RuntimeException('public/.well-known/oauth-authorization-server already exists and was not made by this extension.');
         }
-        if (! is_dir(dirname($file)) && ! @mkdir(dirname($file), 0755, true)) {
-            throw new \RuntimeException('The public/.well-known folder could not be created.');
-        }
-        if (@file_put_contents($file, json_encode(self::serverDocument(), JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT)) === false) {
-            throw new \RuntimeException('The file could not be written. Check the permissions of the public folder.');
+        foreach (self::FILES as $name) {
+            $file = $dir.'/'.$name;
+            if (is_dir($file)) {
+                continue; // a folder of that name (another app's); the route still answers
+            }
+            if (! is_dir(dirname($file)) && ! @mkdir(dirname($file), 0755, true)) {
+                throw new \RuntimeException('The public/.well-known folder could not be created.');
+            }
+            $doc = $name === 'oauth-authorization-server' ? self::serverDocument() : self::resourceDocument();
+            if (@file_put_contents($file, json_encode($doc, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT)) === false) {
+                throw new \RuntimeException('The file could not be written. Check the permissions of the public folder.');
+            }
         }
         Setting::set('bwmcp_discovery_file', true);
     }
@@ -67,7 +82,10 @@ final class Discovery
     public static function removeFile(): void
     {
         if (Setting::get('bwmcp_discovery_file')) {
-            @unlink(public_path('.well-known/oauth-authorization-server'));
+            foreach (array_reverse(self::FILES) as $name) {
+                @unlink(public_path('.well-known/'.$name));
+            }
+            @rmdir(public_path('.well-known/oauth-protected-resource'));
             Setting::forget('bwmcp_discovery_file');
         }
     }
