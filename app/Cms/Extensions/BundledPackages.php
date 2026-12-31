@@ -127,7 +127,7 @@ class BundledPackages
 
     protected function shouldReplace(array $bundled, array $installed): bool
     {
-        $official = trim((string) ($installed['author'] ?? '')) === self::AUTHOR;
+        $official = \App\Cms\Updates\PackageDirectory::publisher((string) ($installed['author'] ?? '')) === self::AUTHOR;
         $older = version_compare((string) ($installed['version'] ?: '0'), (string) $bundled['version'], '<');
 
         return (bool) Hook::process('bundled:refresh', $official && $older, $bundled, $installed);

@@ -70,7 +70,7 @@
     {!! \App\Sdk\Asset::head('front') !!}
 </head>
 <body class="cms-body">
-    @inertia
+    @cmsInertia
     {{-- Without server-side rendering the page above is an empty mount point, so give crawlers its text. --}}
     @if (empty($__inertiaSsrResponse))
         @include('partials.crawler-fallback')

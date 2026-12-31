@@ -404,7 +404,18 @@ class ExtensionController extends Controller
     protected function safeLinks(array $p): array
     {
         try {
-            return (array) Hook::process("admin:extension_links:{$p['key']}", [], $p);
+            $links = [];
+            foreach ((array) Hook::process("admin:extension_links:{$p['key']}", [], $p) as $k => $link) {
+                // 2.24.2: a link may also be given as ['label' => …, 'url' => …] (it used to show as "[object Object]").
+                if (is_array($link) && isset($link['label'], $link['url'])) {
+                    $link = '<a href="'.e((string) $link['url']).'">'.e((string) $link['label']).'</a>';
+                }
+                if (is_string($link) && $link !== '') {
+                    $links[$k] = $link;
+                }
+            }
+
+            return $links;
         } catch (\Throwable $e) {
             report($e);
 

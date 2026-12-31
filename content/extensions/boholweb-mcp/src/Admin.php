@@ -27,7 +27,7 @@ final class Admin
             Asset::style('boholweb-mcp', Extension::url(BWMCP_FILE, 'assets/admin.css'), ['version' => BWMCP_VERSION]);
             Asset::script('boholweb-mcp', Extension::url(BWMCP_FILE, 'assets/admin.js'), ['version' => BWMCP_VERSION]);
         });
-        Hook::modify('admin:extension_links:'.Extension::key(BWMCP_FILE), fn (array $links) => [['label' => __('Connect', 'boholweb-mcp'), 'url' => Panel::pageUrl(self::SLUG)], ...$links]);
+        Hook::modify('admin:extension_links:'.Extension::key(BWMCP_FILE), fn (array $links) => ['connect' => '<a href="'.e(Panel::pageUrl(self::SLUG)).'">'.e(__('Connect', 'boholweb-mcp')).'</a>'] + $links);
 
         Hook::on('admin:form:bwmcp_disconnect', function (Request $r) {
             self::allow();

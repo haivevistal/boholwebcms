@@ -113,7 +113,10 @@ class HandleInertiaRequests extends Middleware
             $notices[] = ['type' => 'warning', 'message' => 'Search engines are discouraged from indexing this site (Configuration → Reading).', 'html' => false];
         }
 
-        return self::rememberDismissed(array_values(Hook::process('admin:notices', $notices)));
+        // An extension that listens with Hook::on() instead of Hook::modify() returns nothing: keep the notices, don't crash the admin.
+        $filtered = Hook::process('admin:notices', $notices);
+
+        return self::rememberDismissed(array_values(is_array($filtered) ? $filtered : $notices));
     }
 
     /**

@@ -9,6 +9,18 @@ change starting with `New:`, `Improved:`, `Changed:`, `Fixed:`, `Security:`,
 `Removed:` or `New for developers:`. A bold opening phrase in a `New:` line of an x.y.0 release becomes
 a feature card on What's New.
 
+## 2.24.2 — 2026-12-26
+
+- Fixed: **Site Audit stopped with a server error** (“Undefined array key "title"”) when an active extension named its section with `label`. The section now shows under that name, and an incomplete section from an extension can no longer stop the audit.
+- Changed: IslandWebStack, the new name of BoholwebWP, counts as the same author, so renamed extensions and templates keep getting their updates.
+- Fixed: **an updated extension or template could keep running its old code** until PHP restarted, when the new files carried the same date as the old ones. PHP's code cache is now refreshed for every package that is installed or updated.
+- Fixed: **stray bullets and extra indent in lists on extension screens.** The admin's list style was stronger than the extensions' own; it now only applies to lists an extension hasn't styled.
+- Fixed: **an extension that listened to the admin notices the wrong way took down every admin page** with error 500. The notices now stay as they were and the admin keeps working.
+- Improved: **lighter pages.** The page data every page carries for the browser is written without HTML escaping (in single quotes, with its own `'` and `&` written `\u0027` and `\u0026`), and without `\/` and `\uXXXX`. That makes it about a quarter smaller: on islandwebstack.com's home page, 352 KB became 264 KB. It's still the `data-page` attribute on `#app`, so code that reads it keeps working. Server-rendered pages get the same.
+- Fixed: when a link that an extension adds to its row on the Extensions screen was given as `['label' => …, 'url' => …]`, it showed as "[object Object]". Those links now work too.
+- Fixed: when an extension or template zip carried file times in the future (made in a timezone ahead of the server's), its CSS and JavaScript were copied to `public/content` again on every page view, and the joined stylesheet got a new name each time — so browsers downloaded it again on every page and critical CSS never stayed valid. Copies now keep their source file's time.
+- Updated: Boholweb MCP 1.1.1.
+
 ## 2.24.1 — 2026-12-18
 
 - Fixed: **AI → BoholwebAI** showed a blank page (React error #310) after updating to 2.24.0. The new Connect Claude button set up its state after the page's loading check; it is now set up with the rest.

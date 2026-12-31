@@ -106,11 +106,33 @@ class ZipInstaller
             if (! File::moveDirectory($source, $destination)) {
                 File::copyDirectory($source, $destination);
             }
+            self::refreshCode($destination);
             Hook::trigger('package:installed', $folder, $destination);
 
             return $folder;
         } finally {
             File::deleteDirectory($tmp);
+        }
+    }
+
+    /**
+     * Make PHP run the new files. OPcache compares only a file's date, so a replaced file with the same date (zips
+     * with fixed dates), or a server that never checks dates, would keep running the old code.
+     */
+    public static function refreshCode(string $dir): void
+    {
+        if (! function_exists('opcache_invalidate')) {
+            return;
+        }
+        clearstatcache(true);
+        try {
+            foreach (new \RecursiveIteratorIterator(new \RecursiveDirectoryIterator($dir, \FilesystemIterator::SKIP_DOTS)) as $file) {
+                if (strtolower($file->getExtension()) === 'php') {
+                    @opcache_invalidate($file->getPathname(), true);
+                }
+            }
+        } catch (\Throwable) {
+            // The package is in place; an unreadable folder must not undo that.
         }
     }
 }

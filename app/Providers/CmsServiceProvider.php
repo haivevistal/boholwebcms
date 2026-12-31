@@ -198,6 +198,9 @@ class CmsServiceProvider extends ServiceProvider
         // Case-insensitive, wildcard-safe text search on every database: $query->whereSearch([...], $term) (2.20.0).
         \App\Cms\Support\DbSearch::register();
 
+        // 2.24.2: @cmsInertia — Inertia's root element without the &quot; overhead (see InertiaRoot).
+        \Illuminate\Support\Facades\Blade::directive('cmsInertia', [\App\Cms\Support\InertiaRoot::class, 'compile']);
+
         if (! defined('CMS_LOADED')) {
             define('CMS_LOADED', true);
         }

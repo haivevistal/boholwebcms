@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 — 2026-12-31
+
+Fixed: the **Connect** link on the Extensions screen showed as "[object Object]".
+Fixed: reading a page for Claude also works on BoholwebCMS 2.24.2 and newer, which writes the page data more compactly.
+
 ## 1.1.0 — 2026-12-18
 
 Security: **"Build the site and fix code" is locked until the server allows it.** It lets an app write PHP that runs on the server, so besides choosing it on the Boholweb MCP screen, add `BOHOLWEB_MCP_CODE=true` to the site's `.env` file. Without that line apps get at most "Build the site", and apps already approved for code access are limited to it. The site's limit now starts at "Build the site".
