@@ -2,7 +2,7 @@
 /**
  * Extension Name: Boholweb MCP
  * Description: Connect your site to Claude as a connector, then ask Claude to build pages, menus and settings, or to find and fix problems in your extensions and templates.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: BoholwebWP
  * Author Website: https://boholwebwp.com
  * Website: https://boholwebcms.com/extensions/boholweb-mcp/
@@ -17,7 +17,7 @@
 
 defined('CMS_LOADED') || exit;
 
-const BWMCP_VERSION = '1.1.0';
+const BWMCP_VERSION = '1.1.1';
 const BWMCP_FILE = __FILE__;
 
 spl_autoload_register(static function (string $class): void {

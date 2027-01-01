@@ -1,7 +1,7 @@
 {
     "name": "Boholweb MCP",
     "slug": "boholweb-mcp",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Connect your site to Claude as a connector, then ask Claude to build pages, menus and settings, or to find and fix problems in your extensions and templates.",
     "author": "BoholwebWP",
     "author_uri": "https://boholwebwp.com",

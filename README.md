@@ -238,7 +238,7 @@ visitors see and work on hosts that block a server from requesting itself; the s
 **Download** saves a text report; **Print** prints it. With BoholwebAI set up, **Ask BoholwebAI** opens the chat: it runs
 `site_audit`, writes a prioritised plan (fix first / next / good) and saves it next to the findings with
 `save_audit_report`. Desktop AI tools get the same tools over MCP (the server loads the pages then). Extend it with
-`Hook::modify('site_audit:sections', fn ($sections, $audit) => …)` (each item: `status` critical|recommended|good|info,
+`Hook::modify('site_audit:sections', fn ($sections, $audit) => …)` (a section: `title`, `items`; each item: `status` critical|recommended|good|info,
 `title`, `detail`, `fix`, `url`) or `site_audit:report`; the last report is in the `site_audit_last` setting.
 
 ### Search engines: titles, descriptions, social sharing, sitemap, robots.txt

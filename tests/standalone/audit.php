@@ -71,5 +71,26 @@ check('text has score, issues with fixes, passed count, pages, extensions, serve
     str_contains($t, '1 check(s) passed'), str_contains($t, '420 ms'), str_contains($t, 'FlexiBuild 2.2.4 → 2.3.0 available'), str_contains($t, 'PHP: 8.3.1')], [true, true, true, true, true, true]);
 check('text is capped', mb_strlen(App\Cms\Admin\SiteAudit::toText($report, 100)) <= 101, true);
 
+echo "Sections from extensions\n";
+$n = App\Cms\Admin\SiteAudit::normaliseSections([
+    'updates' => ['id' => 'updates', 'title' => 'Updates', 'items' => []],
+    'backups' => ['label' => 'Backups (FileSafe)', 'items' => [['status' => 'good', 'title' => 'Fresh backup'], ['title' => 'No status'], 'junk']],
+    'my-thing' => [],
+    'broken' => 'not a section',
+]);
+check('a title is kept', $n['updates']['title'], 'Updates');
+check('label works as the title', $n['backups']['title'], 'Backups (FileSafe)');
+check('the id comes from the key', $n['backups']['id'], 'backups');
+check('items without a status are info', $n['backups']['items'][1]['status'], 'info');
+check('items that are not lists are dropped', count($n['backups']['items']), 2);
+check('no title or label: named after the key', [$n['my-thing']['title'], $n['my-thing']['items']], ['My thing', []]);
+check('a section that is not a list is dropped', isset($n['broken']), false);
+foreach ($n as $k => $s) { $n[$k] = $s + App\Cms\Admin\SiteAudit::score($s['items']); }
+$warn = null;
+set_error_handler(function ($no, $m) use (&$warn) { $warn = $m; return true; });
+$t = App\Cms\Admin\SiteAudit::toText(['site' => ['url' => 'x', 'cms' => '2', 'php' => '8'], 'generated_at' => 'now', 'score' => 1, 'counts' => ['critical' => 0, 'recommended' => 0, 'good' => 1], 'sections' => array_values($n), 'pages' => [], 'extensions' => [], 'server' => [], 'ai_summary' => null]);
+restore_error_handler();
+check('the text report names it, without warnings', [str_contains($t, '## Backups (FileSafe)'), $warn], [true, null]);
+
 echo "\n".($fail ? "{$fail} failed, {$pass} passed\n" : "{$pass} passed, 0 failed\n");
 exit($fail ? 1 : 0);

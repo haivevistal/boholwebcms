@@ -10,7 +10,8 @@ final class PageReader
     {
         $out = [];
         $body = $html;
-        if (preg_match('/data-page="([^"]+)"/', $html, $m) && is_array($page = json_decode(html_entity_decode($m[1], ENT_QUOTES | ENT_HTML5), true))) {
+        // BoholwebCMS 2.24.2+ writes data-page in single quotes (no &quot; escaping); older cores use double quotes.
+        if (preg_match('/data-page=(?:"([^"]+)"|\'([^\']+)\')/', $html, $m) && is_array($page = json_decode(html_entity_decode(($m[1] ?? '') !== '' ? $m[1] : ($m[2] ?? ''), ENT_QUOTES | ENT_HTML5), true))) {
             $out['component'] = (string) ($page['component'] ?? '');
             $props = (array) ($page['props'] ?? []);
             foreach ((array) ($props['flash'] ?? []) as $k => $v) {

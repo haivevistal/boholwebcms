@@ -20,7 +20,7 @@
     @endif
 </head>
 <body class="font-sans antialiased bg-slate-100 text-slate-900">
-    @inertia
+    @cmsInertia
     @if (\App\Sdk\Site::installed() && auth()->check())
         {!! \App\Sdk\Asset::footer('admin') !!}
     @endif

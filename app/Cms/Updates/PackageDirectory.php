@@ -240,10 +240,18 @@ class PackageDirectory
     public function matches(array $pkg, array $entry): bool
     {
         $explicit = $pkg['update_uri'] !== '' && app(PackageUpdater::class)->isOfficial($pkg['update_uri']);
-        $sameAuthor = strcasecmp(trim((string) ($pkg['author'] ?? '')), trim((string) ($entry['author'] ?? ''))) === 0
+        $sameAuthor = strcasecmp(self::publisher((string) ($pkg['author'] ?? '')), self::publisher((string) ($entry['author'] ?? ''))) === 0
             && trim((string) ($entry['author'] ?? '')) !== '';
 
         return (bool) Hook::process('directory:matches', $explicit || $sameAuthor, $pkg, $entry);
+    }
+
+    /** IslandWebStack is BoholwebWP's new name: both are the same publisher. */
+    public static function publisher(string $author): string
+    {
+        $author = trim($author);
+
+        return strcasecmp($author, 'IslandWebStack') === 0 ? 'BoholwebWP' : $author;
     }
 
     /** Validate one directory entry and resolve its URLs. */

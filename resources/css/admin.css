@@ -64,8 +64,9 @@
 .pm-html h3:not(:where(.cms-rich-textarea *)) { font-size: 1.05rem; font-weight: 600; }
 .pm-html a:not(.pm-btn):not(:where(.cms-rich-textarea *)) { color: var(--color-brand-600); }
 .pm-html a:not(.pm-btn):hover:not(:where(.cms-rich-textarea *)) { text-decoration: underline; }
-.pm-html ul:not(:where(.cms-rich-textarea *)) { list-style: disc; padding-left: 1.25rem; }
-.pm-html ol:not(:where(.cms-rich-textarea *)) { list-style: decimal; padding-left: 1.25rem; }
+/* :where() keeps these as weak as a plain `ul`, so one class in an extension's CSS (.my-list { list-style: none; padding: 0 }) is enough. */
+:where(.pm-html) ul:not(:where(.cms-rich-textarea *)) { list-style: disc; padding-left: 1.25rem; }
+:where(.pm-html) ol:not(:where(.cms-rich-textarea *)) { list-style: decimal; padding-left: 1.25rem; }
 .pm-html code:not(:where(.cms-rich-textarea *)) { background: #f1f5f9; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.85em; }
 .pm-html pre:not(:where(.cms-rich-textarea *)) { background: #0f172a; color: #e2e8f0; padding: 0.75rem 1rem; border-radius: 0.5rem; overflow-x: auto; font-size: 0.85rem; }
 .pm-html input[type='text']:not(:where(.cms-rich-textarea *)), .pm-html input[type='email']:not(:where(.cms-rich-textarea *)), .pm-html input[type='url']:not(:where(.cms-rich-textarea *)), .pm-html input[type='number']:not(:where(.cms-rich-textarea *)),

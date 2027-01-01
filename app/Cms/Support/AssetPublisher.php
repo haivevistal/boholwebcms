@@ -144,6 +144,10 @@ class AssetPublisher
             if (! @copy($file->getPathname(), $dest)) {
                 throw new \RuntimeException('Cannot copy '.$file->getPathname());
             }
+            // 2.24.2: the copy keeps its source's time. A source dated in the future (a zip made in a timezone ahead of
+            // the server's) otherwise always looked newer than its fresh copy, so it was copied again on every request
+            // — and the joined stylesheet, named after its parts' times, got a new name each time.
+            @touch($dest, $file->getMTime());
         }
     }
 }

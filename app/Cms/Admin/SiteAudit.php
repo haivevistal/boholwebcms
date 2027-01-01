@@ -94,7 +94,7 @@ class SiteAudit
             }
             $sections[$id] = ['id' => $id, 'title' => $title, 'items' => $items];
         }
-        $sections = (array) Hook::process('site_audit:sections', $sections, $this);
+        $sections = self::normaliseSections((array) Hook::process('site_audit:sections', $sections, $this));
         foreach ($sections as $id => $s) {
             usort($s['items'], fn ($a, $b) => self::rank($a['status']) <=> self::rank($b['status']));
             $sections[$id] = $s + self::score($s['items']);
@@ -681,6 +681,34 @@ class SiteAudit
     protected function item(string $status, string $title, string $detail = '', ?string $fix = null, ?string $url = null): array
     {
         return array_filter(['status' => $status, 'title' => $title, 'detail' => $detail, 'fix' => $fix, 'url' => $url], fn ($v) => $v !== null);
+    }
+
+    /**
+     * Sections and items can come from any extension: fill in what is missing, so one of them can't stop the audit.
+     * A section's name may be given as `title` or `label`.
+     */
+    public static function normaliseSections(array $sections): array
+    {
+        $out = [];
+        foreach ($sections as $id => $s) {
+            if (! is_array($s)) {
+                continue;
+            }
+            $title = trim((string) ($s['title'] ?? '')) ?: trim((string) ($s['label'] ?? '')) ?: ucfirst(str_replace(['-', '_'], ' ', (string) $id));
+            $items = [];
+            foreach (is_array($s['items'] ?? null) ? $s['items'] : [] as $i) {
+                if (is_array($i)) {
+                    $items[] = [
+                        'status' => (string) ($i['status'] ?? 'info'),
+                        'title' => (string) ($i['title'] ?? $i['label'] ?? ''),
+                        'detail' => (string) ($i['detail'] ?? ''),
+                    ] + $i;
+                }
+            }
+            $out[$id] = ['id' => (string) ($s['id'] ?? $id), 'title' => $title, 'items' => $items] + $s;
+        }
+
+        return $out;
     }
 
     /** critical −20, recommended −6 (null when a section has nothing to score). */
